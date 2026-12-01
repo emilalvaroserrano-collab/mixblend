@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_auto_20261201T170809Z_16c5d0c8",
+  "agent_id": "blender-engineer",
+  "created_at": "2026-12-01T17:19:03.028366+00:00",
+  "input_artifact_references": [
+    "master_timeline.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [
+    "Imported local FBX files and checked bones against the existing rig."
+  ],
+  "unresolved_issues": [],
+  "blend_path": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T170809Z_16c5d0c8/production.blend",
+  "applied_clips": [
+    {
+      "asset_id": "anim_walk_7fa039803788",
+      "clip_id": "clip_01",
+      "action": "Motion Talking Finding Something Funny",
+      "scene_frames": [
+        1,
+        1746
+      ],
+      "channels_mapped": 520,
+      "required_joints_verified": 20,
+      "max_rest_axis_delta_degrees": 175.14,
+      "rotation_basis_adjusted_joints": 47,
+      "import_fps": 24.0,
+      "action_frames": [
+        1.0,
+        140.0
+      ],
+      "root_travel_xy_m": [
+        -1.3113034924572275e-07,
+        -2.652406116965267e-08
+      ]
+    }
+  ],
+  "warnings": [],
+  "scene_frames": [
+    1,
+    1745
+  ],
+  "fps": 30,
+  "fps_base": 1.0,
+  "narration_packed": true
+}

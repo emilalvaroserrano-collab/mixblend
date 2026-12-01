@@ -1,0 +1,48 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_auto_20261201T171557Z_777b25cb",
+  "agent_id": "blender-engineer",
+  "created_at": "2026-12-01T17:18:37.715885+00:00",
+  "input_artifact_references": [
+    "master_timeline.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [
+    "Imported local FBX files and checked bones against the existing rig."
+  ],
+  "unresolved_issues": [],
+  "blend_path": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T171557Z_777b25cb/production.blend",
+  "applied_clips": [
+    {
+      "asset_id": "anim_walk_ca4502f03d46",
+      "clip_id": "clip_01",
+      "action": "Motion Asking A Question With Two Hands",
+      "scene_frames": [
+        1,
+        1513
+      ],
+      "channels_mapped": 520,
+      "required_joints_verified": 20,
+      "max_rest_axis_delta_degrees": 175.14,
+      "rotation_basis_adjusted_joints": 47,
+      "import_fps": 24.0,
+      "action_frames": [
+        1.0,
+        95.0
+      ],
+      "root_travel_xy_m": [
+        1.6093386179250047e-08,
+        -5.760030293851899e-15
+      ]
+    }
+  ],
+  "warnings": [],
+  "scene_frames": [
+    1,
+    1512
+  ],
+  "fps": 30,
+  "fps_base": 1.0,
+  "narration_packed": true
+}

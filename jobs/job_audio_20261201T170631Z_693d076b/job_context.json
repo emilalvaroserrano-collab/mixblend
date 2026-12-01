@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T170631Z_693d076b",
+  "agent_id": "main-director",
+  "created_at": "2026-12-01T17:06:31.752336+00:00",
+  "input_artifact_references": [],
+  "output_status": "started",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "mode": "audio",
+  "source": "/Volumes/1TB-extended/character3DVideo/studio/data/uploads/7a4c517c-d1aa-47f5-ad59-aff311cef9cb/audio.wav"
+}

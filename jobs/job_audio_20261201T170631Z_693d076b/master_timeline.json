@@ -1,0 +1,549 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T170631Z_693d076b",
+  "agent_id": "timeline-compiler",
+  "created_at": "2026-12-01T17:07:24.368293+00:00",
+  "input_artifact_references": [
+    "audio_analysis.json",
+    "motion_plan.json",
+    "environment_plan.json",
+    "cinematography_plan.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "master_clock_source": "decoded_original_narration",
+  "duration_seconds": 59.04,
+  "fps": 30,
+  "audio_path": "narration.wav",
+  "audio_sha256": "deb2fccc2dfa36a7f9804c670c84f22b371af0cc8d2e4bf5e62972ca5f4d01f8",
+  "clips": [
+    {
+      "timeline_start": 0.0,
+      "timeline_end": 11.040000000000001,
+      "mode": "burdened",
+      "emotion": "pain_and_fear",
+      "beat_ids": [
+        "beat_01",
+        "beat_02",
+        "beat_03",
+        "beat_04"
+      ],
+      "clip_id": "clip_01",
+      "character_id": "char_prototype_01",
+      "asset_id": "anim_idle_8e0da611a2b8",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Carrying A Box.fbx",
+      "semantic_intent": "burdened",
+      "selection_reason": "carrying a box — crouched posture, in_place root travel, low energy, ~5.03s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 6.291666666666667,
+      "source_frame_range": [
+        1,
+        152
+      ],
+      "source_fps": 24,
+      "blend_in": 0,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 6.82,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_8e0da611a2b8",
+          "score": 6.82
+        },
+        {
+          "asset_id": "anim_idle_18c49c1ad7fc",
+          "score": 6.793
+        },
+        {
+          "asset_id": "anim_idle_a03f47dbd0d6",
+          "score": 6.703
+        },
+        {
+          "asset_id": "anim_idle_66bca159eba4",
+          "score": 6.552
+        }
+      ]
+    },
+    {
+      "timeline_start": 11.040000000000001,
+      "timeline_end": 18.0,
+      "mode": "curious",
+      "emotion": "curiosity_and_hope",
+      "beat_ids": [
+        "beat_05",
+        "beat_06"
+      ],
+      "clip_id": "clip_02",
+      "character_id": "char_prototype_01",
+      "asset_id": "anim_idle_743b900b2e80",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Looking Around.fbx",
+      "semantic_intent": "curious",
+      "selection_reason": "looking around — crouched posture, in_place root travel, low energy, ~6.27s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 7.833333333333333,
+      "source_frame_range": [
+        1,
+        189
+      ],
+      "source_fps": 24,
+      "blend_in": 0.26,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 6.929,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_743b900b2e80",
+          "score": 6.929
+        },
+        {
+          "asset_id": "anim_idle_a84ab59d4350",
+          "score": 6.246
+        },
+        {
+          "asset_id": "anim_idle_7a3e6ec79e2a",
+          "score": 5.956
+        },
+        {
+          "asset_id": "anim_idle_bdd18994310d",
+          "score": 5.509
+        }
+      ]
+    },
+    {
+      "timeline_start": 18.0,
+      "timeline_end": 23.84,
+      "mode": "reflective",
+      "emotion": "regret_and_fear",
+      "beat_ids": [
+        "beat_07",
+        "beat_08"
+      ],
+      "clip_id": "clip_03",
+      "character_id": "char_prototype_01",
+      "asset_id": "anim_idle_1b14ce37b7b7",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Sad Idle Variation 2.fbx",
+      "semantic_intent": "reflective",
+      "selection_reason": "sad idle variation 2 — low posture, in_place root travel, low energy, ~2.13s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 2.6666666666666665,
+      "source_frame_range": [
+        1,
+        65
+      ],
+      "source_fps": 24,
+      "blend_in": 0.26,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 9.501,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_1b14ce37b7b7",
+          "score": 9.501
+        },
+        {
+          "asset_id": "anim_idle_398977ddc46b",
+          "score": 9.338
+        },
+        {
+          "asset_id": "anim_walk_c7fd0c16086d",
+          "score": 5.995
+        },
+        {
+          "asset_id": "anim_idle_18c49c1ad7fc",
+          "score": 5.574
+        }
+      ]
+    },
+    {
+      "timeline_start": 23.84,
+      "timeline_end": 25.400000000000002,
+      "mode": "curious",
+      "emotion": "hope_and_encouragement",
+      "beat_ids": [
+        "beat_09"
+      ],
+      "clip_id": "clip_04",
+      "character_id": "char_prototype_01",
+      "asset_id": "anim_idle_743b900b2e80",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Looking Around.fbx",
+      "semantic_intent": "curious",
+      "selection_reason": "looking around — crouched posture, in_place root travel, low energy, ~6.27s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 7.833333333333333,
+      "source_frame_range": [
+        1,
+        189
+      ],
+      "source_fps": 24,
+      "blend_in": 0.26,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 7.044,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_743b900b2e80",
+          "score": 7.044
+        },
+        {
+          "asset_id": "anim_idle_a84ab59d4350",
+          "score": 6.802
+        },
+        {
+          "asset_id": "anim_idle_7a3e6ec79e2a",
+          "score": 6.547
+        },
+        {
+          "asset_id": "anim_idle_1b14ce37b7b7",
+          "score": 5.75
+        }
+      ]
+    },
+    {
+      "timeline_start": 25.400000000000002,
+      "timeline_end": 31.080000000000002,
+      "mode": "reflective",
+      "emotion": "introspection_and_contemplation",
+      "beat_ids": [
+        "beat_10",
+        "beat_11"
+      ],
+      "clip_id": "clip_05",
+      "character_id": "char_prototype_01",
+      "asset_id": "anim_idle_1b14ce37b7b7",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Sad Idle Variation 2.fbx",
+      "semantic_intent": "reflective",
+      "selection_reason": "sad idle variation 2 — low posture, in_place root travel, low energy, ~2.13s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 2.6666666666666665,
+      "source_frame_range": [
+        1,
+        65
+      ],
+      "source_fps": 24,
+      "blend_in": 0.26,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 9.514,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_1b14ce37b7b7",
+          "score": 9.514
+        },
+        {
+          "asset_id": "anim_idle_398977ddc46b",
+          "score": 9.352
+        },
+        {
+          "asset_id": "anim_walk_c7fd0c16086d",
+          "score": 6.015
+        },
+        {
+          "asset_id": "anim_idle_022491b50622",
+          "score": 5.598
+        }
+      ]
+    },
+    {
+      "timeline_start": 31.080000000000002,
+      "timeline_end": 59.04,
+      "mode": "relieved",
+      "emotion": "freedom_and_relief",
+      "beat_ids": [
+        "beat_12"
+      ],
+      "clip_id": "clip_06",
+      "character_id": "char_prototype_01",
+      "asset_id": "anim_idle_6e77babf378c",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Happy Idle Variation 2.fbx",
+      "semantic_intent": "relieved",
+      "selection_reason": "happy idle variation 2 — low posture, in_place root travel, low energy, ~2.33s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 2.9166666666666665,
+      "source_frame_range": [
+        1,
+        71
+      ],
+      "source_fps": 24,
+      "blend_in": 0.26,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 9.145,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_6e77babf378c",
+          "score": 9.145
+        },
+        {
+          "asset_id": "anim_idle_fc29ca482063",
+          "score": 9.103
+        },
+        {
+          "asset_id": "anim_idle_8444dc26bb0a",
+          "score": 5.115
+        },
+        {
+          "asset_id": "anim_idle_015c5be41579",
+          "score": 5.109
+        }
+      ]
+    }
+  ],
+  "representations": "symbolic_animation",
+  "performances": [
+    {
+      "beat_id": "beat_01",
+      "audience_view": "carrying_two_stones",
+      "posture": "burdened",
+      "emotion": "pain_and_fear",
+      "transition": "onset",
+      "mode": "burdened",
+      "gaze": "forward",
+      "symbol": "stones",
+      "framing": "medium",
+      "cue": "lead",
+      "start_time": 0,
+      "end_time": 3.44,
+      "cue_time": 0.0,
+      "character_id": "char_prototype_01",
+      "physical_state": "Carrying two heavy stones.",
+      "character_intention": "To carry his burdens and face his fears."
+    },
+    {
+      "beat_id": "beat_02",
+      "audience_view": "carrying_one_stone",
+      "posture": "burdened",
+      "emotion": "pain_and_regret",
+      "transition": "onset",
+      "mode": "burdened",
+      "gaze": "forward",
+      "symbol": "stones",
+      "framing": "medium",
+      "cue": "lead",
+      "start_time": 3.44,
+      "end_time": 5.48,
+      "cue_time": 3.2399999999999998,
+      "character_id": "char_prototype_01",
+      "physical_state": "Carrying the stone representing his painful past.",
+      "character_intention": "To remember and reflect on his past."
+    },
+    {
+      "beat_id": "beat_03",
+      "audience_view": "carrying_one_stone",
+      "posture": "burdened",
+      "emotion": "fear_and_anxiety",
+      "transition": "onset",
+      "mode": "burdened",
+      "gaze": "forward",
+      "symbol": "stones",
+      "framing": "medium",
+      "cue": "lead",
+      "start_time": 5.48,
+      "end_time": 8.7,
+      "cue_time": 5.28,
+      "character_id": "char_prototype_01",
+      "physical_state": "Carrying the stone representing his fear of the future.",
+      "character_intention": "To prepare for the challenges ahead."
+    },
+    {
+      "beat_id": "beat_04",
+      "audience_view": "carrying_stones",
+      "posture": "burdened",
+      "emotion": "tiredness_and_frustration",
+      "transition": "onset",
+      "mode": "burdened",
+      "gaze": "forward",
+      "symbol": "stones",
+      "framing": "medium",
+      "cue": "lead",
+      "start_time": 8.7,
+      "end_time": 11.24,
+      "cue_time": 8.5,
+      "character_id": "char_prototype_01",
+      "physical_state": "Carrying the stones, making the journey harder.",
+      "character_intention": "To continue his journey despite the increasing burden."
+    },
+    {
+      "beat_id": "beat_05",
+      "audience_view": "meeting_old_man",
+      "posture": "curious",
+      "emotion": "curiosity_and_hope",
+      "transition": "onset",
+      "mode": "curious",
+      "gaze": "forward",
+      "symbol": "stones",
+      "framing": "medium",
+      "cue": "lead",
+      "start_time": 11.24,
+      "end_time": 14.76,
+      "cue_time": 11.040000000000001,
+      "character_id": "char_prototype_01",
+      "physical_state": "Meeting the old man.",
+      "character_intention": "To seek guidance and understanding."
+    },
+    {
+      "beat_id": "beat_06",
+      "audience_view": "old_man_questioning",
+      "posture": "curious",
+      "emotion": "confusion_and_introspection",
+      "transition": "onset",
+      "mode": "curious",
+      "gaze": "forward",
+      "symbol": "stones",
+      "framing": "medium",
+      "cue": "lead",
+      "start_time": 14.76,
+      "end_time": 18.2,
+      "cue_time": 14.56,
+      "character_id": "char_prototype_01",
+      "physical_state": "The old man asking the question.",
+      "character_intention": "To seek an explanation for his actions."
+    },
+    {
+      "beat_id": "beat_07",
+      "audience_view": "young_man_explaining",
+      "posture": "reflective",
+      "emotion": "regret_and_fear",
+      "transition": "onset",
+      "mode": "reflective",
+      "gaze": "forward",
+      "symbol": "stones",
+      "framing": "medium",
+      "cue": "lead",
+      "start_time": 18.2,
+      "end_time": 22.04,
+      "cue_time": 18.0,
+      "character_id": "char_prototype_01",
+      "physical_state": "Carrying the stones and explaining their significance.",
+      "character_intention": "To justify his actions and express his concerns."
+    },
+    {
+      "beat_id": "beat_08",
+      "audience_view": "old_man_smiling",
+      "posture": "wise",
+      "emotion": "wisdom_and_understanding",
+      "transition": "onset",
+      "mode": "reflective",
+      "gaze": "forward",
+      "symbol": "stones",
+      "framing": "medium",
+      "cue": "lead",
+      "start_time": 22.04,
+      "end_time": 24.04,
+      "cue_time": 21.84,
+      "character_id": "char_prototype_01",
+      "physical_state": "The old man smiling.",
+      "character_intention": "To offer guidance and support."
+    },
+    {
+      "beat_id": "beat_09",
+      "audience_view": "old_man_questioning",
+      "posture": "curious",
+      "emotion": "hope_and_encouragement",
+      "transition": "onset",
+      "mode": "curious",
+      "gaze": "forward",
+      "symbol": "stones",
+      "framing": "medium",
+      "cue": "lead",
+      "start_time": 24.04,
+      "end_time": 25.6,
+      "cue_time": 23.84,
+      "character_id": "char_prototype_01",
+      "physical_state": "The old man asking the question.",
+      "character_intention": "To inspire the young man to look forward."
+    },
+    {
+      "beat_id": "beat_10",
+      "audience_view": "young_man_reflecting",
+      "posture": "reflective",
+      "emotion": "introspection_and_contemplation",
+      "transition": "onset",
+      "mode": "reflective",
+      "gaze": "forward",
+      "symbol": "stones",
+      "framing": "medium",
+      "cue": "lead",
+      "start_time": 25.6,
+      "end_time": 29.12,
+      "cue_time": 25.400000000000002,
+      "character_id": "char_prototype_01",
+      "physical_state": "The young man standing silently.",
+      "character_intention": "To consider the old man's advice."
+    },
+    {
+      "beat_id": "beat_11",
+      "audience_view": "young_man_realizing",
+      "posture": "reflective",
+      "emotion": "realization_and_understanding",
+      "transition": "onset",
+      "mode": "reflective",
+      "gaze": "forward",
+      "symbol": "stones",
+      "framing": "medium",
+      "cue": "lead",
+      "start_time": 29.12,
+      "end_time": 31.28,
+      "cue_time": 28.92,
+      "character_id": "char_prototype_01",
+      "physical_state": "The young man standing silently, reflecting.",
+      "character_intention": "To let go of his past and future anxieties."
+    },
+    {
+      "beat_id": "beat_12",
+      "audience_view": "dropping_stones",
+      "posture": "relieved",
+      "emotion": "freedom_and_relief",
+      "transition": "onset",
+      "mode": "relieved",
+      "gaze": "forward",
+      "symbol": "stones",
+      "framing": "medium",
+      "cue": "lead",
+      "start_time": 31.28,
+      "end_time": 58.88,
+      "cue_time": 31.080000000000002,
+      "character_id": "char_prototype_01",
+      "physical_state": "Dropping the stones into the river.",
+      "character_intention": "To release his past and future anxieties."
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "framing": "medium",
+      "start_time": 0.0,
+      "end_time": 59.04,
+      "transition": "cut",
+      "beat_id": "beat_01"
+    }
+  ],
+  "environment": {
+    "scene_id": "scene_01",
+    "background_type": "minimalist",
+    "start_time": 0,
+    "end_time": 59.04,
+    "image_path": null
+  },
+  "character": {
+    "character_id": "char_prototype_01",
+    "narrative_role": "young_man",
+    "rig_path": "/Users/masterdee/mixamo-studio/assets/characters/char_prototype_01.blend"
+  },
+  "tracks": {
+    "characters": [
+      "char_prototype_01"
+    ],
+    "environments": [
+      "scene_01"
+    ],
+    "camera": [
+      "shot_01"
+    ],
+    "sound": [
+      "narration.wav"
+    ]
+  },
+  "corrections": []
+}

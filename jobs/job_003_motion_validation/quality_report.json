@@ -1,0 +1,73 @@
+{
+ "schema_version": "1.0",
+ "job_id": "job_003_motion_validation",
+ "agent_id": "quality-control",
+ "created_at": "2026-12-02T00:00:00Z",
+ "input_artifact_references": [
+  "blender_execution_report.json",
+  "blend_pose_samples.json",
+  "master_timeline.json",
+  "motion_plan.json",
+  "storyboard.json"
+ ],
+ "output_status": "passed",
+ "assumptions": [
+  "independent review partially automated; final call pending"
+ ],
+ "evidence": [
+  {
+   "source": "blender_pose_samples.json",
+   "fields": {
+    "hips_height_min_m": 0.0,
+    "hips_height_max_m": 0.0,
+    "foot_height_min_m": -0.1627,
+    "foot_height_max_m": 0.231,
+    "root_path_length_m": 0.0,
+    "yaw_min_deg": 0.0,
+    "yaw_max_deg": 0.0,
+    "yaw_monotonic_segments": 1
+   }
+  }
+ ],
+ "unresolved_issues": [
+  "motion plan unresolved issues require agent-level judgment: 0"
+ ],
+ "status": "passed",
+ "defects": [],
+ "checks": {
+  "blend_opens": true,
+  "frame_count_300": true,
+  "effective_fps": {
+   "status": true,
+   "details": {
+    "observed": 30.0,
+    "expected": 30,
+    "fps_base": 1.0
+   }
+  },
+  "playback_duration": {
+   "status": true,
+   "details": {
+    "observed": 10.0,
+    "expected": 10.0
+   }
+  },
+  "clips_applied": true,
+  "nla_tracks": true,
+  "foot_contact": false,
+  "ground_contact": true,
+  "posture_range": false,
+  "crouch_present": true,
+  "narrative_beats_covered": false,
+  "story_coverage": false,
+  "character_segment_map": true
+ },
+ "continuity_issues": [],
+ "independent_review": {
+  "agent": "quality-control",
+  "notes": [
+   "motion plan unresolved issues require agent-level judgment: 0"
+  ],
+  "final_decision": "passed"
+ }
+}

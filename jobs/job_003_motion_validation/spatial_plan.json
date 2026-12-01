@@ -1,0 +1,303 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_003_motion_validation",
+  "agent_id": "spatial-intelligence",
+  "created_at": "2026-12-01T00:30:00Z",
+  "input_artifact_references": [
+    "jobs/job_003_motion_validation/motion_plan.json",
+    "jobs/job_003_motion_validation/environment_plan.json",
+    "jobs/job_003_motion_validation/character_performance.json",
+    "jobs/job_003_motion_validation/character_registry.json",
+    "jobs/job_003_motion_validation/character_build_report.json"
+  ],
+  "output_status": "created",
+  "assumptions": [
+    "MODE_B_SYNTHETIC_TEXT_FIXTURE: clock_source = planned_10s_timeline_not_measured_audio; no narration audio and no audio_analysis.json. Segment boundaries (0.0/2.5/4.0/6.0/7.5/10.0s, fps 30) are planned divisions inherited from motion_plan.json / storyboard.json, not measured speech timestamps.",
+    "Coordinate frame is right-handed and Z-up (Blender convention): scene +X = screen right, scene +Y = forward path / depth away from camera, scene +Z = up. Ground plane surface sits at Z = ground_height_m = 0.1326m, which is the measured baseline foot height used in motion_plan.json for IK foot-lock; the root controller origin stays at world Z = 0 so feet contact the plane while the controller remains at the scene origin height.",
+    "root_yaw_deg is an absolute scene-Z yaw (right-hand rule, positive = counterclockwise viewed from +Z). yaw 0 degrees => facing +Y (forward path). Facing vector f(yaw) = (-sin(yaw), cos(yaw)) in scene XY, so yaw 180 => facing -Y (toward camera / rearward). The motion_plan source labels ('45 degree right turn', '180 degree right turn') are source-relative; the numbers below are the target absolute scene yaws handed to Blender, and the source-to-scene sign must be verified during retarget (see unresolved_issues).",
+    "A segment's world displacement equals its measured root-translation magnitude applied along that segment's facing vector f(yaw) after yaw correction: segment_001 at yaw 0 -> +Y; segment_005 at yaw 180 -> -Y. In-place beats (002/003/004) have zero net displacement because their source root travel is cancelled per motion_plan.json.",
+    "Per-segment translation magnitudes are the measured values from motion_plan.json (careful walk root_motion_m 1.1529, sneak root_motion_m 2.895 per pass); the '~1.15m' and '~2.9m' in the brief are the rounded forms. 'root_translation_m' below is the cumulative applied root motion (running path length); 'cumulative_net_displacement_m' and 'cumulative_position_m' are also supplied to remove ambiguity.",
+    "Character footprint radius assumed 0.35m for clearance checks. The stage is empty (environment_plan.json: no props, no second character, no visible threat), so the only collision surfaces are the ground plane and the camera-visible frame bounds; there are no wall, prop, or character-character collisions to resolve.",
+    "The shared procedural stage (reuse_key proc_stage_neutral_gradient_ground_softspot_v1) is reused across scene_001..scene_005; one ground plane large enough to contain the 10.0s endpoint as required by environment_plan.json unresolved issue."
+  ],
+  "evidence": [
+    "motion_plan.json segments: segment_001 asset anim_walk_8943cdf8efb8 careful forward walk, measured root_motion_m 1.1529 over frames [1,60], apply_root_translation_with_yaw_correction -> 1.1529m of scene +Y travel.",
+    "motion_plan.json segments: segment_002 (in_place_no_root_translation, 0.0m), segment_003 (cancel_root_translation_keep_yaw, 0.4396m cancelled), segment_004 (cancel_root_translation_hold_ground_position, 1.1719m cancelled) -> zero net XY displacement across 2.5-7.5s, holding the segment_001 ground position.",
+    "motion_plan.json segments: segment_005 asset anim_walk_b7bcc48b00dd sneak, measured root_motion_m 2.895 per pass, apply_root_translation_with_yaw_correction -> scene -Y exit travel from the yaw-180 orientation.",
+    "motion_plan.json yaw handoff as directed: segment_001 0deg -> segment_002 ~45deg right -> segment_003 180deg right -> segment_004 180deg held -> segment_005 180deg held into exit.",
+    "motion_plan.json evidence: baseline_foot_height_m 0.1326 for careful walk / in-place turn / sneak clips; 0.1673 for the 180 turn; 0.0912 for the crouch-to-kneel clip - used here as ground-height and foot-lock targets, not as verified retarget success.",
+    "motion_plan.json contact ratios used for foot-lock notes: seg1 left 0.417 / right 0.458; seg2 left 0.75 / right 1.0; seg3 0.958 / 0.958; seg5 left 0.542 / right 0.625.",
+    "character_performance.json continuity: standing height through segments 001-003, continuous drop in 004, crouched held in 005; ground position fixed in 002-004; rearward check begun in 002, completed in 003, preserved into 004-005; no teleport or unexplained height/orientation jump.",
+    "environment_plan.json: single shared procedural 3D stage, required_props = [] in all five scenes, no visible threat element, ground plane to be sized so the 10.0s endpoint stays on stage.",
+    "character_registry.json + character_build_report.json: char_prototype_01 exists as the single protagonist, 65-bone mixamo_65bone procedural rig (rig prefix mixamorig6:, canonical target mixamorig:), built at /Users/masterdee/mixamo-studio/assets/characters/char_prototype_01.blend with Careful Walk and Sneaking Forward Quickly actions applied.",
+    "Path-in-bounds check: with start (0.0, 0.0), the only translating segments give end-of-path y = +1.1529 (seg1) and y = -1.7421 (seg5); full path y in [-1.7421, +1.1529] and x = 0.0, entirely inside camera-visible bounds y [-2, +3], x [-3, +3]."
+  ],
+  "unresolved_issues": [
+    "Tight exit margin: segment_005 endpoint root y = -1.7421 leaves only ~0.26m to the -Y camera bound of -2.0. With an assumed 0.35m footprint, the lead foot / forward body surface of the held stealth pose may approach or cross y = -2.0. Recommend Cinematography frame to y ~= -2.3, or Blender Engineer shift the whole path +0.3m in Y, or ease the final settle so no root drift occurs after the hold begins. The root itself remains in bounds.",
+    "Root-yaw sign mapping is not verified: motion_plan gap_005 flags that measured local root direction is labeled 'backward' (local +Z-style) for the walk/sneak/crouch clips and 'forward' for the 180 turn. Absolute scene yaws (0/45/180/180/180) are recorded as directed, but the source 'right turn' -> +Z scene-yaw mapping and the post-correction displacement sign must be confirmed in Blender before playback.",
+    "Crouch ground contact: segment_004 clip baseline foot height is 0.0912m versus the 0.1326m ground plane; an IK foot-height correction is required or the crouched feet will penetrate/float relative to the plane. The standing-to-crouch height drop is authored as a pose/IK descent (motion_plan gap_003), not a measured clip transition.",
+    "Weapon-named source clips (segments 002 and 004) require upper-body IK neutralization to a hands-low, non-weapon pose (motion_plan gap_004); no prop is introduced, so there is no prop collision to manage.",
+    "Segment_003 'look around' is a 180-degree walk-turn with root translation cancelled plus a head/eye scan IK layer (motion_plan gap_002); feet are effectively planted at the segment_002 anchor. Segment_002 startle is an in-place turn plus held end pose (gap_001). These are staging approximations, not verified stationary check/startle clips.",
+    "Segment_005 ends in a continuing locomotion pose; a procedural settle / held stealth pose must be authored before 10.0s so feet stay planted and the endpoint stays fixed (motion_plan gap_006).",
+    "All timings are planned, not audio-derived; keep the 'planned' label in every downstream artifact."
+  ],
+  "characters": [
+    {
+      "character_id": "char_prototype_01",
+      "role": "single protagonist",
+      "skeleton_variant": "mixamo_65bone",
+      "bone_count": 65,
+      "rig_source": "procedural_rig",
+      "rig_blend_path": "/Users/masterdee/mixamo-studio/assets/characters/char_prototype_01.blend",
+      "rig_namespace_target": "mixamorig:",
+      "rig_namespace_source_observed": "mixamorig6:",
+      "start_position": [0.0, 0.0, 0.0],
+      "start_yaw_deg": 0,
+      "coordinate_convention": {
+        "handedness": "right-handed",
+        "up_axis": "+Z",
+        "scene_forward_at_yaw_0": "+Y",
+        "scene_right_at_yaw_0": "+X",
+        "facing_vector_xy": "f(yaw) = (-sin(yaw), cos(yaw))",
+        "yaw_definition": "absolute rotation about scene +Z, right-hand rule; positive = counterclockwise viewed from +Z"
+      },
+      "facing_convention": {
+        "yaw_0_deg": "facing +Y, forward path, away from camera (opening careful walk)",
+        "yaw_45_deg": "facing turned ~45deg off +Y toward the rear (start of awareness reorientation)",
+        "yaw_180_deg": "facing -Y, toward camera / rearward check direction, held through crouch and exit",
+        "note": "Scene yaw values are the agreed target handoff; the source-relative 'right turn' labels are reconciled to these absolute yaws and must be sign-verified in Blender."
+      },
+      "stage_bounds": {
+        "reuse_key": "proc_stage_neutral_gradient_ground_softspot_v1",
+        "camera_visible_y_min_m": -2.0,
+        "camera_visible_y_max_m": 3.0,
+        "stage_x_min_m": -3.0,
+        "stage_x_max_m": 3.0,
+        "ground_plane_z_m": 0.1326,
+        "stage_shape": "flat procedural ground plane; no walls, props, scenery, or second character"
+      },
+      "ground_height_m": 0.1326,
+      "footprint_radius_m": 0.35,
+      "path_summary": {
+        "start_position_m": [0.0, 0.0],
+        "end_position_m": [0.0, -1.7421],
+        "path_y_min_m": -1.7421,
+        "path_y_max_m": 1.1529,
+        "path_x_min_m": 0.0,
+        "path_x_max_m": 0.0,
+        "total_applied_root_motion_m": 4.0479,
+        "within_camera_visible_bounds": true
+      },
+      "segments": [
+        {
+          "segment_id": "segment_001",
+          "beat_id": "beat_001",
+          "scene_id": "scene_001",
+          "time_range_s": [0.0, 2.5],
+          "asset_id": "anim_walk_8943cdf8efb8",
+          "motion_mode": "apply_root_translation_with_yaw_correction",
+          "root_yaw_deg": 0,
+          "segment_root_translation_m": 1.1529,
+          "root_translation_m": 1.1529,
+          "cumulative_net_displacement_m": 1.1529,
+          "segment_displacement_m": [0.0, 1.1529],
+          "cumulative_position_m": [0.0, 1.1529],
+          "posture": "standing (upright attentive carriage; spine lifted from source low posture)",
+          "foot_contact": {
+            "baseline_foot_height_m": 0.1326,
+            "contact_ratios": {"left": 0.417, "right": 0.458},
+            "notes": "Foot-lock during contact windows after root-yaw correction to prevent slide."
+          },
+          "notes": "Careful forward advance along +Y. Ends mid-path at y=+1.1529; entering blend 0.15s from neutral."
+        },
+        {
+          "segment_id": "segment_002",
+          "beat_id": "beat_002",
+          "scene_id": "scene_002",
+          "time_range_s": [2.5, 4.0],
+          "asset_id": "anim_walk_905d565ceedd",
+          "motion_mode": "in_place_no_root_translation",
+          "root_yaw_deg": 45,
+          "segment_root_translation_m": 0.0,
+          "root_translation_m": 1.1529,
+          "cumulative_net_displacement_m": 1.1529,
+          "segment_displacement_m": [0.0, 0.0],
+          "cumulative_position_m": [0.0, 1.1529],
+          "posture": "standing, taut micro-freeze",
+          "foot_contact": {
+            "baseline_foot_height_m": 0.1326,
+            "contact_ratios": {"left": 0.75, "right": 1.0},
+            "notes": "Planted halt; stabilize feet so the stop reads as a crisp stop, not a slide."
+          },
+          "notes": "~45deg reorientation; ground position held exactly at the segment_001 endpoint. Source 0.0m root travel; end pose held 3.3-4.0s."
+        },
+        {
+          "segment_id": "segment_003",
+          "beat_id": "beat_003",
+          "scene_id": "scene_003",
+          "time_range_s": [4.0, 6.0],
+          "asset_id": "anim_walk_f245c887aafc",
+          "motion_mode": "cancel_root_translation_keep_yaw",
+          "root_yaw_deg": 180,
+          "segment_root_translation_m": 0.0,
+          "root_translation_m": 1.1529,
+          "cumulative_net_displacement_m": 1.1529,
+          "segment_displacement_m": [0.0, 0.0],
+          "cumulative_position_m": [0.0, 1.1529],
+          "posture": "standing, rearward check completed and held",
+          "foot_contact": {
+            "baseline_foot_height_m": 0.1673,
+            "contact_ratios": {"left": 0.958, "right": 0.958},
+            "notes": "Source 0.4396m forward root travel cancelled; feet essentially planted at the segment_002 anchor. Add head/eye scan IK layer."
+          },
+          "notes": "180deg right-of-opening checked orientation held into segments 004-005; no net screen displacement."
+        },
+        {
+          "segment_id": "segment_004",
+          "beat_id": "beat_004",
+          "scene_id": "scene_004",
+          "time_range_s": [6.0, 7.5],
+          "asset_id": "anim_walk_c09a23f02e21",
+          "motion_mode": "cancel_root_translation_hold_ground_position",
+          "root_yaw_deg": 180,
+          "segment_root_translation_m": 0.0,
+          "root_translation_m": 1.1529,
+          "cumulative_net_displacement_m": 1.1529,
+          "segment_displacement_m": [0.0, 0.0],
+          "cumulative_position_m": [0.0, 1.1529],
+          "posture": "crouched low stealth stance (continuous standing-to-crouch IK descent over ~0.4s)",
+          "foot_contact": {
+            "baseline_foot_height_m": 0.0912,
+            "contact_ratios": {"left": null, "right": null},
+            "notes": "Source 1.1719m backward root travel cancelled; correct the 0.0912m foot baseline to the 0.1326m ground plane so soles stay in contact during the descent and kneel-idle hold."
+          },
+          "notes": "Position and 180deg yaw preserved through the drop; kneel-idle tail supplies the launch pose for segment_005."
+        },
+        {
+          "segment_id": "segment_005",
+          "beat_id": "beat_005",
+          "scene_id": "scene_005",
+          "time_range_s": [7.5, 10.0],
+          "asset_id": "anim_walk_b7bcc48b00dd",
+          "motion_mode": "apply_root_translation_with_yaw_correction",
+          "root_yaw_deg": 180,
+          "segment_root_translation_m": 2.895,
+          "root_translation_m": 4.0479,
+          "cumulative_net_displacement_m": 1.7421,
+          "segment_displacement_m": [0.0, -2.895],
+          "cumulative_position_m": [0.0, -1.7421],
+          "posture": "crouched stealth profile maintained; ease to a stable held stealth pose before 10.0s",
+          "foot_contact": {
+            "baseline_foot_height_m": 0.1326,
+            "contact_ratios": {"left": 0.542, "right": 0.625},
+            "notes": "Two loops (loop_count=1) at corrected yaw 180; foot-lock after yaw correction, damp footfall, and settle feet planted at the endpoint with no post-hold root drift."
+          },
+          "notes": "Quick sneak away along -Y from y=+1.1529 to y=-1.7421 (2.895m). Endpoint is inside camera-visible bounds but ~0.26m from the -Y limit; see unresolved_issues."
+        }
+      ],
+      "foot_contact_notes": [
+        "Ground plane at Z=0.1326m is the contact target for standing clips (careful walk, in-place turn, sneak); crouch clip needs a +0.0414m IK correction from its 0.0912m baseline.",
+        "Lock feet during each clip's contact window; root-yaw correction on segments 001 and 005 and root cancellation on segments 003-004 are the main foot-slide risks.",
+        "Segment_002 planted halt and segment_003 planted scan share the same ground anchor at (0.0, 1.1529); no sliding between them.",
+        "Segment_005 exit must end with a held, planted stealth pose at (0.0, -1.7421) with zero root drift after the settle."
+      ],
+      "collision_notes": [
+        "No wall, prop, scenery, or second-character collisions exist in this job (environment_plan.json required_props = [] for all scenes; implied threat is never instantiated).",
+        "Only collision surfaces are the ground plane (Z=0.1326m) and the camera-visible frame (y [-2, +3], x [-3, +3]); the whole root path stays inside both.",
+        "Ground contact is maintained by IK foot-lock, not by physics simulation; no foot may penetrate below Z=0.1326m or float above it at contact.",
+        "No character-character proximity check is required: char_prototype_01 is the sole performer in every segment."
+      ],
+      "ik_interaction_requirements": [
+        "Segment_001: lift spine/head to upright, damp arm swing, neutral hands (no weapon), foot-lock corrected gait.",
+        "Segment_002: neutralize rifle-aim arms to a hands-low tense set, add shoulder tension and head snap rearward, plant feet.",
+        "Segment_003: head/eye scan with short pauses, suppress walk stride, feet planted at the shared anchor, verify female-source silhouette on retarget.",
+        "Segment_004: continuous hip/knee descent to crouch, lower head relative to shoulders, neutralize weapon arms, correct crouch foot baseline to ground plane.",
+        "Segment_005: preserve crouched height across both loops, damp/foot-lock quiet steps, suppress weapon-arm reads, settle to a stable endpoint pose."
+      ]
+    }
+  ],
+  "anchors": [
+    {
+      "anchor_id": "anchor_stage_ground_origin",
+      "type": "ground_origin",
+      "scene_ids": ["scene_001", "scene_002", "scene_003", "scene_004", "scene_005"],
+      "position_m": [0.0, 0.0, 0.0],
+      "ground_plane_z_m": 0.1326,
+      "notes": "Shared procedural ground plane; root controller origin at [0,0,0], sole contact surface at Z=0.1326m."
+    },
+    {
+      "anchor_id": "anchor_scene_001_segment_001",
+      "type": "character_root_path",
+      "scene_id": "scene_001",
+      "segment_id": "segment_001",
+      "start_position_m": [0.0, 0.0],
+      "end_position_m": [0.0, 1.1529],
+      "start_yaw_deg": 0,
+      "end_yaw_deg": 0,
+      "posture": "standing",
+      "notes": "Careful advance along +Y; opens at the stage origin, ends mid-path."
+    },
+    {
+      "anchor_id": "anchor_scene_002_segment_002",
+      "type": "character_root_hold",
+      "scene_id": "scene_002",
+      "segment_id": "segment_002",
+      "start_position_m": [0.0, 1.1529],
+      "end_position_m": [0.0, 1.1529],
+      "start_yaw_deg": 0,
+      "end_yaw_deg": 45,
+      "posture": "standing",
+      "notes": "Fixed ground position shared with segments 003-004; ~45deg reorientation with a held end pose."
+    },
+    {
+      "anchor_id": "anchor_scene_003_segment_003",
+      "type": "character_root_hold",
+      "scene_id": "scene_003",
+      "segment_id": "segment_003",
+      "start_position_m": [0.0, 1.1529],
+      "end_position_m": [0.0, 1.1529],
+      "start_yaw_deg": 45,
+      "end_yaw_deg": 180,
+      "posture": "standing",
+      "notes": "Rearward check completed in place; source 0.4396m root travel cancelled, feet planted at the shared anchor."
+    },
+    {
+      "anchor_id": "anchor_scene_004_segment_004",
+      "type": "character_root_hold",
+      "scene_id": "scene_004",
+      "segment_id": "segment_004",
+      "start_position_m": [0.0, 1.1529],
+      "end_position_m": [0.0, 1.1529],
+      "start_yaw_deg": 180,
+      "end_yaw_deg": 180,
+      "posture": "standing_to_crouched",
+      "notes": "Height drops while XY and yaw stay fixed; source 1.1719m root travel cancelled; crouch foot baseline corrected to ground."
+    },
+    {
+      "anchor_id": "anchor_scene_005_segment_005",
+      "type": "character_root_path",
+      "scene_id": "scene_005",
+      "segment_id": "segment_005",
+      "start_position_m": [0.0, 1.1529],
+      "end_position_m": [0.0, -1.7421],
+      "start_yaw_deg": 180,
+      "end_yaw_deg": 180,
+      "posture": "crouched",
+      "notes": "Two-pass sneak along -Y to the defined 10.0s endpoint; held stealth pose, no post-hold drift."
+    },
+    {
+      "anchor_id": "anchor_camera_visible_bounds",
+      "type": "camera_frame",
+      "scene_ids": ["scene_001", "scene_002", "scene_003", "scene_004", "scene_005"],
+      "bounds_m": {"x_min": -3.0, "x_max": 3.0, "y_min": -2.0, "y_max": 3.0},
+      "path_extent_m": {"x_min": 0.0, "x_max": 0.0, "y_min": -1.7421, "y_max": 1.1529},
+      "notes": "Entire root path is inside the camera-visible stage; the tightest clearance is ~0.26m at the segment_005 endpoint against the -Y limit."
+    },
+    {
+      "anchor_id": "anchor_implied_threat_direction",
+      "type": "narrative_reference_only",
+      "direction": "rearward of the opening forward heading (scene -Y at segment_001)",
+      "notes": "Reference only; never instantiated as geometry, a character, or a collision object. The 180deg check in segment_003 faces this direction; the exit travels along the checked -Y heading."
+    }
+  ]
+}

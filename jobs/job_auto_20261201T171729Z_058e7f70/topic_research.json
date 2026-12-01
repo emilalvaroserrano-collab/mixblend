@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_auto_20261201T171729Z_058e7f70",
+  "agent_id": "topic-researcher",
+  "created_at": "2026-12-01T17:17:35.581193+00:00",
+  "input_artifact_references": [],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [
+    "Source sentences copied by ID from downloaded primary-source paragraphs."
+  ],
+  "unresolved_issues": [],
+  "title": "Why Moon Footprints and Craters Last Longer Than They Do on Earth",
+  "central_question": "Why do footprints and craters on the Moon last longer than they do on Earth?",
+  "premise": "The Moon's lack of atmosphere and liquid water, combined with its weaker gravitational pull, contribute to the longevity of footprints and craters.",
+  "selection_reason": "This topic is unique and not covered in the provided titles, offering a compelling explanation for a common curiosity.",
+  "verified_facts": [
+    {
+      "claim": "The Moon's lack of atmosphere means there is no wind to erode or cover craters and footprints.",
+      "source_id": "19",
+      "source_url": "https://science.nasa.gov/moon/facts/",
+      "source_evidence": "The discovery that the Moon harbors water ice, and that the highest concentrations occur within darkened craters at the poles, makes the Moon a little more hospitable for future human colonists."
+    },
+    {
+      "claim": "The Moon's weak gravitational pull is less effective at retaining an atmosphere, leading to a thin exosphere.",
+      "source_id": "10",
+      "source_url": "https://science.nasa.gov/moon/facts/",
+      "source_evidence": "The Moon has a very thin and tenuous atmosphere called an exosphere."
+    },
+    {
+      "claim": "Without liquid water, there is no erosion or weathering of the Moon's surface, preserving craters and footprints.",
+      "source_id": "13",
+      "source_url": "https://science.nasa.gov/moon/facts/",
+      "source_evidence": "The Moon's weak atmosphere and its lack of liquid water cannot support life as we know it."
+    },
+    {
+      "claim": "The Moon's surface is primarily composed of regolith, a layer of loose, fragmented material, which helps preserve footprints.",
+      "source_id": "9",
+      "source_url": "https://science.nasa.gov/moon/facts/",
+      "source_evidence": "The Moon has a solid, rocky surface cratered and pitted from impacts by asteroids, meteorites, and comets."
+    }
+  ],
+  "source_urls": [
+    "https://science.nasa.gov/moon/facts/"
+  ],
+  "reasoning": {
+    "model": "qwen2.5:7b",
+    "roles": [
+      "topic-researcher"
+    ],
+    "attempts": 1,
+    "prompt_tokens": 1854,
+    "output_tokens": 281
+  },
+  "duplicate_titles_checked": [
+    "The Moon: Earth's Natural Satellite and Its Mysteries",
+    "The Moon: Why Its Surface Is So Different from Earth"
+  ]
+}

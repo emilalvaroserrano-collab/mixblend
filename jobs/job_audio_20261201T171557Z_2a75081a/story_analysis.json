@@ -1,0 +1,88 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T171557Z_2a75081a",
+  "agent_id": "story-intelligence",
+  "created_at": "2026-12-01T17:16:20.726128+00:00",
+  "input_artifact_references": [
+    "audio_analysis.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [
+    "Full transcript in a fresh request. Beat times copied from Whisper phrases."
+  ],
+  "unresolved_issues": [],
+  "global_interpretation": {
+    "summary": "The story is about a young man who learns the importance of letting go of burdens from his past and fears of the future to move forward in life. The old man's advice helps the young man realize that he cannot carry both his past and future worries, leading to his freedom and a new perspective on his journey.",
+    "intended_meaning": "The narrative conveys the message that progress in life is not solely about gaining strength but also about releasing unnecessary burdens.",
+    "figurative_language": "The stones represent the young man's past and future worries, which are heavy and burdensome. Dropping them into the river symbolizes the act of letting go of these worries.",
+    "final_payoff": "The young man's final action of dropping the stones into the river signifies his decision to let go of his past and future fears, leading to a sense of freedom and a new perspective on his journey."
+  },
+  "beats": [
+    {
+      "start_phrase": 1,
+      "event": "The young man carries two heavy stones, one representing his painful past and the other his fear of the future.",
+      "meaning": "The stones symbolize the burdens of his past and future worries.",
+      "purpose": "To illustrate the heavy load the young man is carrying.",
+      "emotion": "Anxiety and burden",
+      "character_intention": "To keep his past and future worries with him at all times.",
+      "physical_state": "Carrying two heavy stones",
+      "beat_id": "beat_01",
+      "start_time": 0,
+      "end_time": 11.24,
+      "last_phrase": 4,
+      "transcript_excerpt": "A young man carried two heavy stones everywhere. One represented his painful past. The other represented his fear of the future. Every day, his journey became harder."
+    },
+    {
+      "start_phrase": 5,
+      "event": "The young man meets an old man who questions him about the stones.",
+      "meaning": "The old man is a mentor figure who challenges the young man's perspective.",
+      "purpose": "To introduce a turning point in the story where the old man's wisdom will guide the young man.",
+      "emotion": "Confusion and introspection",
+      "character_intention": "To seek understanding and justification for his actions.",
+      "physical_state": "Standing and talking",
+      "beat_id": "beat_02",
+      "start_time": 11.24,
+      "end_time": 37.2,
+      "last_phrase": 13,
+      "transcript_excerpt": "One afternoon, he met an old man sitting beside a river. The old man asked, why are you carrying those stones? The young man replied, they remind me of everything I've lost and everything I might lose. The old man smiled. Then how will you carry the blessings that haven't arrived yet? The young man stood silently. You see, his hands were so occupied with his burdens, that he had nothing left to receive something new."
+    },
+    {
+      "start_phrase": 14,
+      "event": "The young man drops both stones into the river, feeling free for the first time in years.",
+      "meaning": "The act of letting go of the stones represents the release of his past and future worries.",
+      "purpose": "To symbolize the young man's decision to let go of his burdens and move forward.",
+      "emotion": "Freedom and relief",
+      "character_intention": "To release his past and future worries and find freedom.",
+      "physical_state": "Dropping stones into the river",
+      "beat_id": "beat_03",
+      "start_time": 37.2,
+      "end_time": 45.84,
+      "last_phrase": 16,
+      "transcript_excerpt": "He dropped both stones into the river. For the first time in years, he felt free. The road ahead hadn't changed, the mountains were still high."
+    },
+    {
+      "start_phrase": 17,
+      "event": "The young man realizes that the journey is still long, but he feels different.",
+      "meaning": "The young man has a new perspective on his journey, having let go of his past and future worries.",
+      "purpose": "To convey the young man's new understanding and sense of freedom.",
+      "emotion": "Hope and determination",
+      "character_intention": "To continue his journey with a lighter heart and a new perspective.",
+      "physical_state": "Walking on the road",
+      "beat_id": "beat_04",
+      "start_time": 45.84,
+      "end_time": 58.88,
+      "last_phrase": 20,
+      "transcript_excerpt": "The journey was still long, but something was different. He was no longer carrying things that didn't belong in his future. Sometimes moving forward isn't about becoming stronger. It's about knowing what to let go."
+    }
+  ],
+  "reasoning": {
+    "model": "qwen2.5:7b",
+    "roles": [
+      "story-intelligence"
+    ],
+    "attempts": 1,
+    "prompt_tokens": 915,
+    "output_tokens": 683
+  }
+}

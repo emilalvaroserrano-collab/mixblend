@@ -1,0 +1,47 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T171557Z_ca229726",
+  "agent_id": "main-director",
+  "created_at": "2026-12-01T17:16:44.382219+00:00",
+  "input_artifact_references": [],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "wall_seconds_by_stage": {
+    "transcription": 1.456,
+    "reasoning": 35.127,
+    "sequencing": 0.007,
+    "retrieval": 0.267,
+    "blender_assembly": 4.474,
+    "qc": 3.521,
+    "qc_previews": 2.141
+  },
+  "total_timed_seconds": 46.993,
+  "measured_audio_duration_seconds": 12.5591875,
+  "attempts": 3,
+  "reasoning_sessions": [
+    {
+      "model": "qwen2.5:7b",
+      "roles": [
+        "story-intelligence"
+      ],
+      "attempts": 1,
+      "prompt_tokens": 471,
+      "output_tokens": 701
+    },
+    {
+      "model": "qwen2.5:7b",
+      "roles": [
+        "creative-director",
+        "character-intelligence",
+        "spatial-intelligence",
+        "cinematography"
+      ],
+      "attempts": 1,
+      "prompt_tokens": 1723,
+      "output_tokens": 709
+    }
+  ],
+  "audio_realtime_factor": 0.116
+}

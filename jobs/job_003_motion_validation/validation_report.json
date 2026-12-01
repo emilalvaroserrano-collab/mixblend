@@ -1,0 +1,21 @@
+{
+ "schema_version": "1.0",
+ "job_dir": "/Users/masterdee/mixamo-studio/jobs/job_003_motion_validation",
+ "checked_artifacts": [
+  "audio_analysis.json",
+  "story_analysis.json",
+  "storyboard.json",
+  "character_performance.json",
+  "motion_plan.json",
+  "environment_plan.json",
+  "spatial_plan.json",
+  "cinematography_plan.json",
+  "master_timeline.json",
+  "blender_execution_report.json",
+  "quality_report.json"
+ ],
+ "registry_assets": 538,
+ "issue_count": 0,
+ "issues": [],
+ "status": "passed"
+}

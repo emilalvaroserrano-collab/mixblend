@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_auto_20261201T170809Z_16c5d0c8",
+  "agent_id": "quality-control",
+  "created_at": "2026-12-01T17:19:07.618326+00:00",
+  "input_artifact_references": [
+    "quality_report.json",
+    "master_timeline.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "previews": [
+    {
+      "path": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T170809Z_16c5d0c8/previews/frame_00263.png",
+      "frame": 263,
+      "time_seconds": 8.733333333333333
+    },
+    {
+      "path": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T170809Z_16c5d0c8/previews/frame_00961.png",
+      "frame": 961,
+      "time_seconds": 32.0
+    },
+    {
+      "path": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T170809Z_16c5d0c8/previews/frame_01571.png",
+      "frame": 1571,
+      "time_seconds": 52.333333333333336
+    }
+  ]
+}

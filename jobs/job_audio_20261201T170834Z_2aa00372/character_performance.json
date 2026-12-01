@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T170834Z_2aa00372",
+  "agent_id": "character-intelligence",
+  "created_at": "2026-12-01T17:09:48.496340+00:00",
+  "input_artifact_references": [
+    "storyboard.json",
+    "story_analysis.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "characters": [
+    {
+      "character_id": "char_prototype_01",
+      "narrative_role": "Max",
+      "rig_path": "/Users/masterdee/mixamo-studio/assets/characters/char_prototype_01.blend"
+    }
+  ],
+  "per_segment_performance": [
+    {
+      "beat_id": "beat_01",
+      "audience_view": "Pip, Max, and Roo are walking in the park together, enjoying their time.",
+      "posture": "Walking and talking, with a friendly and open body language.",
+      "emotion": "Joy and camaraderie",
+      "transition": "onset",
+      "mode": "neutral",
+      "gaze": "forward",
+      "symbol": "none",
+      "framing": "medium",
+      "cue": "onset",
+      "start_time": 0,
+      "end_time": 2.92,
+      "cue_time": 0.0,
+      "character_id": "char_prototype_01",
+      "physical_state": "Walking and talking.",
+      "character_intention": "To spend time with friends and enjoy the outdoors."
+    },
+    {
+      "beat_id": "beat_02",
+      "audience_view": "A tiny rain cloud follows Max, symbolizing his unique and sensitive nature.",
+      "posture": "Walking with a slight tilt of the head, looking at the cloud with amusement.",
+      "emotion": "Amusement and wonder",
+      "transition": "onset",
+      "mode": "curious",
+      "gaze": "up",
+      "symbol": "cloud",
+      "framing": "medium",
+      "cue": "onset",
+      "start_time": 2.92,
+      "end_time": 6.16,
+      "cue_time": 2.92,
+      "character_id": "char_prototype_01",
+      "physical_state": "The cloud is following Max.",
+      "character_intention": "To highlight Max's gentle nature and the cloud's playful presence."
+    },
+    {
+      "beat_id": "beat_03",
+      "audience_view": "Roo opens a bright umbrella, and all three friends squeeze underneath it, showing their support for Max.",
+      "posture": "Roo opens the umbrella with a warm smile, and the friends gather under it, hugging each other.",
+      "emotion": "Warmth and camaraderie",
+      "transition": "onset",
+      "mode": "neutral",
+      "gaze": "forward",
+      "symbol": "umbrella",
+      "framing": "medium",
+      "cue": "onset",
+      "start_time": 6.16,
+      "end_time": 10.24,
+      "cue_time": 6.16,
+      "character_id": "char_prototype_01",
+      "physical_state": "Opening the umbrella and gathering under it.",
+      "character_intention": "To protect Max and ensure his comfort."
+    },
+    {
+      "beat_id": "beat_04",
+      "audience_view": "Max humorously interprets the cloud as thinking he is a flower, emphasizing his optimistic and innocent nature.",
+      "posture": "Max speaks with a smile, looking at the cloud with a playful expression.",
+      "emotion": "Amusement and joy",
+      "transition": "onset",
+      "mode": "explain",
+      "gaze": "up",
+      "symbol": "cloud",
+      "framing": "medium",
+      "cue": "onset",
+      "start_time": 10.24,
+      "end_time": 12.36,
+      "cue_time": 10.24,
+      "character_id": "char_prototype_01",
+      "physical_state": "Max speaking and the cloud's presence.",
+      "character_intention": "To find humor in the situation and maintain a positive outlook."
+    }
+  ],
+  "rig_validation": "Performed in Blender using source bone data and evaluated motion."
+}

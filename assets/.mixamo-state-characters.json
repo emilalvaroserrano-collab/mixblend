@@ -1,0 +1,57 @@
+{
+  "version": 1,
+  "completed": {},
+  "failures": [
+    {
+      "itemId": "character:cccc84b6-d072-4972-99da-75c5702e25f6",
+      "name": "Mutant",
+      "page": 1,
+      "index": 3,
+      "type": "character",
+      "attempts": 5,
+      "error": "locator.click: Timeout 5000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.product-results-holder .product-list .product-character').nth(3)\u001b[22m\n",
+      "failedAt": "2026-12-01T04:03:39.428Z"
+    },
+    {
+      "itemId": "character:037852b5-74da-44aa-878b-eccda13e5139",
+      "name": "Remy",
+      "page": 1,
+      "index": 4,
+      "type": "character",
+      "attempts": 5,
+      "error": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.static-modal .modal:visible, .modal.in:visible, .modal[role=\\'dialog\\']:visible, .static-modal:visible').first() to be visible\u001b[22m\n",
+      "failedAt": "2026-12-01T04:05:28.834Z"
+    },
+    {
+      "itemId": "character:efb06b46-a470-49b2-b7da-a06755d4dba7",
+      "name": "Warrok W Kurniawan",
+      "page": 1,
+      "index": 0,
+      "type": "character",
+      "attempts": 5,
+      "error": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.static-modal .modal:visible, .modal.in:visible, .modal[role=\\'dialog\\']:visible, .static-modal:visible').first() to be visible\u001b[22m\n",
+      "failedAt": "2026-12-01T04:10:53.278Z"
+    },
+    {
+      "itemId": "character:6a8a18f1-cb35-4e4b-9b0b-caa20a0101d0",
+      "name": "Maria W/Prop J J Ong",
+      "page": 1,
+      "index": 0,
+      "type": "character",
+      "attempts": 5,
+      "error": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.static-modal .modal:visible, .modal.in:visible, .modal[role=\\'dialog\\']:visible, .static-modal:visible').first() to be visible\u001b[22m\n",
+      "failedAt": "2026-12-01T04:15:14.475Z"
+    },
+    {
+      "itemId": "character:c9012369-6099-4f23-b1e8-e45cbdc23d74",
+      "name": "The Boss",
+      "page": 1,
+      "index": 1,
+      "type": "character",
+      "attempts": 5,
+      "error": "locator.waitFor: Timeout 20000ms exceeded.\nCall log:\n\u001b[2m  - waiting for locator('.static-modal .modal:visible, .modal.in:visible, .modal[role=\\'dialog\\']:visible, .static-modal:visible').first() to be visible\u001b[22m\n",
+      "failedAt": "2026-12-01T04:17:41.239Z"
+    }
+  ],
+  "updatedAt": "2026-12-01T04:17:41.239Z"
+}

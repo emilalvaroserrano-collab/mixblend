@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_003_motion_validation",
+  "agent_id": "creative-director",
+  "created_at": "2026-12-01T00:10:00Z",
+  "input_artifact_references": [
+    "story_analysis.json"
+  ],
+  "output_status": "created",
+  "assumptions": [
+    "All timings are PLANNED segment divisions inherited from story_analysis.json for a synthetic text fixture, NOT measured speech timestamps. There is no narration audio and no audio_analysis.json in this job.",
+    "The 0.0s-10.0s span is a design constraint from job_context.json (planned_duration_seconds = 10.0, fps = 30). Clock source remains 'planned_10s_timeline_not_measured_audio'.",
+    "One character only, as specified by character_count = 1. No second character or concrete pursuer is introduced.",
+    "Environment is a simple ground-and-backdrop, as specified by job_context.json. Plain stage treatment is deliberate: it keeps the gait, the look-around, the crouch, and the exit trajectory legible without clutter, so a complex environment is not required to convey meaning.",
+    "The 'something behind him' remains an implied, off-screen presence (an intuition of being watched/followed), never a shown attacker.",
+    "Representation is a consistent, understated 3D-styled stage performance across all scenes; stylistic continuity is intentional unless a beat explicitly calls for a shift in tension.",
+    "No specific FBX filenames, animation IDs, camera decisions, or asset selections are made here. Assets are described by capability/need only (e.g., a careful-walk locomotion clip), to be resolved by downstream asset/animation agents against the verified registry.",
+    "Because this is a motion-validation fixture, each scene maps to one animatable state so locomotion and reactive transitions can be tested independently."
+  ],
+  "evidence": [
+    "story_analysis.json: five contiguous planned beats cover 0.0s-10.0s with no gaps — beat_001 0.0-2.5, beat_002 2.5-4.0, beat_003 4.0-6.0, beat_004 6.0-7.5, beat_005 7.5-10.0.",
+    "story_analysis.json global_interpretation: 'Approach -> Inciting perception -> Assessment -> Protective reaction -> Resolution' with an emotional through-line of cautious confidence giving way to instinctive alarm, then controlled, furtive escape.",
+    "story_analysis.json key_figurative_readings: 'sensed something behind him' = intuition not visual confirmation; 'lowered his body' = concealment crouch not object pickup; 'sneaked away' = fast quiet covert departure not a loud sprint.",
+    "story_analysis.json: single character, simple ground-and-backdrop setting, no second character or concrete threat specified.",
+    "job_context.json: mode = MODE_B_SYNTHETIC_TEXT_FIXTURE; clock_source = planned_10s_timeline_not_measured_audio; planned_duration_seconds = 10.0; fps = 30; character_count = 1; environment = simple_ground_and_backdrop."
+  ],
+  "unresolved_issues": [
+    "Nature/identity of the 'something behind him' is unspecified; this storyboard keeps it implied and off-screen and does not show a pursuer.",
+    "No audio_analysis.json exists, so all beat timings are planned and cannot be validated against measured speech; downstream agents must preserve the planned label.",
+    "Whether the character checks over one shoulder or turns fully around is left to Character Intelligence / Cinematography; this storyboard specifies intent (a clear rearward check) without fixing the exact mechanics.",
+    "Exact escape direction (straight back, lateral, or diagonal) is not specified; this storyboard specifies intent — away from the sensed threat, quietly and quickly — and a clean exit position at 10s, leaving the precise vector to Spatial Intelligence.",
+    "No assets exist in the registry for these specific actions yet; downstream agents must verify availability rather than assume a matching FBX."
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_001",
+      "narrative_beat_ids": ["beat_001"],
+      "start_time": 0.0,
+      "end_time": 2.5,
+      "visual_intent": "Establish a lone man advancing with restrained, deliberate steps on a plain stage, so the audience reads caution and watchfulness rather than confidence. Build a calm-but-uneasy baseline that makes the coming alarm meaningful.",
+      "representation_type": "3D",
+      "scene_description": "Full-body view of a single character walking forward along a clear path on a simple ground plane with a plain backdrop. Steps are slow, measured, and even, with controlled weight transfer, a slightly forward-attentive head carriage scanning ahead, and subdued arm swing. Silhouette and pace read as deliberate and slow. The space is uncluttered so the gait is the sole focus. Story begins in medias res with the character already in motion.",
+      "required_characters": ["single protagonist (alert, composed, low-level unease)"],
+      "required_actions": ["slow deliberate forward walking", "controlled even weight transfer", "attentive forward head scanning", "restrained subdued arm swing"],
+      "required_environment": "simple ground plane and plain backdrop; open uncluttered space with a clear forward path",
+      "required_props": [],
+      "emotional_direction": "Cautious, focused, controlled, watchful; low-level unease. Calm surface with an undercurrent of tension.",
+      "visual_transition": "Opening state; no incoming transition. Held, steady framing. Outgoing: the steady forward gait is abruptly interrupted at 2.5s by a startled micro-freeze.",
+      "continuity_requirements": "Character begins already in forward locomotion; forward-facing orientation and standing height established here are the baseline for later reorientation and crouch. Ends mid-path at a defined forward position, facing forward, before any alarm."
+    },
+    {
+      "scene_id": "scene_002",
+      "narrative_beat_ids": ["beat_002"],
+      "start_time": 2.5,
+      "end_time": 4.0,
+      "visual_intent": "Deliver a decisive tonal turn: an abrupt, instinctive jolt of alarm as the character senses a presence at his back. Make the sudden change from calm gait to startled awareness unmistakable while keeping the threat invisible.",
+      "representation_type": "3D",
+      "scene_description": "The forward walk halts in a sharp micro-freeze. Tension gathers through the shoulders and upper body; the head begins a quick reorientation back toward what is behind. The perceived threat is never shown — no pursuer, no object, no visible cause appears in the frame. The shift is carried entirely by the character's body language and timing, snapping from controlled motion to held stillness.",
+      "required_characters": ["single protagonist (startled, alert, instinctively wary)"],
+      "required_actions": ["abrupt stop / startle micro-freeze interrupting the walk", "shoulder and upper-body tension", "brief sharp reorientation of attention toward the rear"],
+      "required_environment": "same simple ground plane and plain backdrop as scene_001; no second character and no visible threat element",
+      "required_props": [],
+      "emotional_direction": "Startled, alert, uneasy; a spike of adrenaline and a held micro-freeze. Abrupt rupture of the prior calm.",
+      "visual_transition": "Incoming: hard cut or seamless continuity from the steady gait of scene_001 into an abrupt stillness at 2.5s. Outgoing: the freeze releases into an active head/torso look-around at 4.0s.",
+      "continuity_requirements": "Same character, same ground/backdrop, and same position/orientation as the end of scene_001. Standing height unchanged. The forward-facing orientation begins to break here toward a rearward check, which scene_003 completes."
+    },
+    {
+      "scene_id": "scene_003",
+      "narrative_beat_ids": ["beat_003"],
+      "start_time": 4.0,
+      "end_time": 6.0,
+      "visual_intent": "Escalate the alarm into active assessment: show the character verifying the sensed presence with a clear, tense look-around/check of his surroundings, buying a moment to decide his response.",
+      "representation_type": "3D",
+      "scene_description": "Head and torso rotate to check over the shoulder and around the environment; eyes sweep the surroundings with slight stillness between glances. The body stays poised and ready to react, not yet committed to flight. The plain backdrop allows the checking gesture to read without clutter, and nothing is revealed behind him — the scan confirms only the feeling of a threat, not a visible source.",
+      "required_characters": ["single protagonist (vigilant, tense, scanning, guarded)"],
+      "required_actions": ["head and torso rotation for a rearward/over-shoulder check", "eye sweep of surroundings with brief stillness between glances", "poised guarded body held ready to react"],
+      "required_environment": "same simple ground plane and plain backdrop; uncluttered so the check reads clearly; no visible pursuer",
+      "required_props": [],
+      "emotional_direction": "Vigilant, tense, scanning, guarded; controlled but highly alert. Suspense peaks as the check yields no visible answer.",
+      "visual_transition": "Incoming: the startled freeze of scene_002 releases into sustained rotational scanning at 4.0s. Outgoing: the scan resolves at 6.0s into a downward compression of the body as he drops into cover.",
+      "continuity_requirements": "Standing height maintained through the check; rearward head/torso orientation reached in scene_002 is completed and held here. Position on the ground plane remains essentially fixed during assessment. Sets up the crouch of scene_004."
+    },
+    {
+      "scene_id": "scene_004",
+      "narrative_beat_ids": ["beat_004"],
+      "start_time": 6.0,
+      "end_time": 7.5,
+      "visual_intent": "Translate emotional alarm into a physical survival tactic: a clear, readable drop into a low stealth posture that reduces silhouette and prepares the body mechanically for a fast, quiet escape.",
+      "representation_type": "3D",
+      "scene_description": "Knees bend and hips drop into a crouched, hunched stealth stance. The head lowers relative to the shoulders and the overall silhouette compresses visibly from standing to crouched. Weight settles low and balanced. This is deliberate concealment — a self-protective hiding posture — not a neutral bend and not a bend to pick up an object. No object is introduced.",
+      "required_characters": ["single protagonist (protective, guarded, stealth-focused)"],
+      "required_actions": ["knees bend and hips drop into crouch", "head lowers relative to shoulders", "silhouette compresses", "weight settles low and balanced"],
+      "required_environment": "same simple ground plane and plain backdrop as prior scenes",
+      "required_props": [],
+      "emotional_direction": "Protective, guarded, tense, stealth-focused; suppressing movement and presence as he makes himself harder to see.",
+      "visual_transition": "Incoming: the completed scan of scene_003 flows into a downward drop at 6.0s. Outgoing: from the settled low posture at 7.5s he launches directly into rapid quiet locomotion.",
+      "continuity_requirements": "Same character and location; clear continuous height change from standing to crouched with no jump cuts in posture. The low center of gravity and body orientation established here must be preserved into the escape of scene_005."
+    },
+    {
+      "scene_id": "scene_005",
+      "narrative_beat_ids": ["beat_005"],
+      "start_time": 7.5,
+      "end_time": 10.0,
+      "visual_intent": "Resolve the suspense with a fast but covert retreat. Convey urgency through speed and furtiveness through silence and a low profile — a controlled getaway, not a panicked sprint — with a clean legible exit by 10s.",
+      "representation_type": "3D",
+      "scene_description": "From the lowered stealth posture, the character moves rapidly away in the same crouched profile, using quick low quiet steps. Motion is directed away from the origin of the sensed threat behind him, with minimized noise and no loud stomping or full sprint. The plain ground/backdrop supports a clear exit trajectory. The story closes with the escape in progress and a clean ending pose/position at 10.0s; the threat's identity remains unresolved and is never shown.",
+      "required_characters": ["single protagonist (urgent but controlled, furtive, lingering fear)"],
+      "required_actions": ["rapid low quiet steps away from the sensed threat", "maintain crouched stealth posture during movement", "directional departure to a defined exit position", "minimized noise — no loud running or stomping"],
+      "required_environment": "same simple ground plane and plain backdrop; open space supporting a legible exit trajectory and a clean ending position",
+      "required_props": [],
+      "emotional_direction": "Urgent but controlled, furtive, tense, focused on getting away unseen; lingering fear carried into the ending.",
+      "visual_transition": "Incoming: seamless launch from the settled crouch of scene_005 at 7.5s. Outgoing: end of narration; hold or ease to a clean final pose at 10.0s with no further action specified.",
+      "continuity_requirements": "Crouched height and body orientation from scene_004 must persist at the start of the escape; exit direction should read as away from the rearward threat. Final position at 10.0s must be a stable, defined endpoint consistent with the planned 10.0s duration. No new characters or objects introduced."
+    }
+  ]
+}

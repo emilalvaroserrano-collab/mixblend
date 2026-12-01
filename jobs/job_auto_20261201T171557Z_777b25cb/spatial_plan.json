@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_auto_20261201T171557Z_777b25cb",
+  "agent_id": "spatial-intelligence",
+  "created_at": "2026-12-01T17:17:13.209312+00:00",
+  "input_artifact_references": [
+    "character_performance.json",
+    "environment_plan.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "characters": [
+    {
+      "character_id": "char_mixamo_ch09",
+      "rig_path": "/Users/masterdee/mixamo-studio/assets/characters/char_mixamo_ch09.blend",
+      "skin_type": "textured_weighted_humanoid",
+      "narrative_role": "none"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "actor_origin",
+      "position_m": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "planned_symbols": [
+    {
+      "beat_id": "beat_01",
+      "symbol": "moon",
+      "cue_time": 0.0,
+      "end_time": 11.44
+    },
+    {
+      "beat_id": "beat_02",
+      "symbol": "moon",
+      "cue_time": 11.44,
+      "end_time": 17.72
+    },
+    {
+      "beat_id": "beat_03",
+      "symbol": "moon",
+      "cue_time": 17.72,
+      "end_time": 24.88
+    },
+    {
+      "beat_id": "beat_04",
+      "symbol": "moon",
+      "cue_time": 24.88,
+      "end_time": 33.76
+    },
+    {
+      "beat_id": "beat_05",
+      "symbol": "moon",
+      "cue_time": 33.76,
+      "end_time": 44.82
+    },
+    {
+      "beat_id": "beat_06",
+      "symbol": "moon",
+      "cue_time": 44.82,
+      "end_time": 50.16
+    }
+  ],
+  "offscreen_interaction": "Lead reaction and gaze; one character rig in the current package."
+}

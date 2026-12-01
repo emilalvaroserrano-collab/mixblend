@@ -1,0 +1,53 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T171430Z_b4dd433d",
+  "agent_id": "spatial-intelligence",
+  "created_at": "2026-12-01T17:15:21.632633+00:00",
+  "input_artifact_references": [
+    "character_performance.json",
+    "environment_plan.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "characters": [
+    {
+      "character_id": "char_mixamo_ch09",
+      "rig_path": "/Users/masterdee/mixamo-studio/assets/characters/char_mixamo_ch09.blend",
+      "skin_type": "textured_weighted_humanoid",
+      "narrative_role": "Max"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "actor_origin",
+      "position_m": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "planned_symbols": [
+    {
+      "beat_id": "beat_02",
+      "symbol": "cloud",
+      "cue_time": 2.7199999999999998,
+      "end_time": 6.16
+    },
+    {
+      "beat_id": "beat_03",
+      "symbol": "umbrella",
+      "cue_time": 5.96,
+      "end_time": 10.24
+    },
+    {
+      "beat_id": "beat_04",
+      "symbol": "cloud",
+      "cue_time": 10.040000000000001,
+      "end_time": 12.36
+    }
+  ],
+  "offscreen_interaction": "Lead reaction and gaze; one character rig in the current package."
+}

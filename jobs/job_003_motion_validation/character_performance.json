@@ -1,0 +1,240 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_003_motion_validation",
+  "agent_id": "character-intelligence",
+  "created_at": "2026-12-01T00:15:00Z",
+  "input_artifact_references": [
+    "jobs/job_003_motion_validation/storyboard.json",
+    "jobs/job_003_motion_validation/story_analysis.json",
+    "jobs/job_003_motion_validation/character_registry.json",
+    "jobs/job_003_motion_validation/job_context.json"
+  ],
+  "output_status": "created",
+  "assumptions": [
+    "All timings are PLANNED segment divisions inherited from story_analysis.json and storyboard.json for a synthetic text fixture; there is no narration audio and no audio_analysis.json, so clock_source remains 'planned_10s_timeline_not_measured_audio'. fps = 30.",
+    "Exactly one performer performs in all five scenes: char_prototype_01 (procedural humanoid, 65-bone Mixamo-compatible skeleton). No second character or visible threat is created; the sensed presence stays implied and off-screen.",
+    "Acting is described as desired body language, intention, and state changes only. No FBX filenames, animation IDs, mixamo asset numbers, or clip paths are guessed; Animation Intelligence resolves motion capabilities against the verified registry.",
+    "No lip-sync is requested or implied: narration is third-person and no character speaks on camera. Mouth/face performance stays neutral and non-speaking throughout.",
+    "The exact mechanics of the rearward check (one shoulder versus full torso turn) and the escape vector are open staging choices; directives below fix intent and continuity, not precise angles or world coordinates.",
+    "'Lowered his body' is a concealment crouch, not a bend to pick up an object; no prop is introduced. 'Sneaked away' is a fast quiet covert retreat, not a loud sprint.",
+    "All measured registry facts are honored: 538/538 FBX are animation-only (mesh_count = 0); two skeleton variants exist; bone namespaces vary. This file requests performances, not mesh or clip assignments."
+  ],
+  "evidence": [
+    "storyboard.json: five contiguous scenes map one-to-one to beat_001..beat_005 across 0.0-10.0s with no gaps: 0.0-2.5 careful walk, 2.5-4.0 sudden awareness, 4.0-6.0 look around/back, 6.0-7.5 lower body, 7.5-10.0 quick sneak away.",
+    "story_analysis.json beat_001: cautious, focused, controlled forward walk with restrained arm swing and attentive forward head scanning; emotional baseline of calm-but-uneasy.",
+    "story_analysis.json beat_002: 'Suddenly' = abrupt psychological jolt, startle micro-freeze, shoulder/upper-body tension, sharp reorientation of attention to the rear; threat not visually confirmed.",
+    "story_analysis.json beat_003: active tense look-around to verify the sensed presence; poised body, not yet committed to flight; position essentially fixed.",
+    "story_analysis.json beat_004: knees bend, hips drop, head lowers relative to shoulders, silhouette compresses into a low balanced stealth stance; concealment, not object pickup.",
+    "story_analysis.json beat_005: rapid low quiet steps away from the implied threat, crouched profile maintained, controlled getaway rather than panicked sprint, clean ending pose at 10.0s.",
+    "storyboard.json continuity_requirements: standing height and forward orientation established in scene_001; rearward orientation begun in scene_002 and completed in scene_003; continuous height drop in scene_004; crouched height and orientation carried into the exit in scene_005.",
+    "character_registry.json: char_prototype_01 = single protagonist, mixamo_65bone, procedural_rig, verified_animation_compat true (rig-level), with canonical 'mixamorig:' namespace policy.",
+    "MEASURED (Asset Registry): all 538 FBX mesh_count = 0; 65-bone Mixamo-compatible and 83-bone nonstandard variants; namespaces 'mixamorig:' and 'mixamorig6:'."
+  ],
+  "unresolved_issues": [
+    "No audio_analysis.json: beat boundaries are planned, not measured speech; downstream agents must keep the 'planned' label and not present these timings as transcription-derived.",
+    "Identity/nature of 'something behind him' is unspecified and kept implied; no pursuer performance is authored and none should be added without explicit direction.",
+    "One-shoulder check versus full turn, and straight-back versus lateral/diagonal escape, remain staging choices; directives specify intent, gaze target, and state continuity rather than fixed angles or coordinates.",
+    "No clips are selected yet; rig-level compatibility does not guarantee that a suitable careful-walk, startle, look-around, crouch, or sneak-locomotion motion exists in the library. Asset Registry / Animation Intelligence must verify.",
+    "Namespace normalization ('mixamorig6:' -> canonical 'mixamorig:') is a prerequisite for retargeting onto char_prototype_01 and is not yet confirmed complete.",
+    "Final appearance/mesh of char_prototype_01 is unspecified; performance directions apply to the body rig regardless of final styling."
+  ],
+  "characters": [
+    {
+      "character_id": "char_prototype_01",
+      "role": "single protagonist",
+      "skeleton_variant": "mixamo_65bone",
+      "source": "procedural_rig",
+      "verified_animation_compat": true,
+      "performance_scope": ["beat_001", "beat_002", "beat_003", "beat_004", "beat_005"],
+      "base_state_at_0s": "standing upright, already in forward locomotion, facing the forward path, attention ahead, calm-but-uneasy",
+      "acting_throughline": "cautious confidence -> instinctive alarm -> controlled assessment -> protective concealment -> urgent covert escape",
+      "non_performance_constraints": [
+        "No on-camera speech and no lip-sync to third-person narration.",
+        "No visible threat, pursuer, or prop is introduced by this character's performance.",
+        "One continuous body and one continuous location; no teleport or unexplained height/orientation jump."
+      ],
+      "note": "Identifier is a logical character ID, not an asset filename; see character_registry.json for rig and compatibility details."
+    }
+  ],
+  "per_segment_performance": [
+    {
+      "segment_id": "segment_001",
+      "beat_id": "beat_001",
+      "scene_id": "scene_001",
+      "start_time": 0.0,
+      "end_time": 2.5,
+      "timing_basis": "planned",
+      "character_id": "char_prototype_01",
+      "segment_label": "careful walk",
+      "acting_intention": "Advance while staying alert and not drawing attention; establish a restrained, watchful baseline that makes the later alarm read as a real break.",
+      "emotional_state": "Cautious, focused, controlled, watchful; low-level unease beneath a calm surface.",
+      "posture": "Upright standing height, slightly forward-leaning attentive carriage, compact shoulders; no slouch and no relaxed swagger.",
+      "gaze": "Eyes and head directed along the forward path, subtle scanning ahead; no glance backward yet.",
+      "intensity": {
+        "level": "low-to-moderate",
+        "quality": "restrained, measured, sustained",
+        "note": "Tension is held in the control of the movement, not in large gestures."
+      },
+      "body_language_directives": [
+        "Slow, even, deliberate steps with controlled weight transfer; pace clearly slower than a normal walk.",
+        "Subdued arm swing; avoid energetic or loose limb motion.",
+        "Head carried slightly forward and attentive, scanning the path ahead."
+      ],
+      "gestures": [],
+      "reaction": "None required; this is the baseline state. A undercurrent of unease should be readable but not acted as fear.",
+      "continuity": {
+        "state_before": "No prior context; story starts in medias res with the character already in forward motion.",
+        "state_after": "Standing height, forward-facing orientation, mid-path position, attention ahead; calm-but-uneasy baseline intact.",
+        "incoming_transition": "Opening state; none.",
+        "outgoing_transition": "Steady gait is interrupted at 2.5s by an abrupt startled micro-freeze.",
+        "preserve_for_next_segment": ["standing height", "forward facing orientation", "position on ground plane", "subdued tension baseline"]
+      },
+      "asset_resolution_note": "A careful/slow forward-walk locomotion capability is needed; no filename or animation ID is specified."
+    },
+    {
+      "segment_id": "segment_002",
+      "beat_id": "beat_002",
+      "scene_id": "scene_002",
+      "start_time": 2.5,
+      "end_time": 4.0,
+      "timing_basis": "planned",
+      "character_id": "char_prototype_01",
+      "segment_label": "sudden awareness",
+      "acting_intention": "Detect and locate an intuition of something behind him; make the shift from forward attention to rearward defensive awareness unmistakable without showing any cause.",
+      "emotional_state": "Startled, alert, instinctively wary; an adrenaline spike carried by a held micro-freeze.",
+      "posture": "Forward walk stops sharply; body held still and taut, tension gathering through shoulders and upper body; standing height unchanged.",
+      "gaze": "Attention snaps away from the forward path toward the rear; head begins a quick reorientation back over the shoulder. The gaze seeks but does not confirm a visible source.",
+      "intensity": {
+        "level": "moderate spike, then held",
+        "quality": "abrupt, sharp, then suspended",
+        "note": "The beat plays as a sudden stillness rather than a large flinch; no exaggerated recoil."
+      },
+      "body_language_directives": [
+        "Interrupt locomotion with a crisp startle micro-freeze; feet settle, forward momentum dies immediately.",
+        "Tighten shoulders and upper body visibly while the head begins its rearward turn.",
+        "Carry the change primarily through timing and stillness, not through broad gestures."
+      ],
+      "gestures": [],
+      "reaction": "Instinctive 'being watched' alarm; threat remains implied and off-screen — no pursuer, object, or visible cause.",
+      "continuity": {
+        "state_before": "From segment_001: standing, forward-facing, mid-path, calm-but-uneasy careful gait.",
+        "state_after": "Standing height unchanged; same ground position; forward orientation beginning to break toward rear; alert and tense.",
+        "incoming_transition": "Hard cut or seamless continuity from the steady gait into abrupt stillness at 2.5s.",
+        "outgoing_transition": "Micro-freeze releases into active head/torso look-around at 4.0s.",
+        "preserve_for_next_segment": ["standing height", "same ground position", "task of completing the rearward check", "no visible threat"]
+      },
+      "asset_resolution_note": "A startle / abrupt-stop reaction capability is needed; no filename or animation ID is specified."
+    },
+    {
+      "segment_id": "segment_003",
+      "beat_id": "beat_003",
+      "scene_id": "scene_003",
+      "start_time": 4.0,
+      "end_time": 6.0,
+      "timing_basis": "planned",
+      "character_id": "char_prototype_01",
+      "segment_label": "look around/back",
+      "acting_intention": "Actively verify the sensed presence and gather enough information to choose an escape; buy a moment of assessment under tension.",
+      "emotional_state": "Vigilant, tense, scanning, guarded; controlled but highly alert as the check yields no visible answer.",
+      "posture": "Standing height maintained; torso rotates with the head to complete the rearward/over-shoulder check; body poised and ready to react, feet essentially planted, not yet committed to flight.",
+      "gaze": "Eyes sweep the surroundings with brief stillness between glances, including a clear rearward check. Scan confirms only the feeling of a threat, never a visible source.",
+      "intensity": {
+        "level": "moderate-to-high, contained",
+        "quality": "vigilant, scanning, held ready",
+        "note": "Tension peaks through sustained alertness, not through overt panic."
+      },
+      "body_language_directives": [
+        "Head and torso rotate together enough to read unmistakably as a check of the rear and surroundings.",
+        "Eyes sweep with short pauses between glances; avoid a casual single glance.",
+        "Keep the body poised — weight ready to move, but hold ground position during assessment."
+      ],
+      "gestures": [],
+      "reaction": "No visible answer to the scan; the unresolved feeling drives the protective crouch that follows.",
+      "continuity": {
+        "state_before": "From segment_002: standing, same position, rearward reorientation begun, taut micro-freeze releasing.",
+        "state_after": "Standing height maintained; rearward/checked orientation completed and held; same ground position; assessment resolved into a decision to conceal.",
+        "incoming_transition": "Startled freeze releases into sustained rotational scanning at 4.0s.",
+        "outgoing_transition": "Scan resolves at 6.0s into a downward compression of the body.",
+        "preserve_for_next_segment": ["standing height at start of next segment", "rearward/check orientation", "same ground position", "guarded readiness"]
+      },
+      "asset_resolution_note": "A tense look-around / rearward-check capability is needed; exact one-shoulder versus full-turn mechanics are left to staging. No filename or animation ID is specified."
+    },
+    {
+      "segment_id": "segment_004",
+      "beat_id": "beat_004",
+      "scene_id": "scene_004",
+      "start_time": 6.0,
+      "end_time": 7.5,
+      "timing_basis": "planned",
+      "character_id": "char_prototype_01",
+      "segment_label": "lower body",
+      "acting_intention": "Translate alarm into a physical survival tactic: shrink the silhouette and settle the body low so he becomes harder to see and is mechanically ready for a fast, quiet exit.",
+      "emotional_state": "Protective, guarded, tense, stealth-focused; suppressing movement and presence.",
+      "posture": "Knees bend and hips drop into a crouched, hunched stealth stance; head lowers relative to shoulders; silhouette compresses visibly; weight settles low and balanced. Concealment posture only — no object is introduced or retrieved.",
+      "gaze": "Head remains oriented toward the rear/check direction as it lowers, eyes kept low and watchful rather than dropped to the ground.",
+      "intensity": {
+        "level": "moderate, contained",
+        "quality": "deliberate, compact, controlled",
+        "note": "The drop is purposeful and quiet, not a collapse or a heavy landing."
+      },
+      "body_language_directives": [
+        "Continuous height change from standing to crouched with no jump in posture.",
+        "Compress the silhouette and lower the center of gravity while keeping balance.",
+        "Hold the low stance steady at the end of the beat so it can launch directly into movement."
+      ],
+      "gestures": [],
+      "reaction": "Self-protective concealment in response to the unresolved rearward threat.",
+      "continuity": {
+        "state_before": "From segment_003: standing, checked/rearward orientation, same location, poised and guarded.",
+        "state_after": "Crouched low stance with compressed silhouette; low center of gravity; body orientation preserved for departure.",
+        "incoming_transition": "Completed scan flows into a downward drop at 6.0s.",
+        "outgoing_transition": "From the settled low posture at 7.5s he launches directly into rapid quiet locomotion.",
+        "preserve_for_next_segment": ["crouched height", "low balanced weight", "checked body orientation", "same ground position at start of exit"]
+      },
+      "asset_resolution_note": "A crouch / lower-body concealment capability is needed; not a pickup or neutral bend. No filename or animation ID is specified."
+    },
+    {
+      "segment_id": "segment_005",
+      "beat_id": "beat_005",
+      "scene_id": "scene_005",
+      "start_time": 7.5,
+      "end_time": 10.0,
+      "timing_basis": "planned",
+      "character_id": "char_prototype_01",
+      "segment_label": "quick sneak away",
+      "acting_intention": "Escape undetected and put distance between himself and the sensed threat behind him, quickly and quietly, without turning the retreat into a panicked sprint.",
+      "emotional_state": "Urgent but controlled, furtive, tense, focused on getting away unseen; lingering fear carried into the ending.",
+      "posture": "Crouched stealth profile maintained throughout the departure; low center of gravity, compact silhouette, controlled balance during rapid movement.",
+      "gaze": "Attention oriented away from the implied rearward threat while checking the exit path; furtive, alert, not looking back at a visible pursuer.",
+      "intensity": {
+        "level": "moderate-to-high urgency, controlled",
+        "quality": "fast, low, quiet, furtive",
+        "note": "Speed conveys urgency; silence and low profile convey stealth. No loud stomping or full sprint."
+      },
+      "body_language_directives": [
+        "Rapid low quiet steps away from the origin of the sensed threat, maintaining the crouched profile from segment_004.",
+        "Minimize impact and abruptness in footfalls; the exit reads as covert, not as flight in panic.",
+        "Travel a legible departure trajectory and ease to a stable, defined final pose by 10.0s."
+      ],
+      "gestures": [],
+      "reaction": "Escape in progress at the cut; the threat's identity is never resolved or shown.",
+      "continuity": {
+        "state_before": "From segment_004: crouched height, low balanced weight, checked orientation, same location — the escape launches from this settled posture.",
+        "state_after": "Defined stable exit position in crouched stealth posture at 10.0s; no further action specified.",
+        "incoming_transition": "Seamless launch from the settled crouch at 7.5s.",
+        "outgoing_transition": "End of narration; hold or ease to a clean final pose at 10.0s.",
+        "preserve_for_next_segment": ["end-of-timeline endpoint only; no further beats"]
+      },
+      "asset_resolution_note": "A fast low-profile stealth-locomotion capability is needed, plus a clean ending pose; no filename or animation ID is specified."
+    }
+  ],
+  "continuity_notes": [
+    "Single continuous performer (char_prototype_01) across all five segments; no character swaps, duplicates, or added figures.",
+    "Height arc: standing through segments 001-003 -> continuous visible drop in segment_004 -> crouched held through segment_005. No unexplained jump in body height.",
+    "Orientation arc: forward-facing and moving forward in segment_001 -> reorientation begins in segment_002 -> rearward check completed and held in segment_003 -> orientation preserved into the low stance and exit in segments 004-005.",
+    "Position arc: forward locomotion ends mid-path in segment_001; ground position held through segments 002-004; departure begins from that location in segment_005 and ends at a defined position at 10.0s.",
+    "Emotional arc: cautious baseline -> abrupt startle spike -> sustained vigilant assessment -> protective concealment -> urgent controlled escape, with no return to the opening calm.",
+    "The implied threat remains off-screen in every segment; no performance by this character may reveal, mimic, or acknowledge a visible attacker.",
+    "No speech or lip-sync is performed at any point; all expression is carried by posture, gaze, timing, and locomotion quality."
+  ]
+}

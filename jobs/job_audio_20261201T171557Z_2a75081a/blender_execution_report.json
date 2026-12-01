@@ -1,0 +1,114 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T171557Z_2a75081a",
+  "agent_id": "blender-engineer",
+  "created_at": "2026-12-01T17:18:39.481086+00:00",
+  "input_artifact_references": [
+    "master_timeline.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [
+    "Imported local FBX files and checked bones against the existing rig."
+  ],
+  "unresolved_issues": [],
+  "blend_path": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_2a75081a/production.blend",
+  "applied_clips": [
+    {
+      "asset_id": "anim_idle_8e0da611a2b8",
+      "clip_id": "clip_01",
+      "action": "Motion Carrying A Box",
+      "scene_frames": [
+        1,
+        340
+      ],
+      "channels_mapped": 520,
+      "required_joints_verified": 20,
+      "max_rest_axis_delta_degrees": 13.41,
+      "rotation_basis_adjusted_joints": 40,
+      "import_fps": 24.0,
+      "action_frames": [
+        1.0,
+        152.0
+      ],
+      "root_travel_xy_m": [
+        1.668930060816365e-08,
+        1.1920870957027319e-09
+      ]
+    },
+    {
+      "asset_id": "anim_idle_022491b50622",
+      "clip_id": "clip_02",
+      "action": "Motion Neutral Idle",
+      "scene_frames": [
+        332,
+        1119
+      ],
+      "channels_mapped": 520,
+      "required_joints_verified": 20,
+      "max_rest_axis_delta_degrees": 13.41,
+      "rotation_basis_adjusted_joints": 40,
+      "import_fps": 24.0,
+      "action_frames": [
+        1.0,
+        133.0
+      ],
+      "root_travel_xy_m": [
+        -3.5762786065873797e-09,
+        1.5497207073167374e-08
+      ]
+    },
+    {
+      "asset_id": "anim_idle_ee2d1ac3e280",
+      "clip_id": "clip_03",
+      "action": "Motion Pointing Behind With Thumb",
+      "scene_frames": [
+        1111,
+        1198
+      ],
+      "channels_mapped": 520,
+      "required_joints_verified": 20,
+      "max_rest_axis_delta_degrees": 13.41,
+      "rotation_basis_adjusted_joints": 40,
+      "import_fps": 24.0,
+      "action_frames": [
+        1.0,
+        87.0
+      ],
+      "root_travel_xy_m": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "asset_id": "anim_idle_6e77babf378c",
+      "clip_id": "clip_04",
+      "action": "Motion Happy Idle Variation 2",
+      "scene_frames": [
+        1190,
+        1773
+      ],
+      "channels_mapped": 520,
+      "required_joints_verified": 20,
+      "max_rest_axis_delta_degrees": 13.41,
+      "rotation_basis_adjusted_joints": 40,
+      "import_fps": 24.0,
+      "action_frames": [
+        1.0,
+        71.0
+      ],
+      "root_travel_xy_m": [
+        -2.223253261490754e-07,
+        -6.234646434677416e-07
+      ]
+    }
+  ],
+  "warnings": [],
+  "scene_frames": [
+    1,
+    1772
+  ],
+  "fps": 30,
+  "fps_base": 1.0,
+  "narration_packed": true
+}

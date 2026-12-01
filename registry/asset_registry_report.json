@@ -1,0 +1,312 @@
+{
+ "schema_version": "1.0",
+ "agent_id": "asset-registry",
+ "job_id": "job_003_motion_validation",
+ "output_status": "passed",
+ "generated_at": "2026-12-01T15:48:58.830640+00:00",
+ "verification_scope": "registry integrity, status counts, semantic/measured separation, incremental cache, selective retrieval",
+ "source_artifacts": {
+  "compact_registry": "registry/animation_registry.json",
+  "detail_registry": "registry/animation_registry_detail.json",
+  "sqlite_cache": "registry/animation_index.sqlite3",
+  "stats": "registry/registry_stats.json",
+  "registry_generated_at": "2026-12-01T15:48:24.061070+00:00",
+  "registry_schema_version": "1.0"
+ },
+ "verified_counts": {
+  "registry_count": 538,
+  "detail_count": 538,
+  "sqlite_row_count": 538,
+  "stats_total": 538,
+  "unique_asset_ids": 538,
+  "unique_verified_paths": 538,
+  "verified_paths_existing": 538,
+  "verified_paths_missing": 0,
+  "verified_paths_not_regular_files": 0,
+  "relative_paths_existing_from_project_root": 538,
+  "relative_paths_missing": 0,
+  "status_counts": {
+   "ok": 538
+  },
+  "category_counts": {
+   "idle": 214,
+   "walk": 324
+  },
+  "status_counts_consistent_across_compact_detail_sqlite_stats": true,
+  "stale_entries": 0
+ },
+ "semantic_measured_separation": {
+  "verified": true,
+  "compact_record_keys": [
+   "asset_id",
+   "category",
+   "compatibility",
+   "relative_path",
+   "semantic",
+   "status",
+   "technical",
+   "verified_path"
+  ],
+  "detail_record_keys": [
+   "asset_id",
+   "category",
+   "compatibility",
+   "evidence",
+   "filename",
+   "indexed_at",
+   "measured",
+   "mtime_ns",
+   "relative_path",
+   "schema_version",
+   "semantic",
+   "sha256",
+   "size_bytes",
+   "status",
+   "verified_path"
+  ],
+  "semantic_keys": [
+   "description",
+   "energy",
+   "intent_summary",
+   "locomotion_direction",
+   "loopable_candidate",
+   "name_words",
+   "posture",
+   "source",
+   "tags"
+  ],
+  "measured_technical_keys_in_compact": [
+   "bone_count",
+   "duration_frames",
+   "duration_seconds_estimated",
+   "foot_contact",
+   "frame_end",
+   "frame_start",
+   "mesh_count",
+   "pose_delta_m",
+   "root_motion"
+  ],
+  "compact_records_with_raw_measured_block": 0,
+  "compact_records_with_raw_frame_samples": 0,
+  "compact_descriptions_with_serialized_numeric_samples": 0,
+  "detail_records_with_both_semantic_and_measured": 538,
+  "detail_records_with_raw_frame_samples_isolated_in_measured": 538,
+  "raw_sample_data_absent_from_compact_export": true,
+  "note": "Compact shareable export contains only semantic text/tags plus derived technical scalars; raw per-frame samples and probe evidence remain only in the full detail file and SQLite cache. No FBX binary content is present in any JSON artifact."
+ },
+ "incremental_cache_result": {
+  "command": "python3 engine/index_assets.py --limit 1",
+  "refresh_flag_used": false,
+  "files_discovered": 1,
+  "changed_or_new_files_needing_probes": 0,
+  "blender_chunks_invoked": 0,
+  "new_probe_count": 0,
+  "asset_count_after_run": 538,
+  "status_counts_after_run": {
+   "ok": 538
+  },
+  "result": "pass",
+  "note": "Cache hit: no Blender probe invoked; deterministic re-export preserved all 538 assets without reindexing."
+ },
+ "retrieval_examples": {
+  "command": "python3 engine/registry_query.py --intent 'careful walk then look around then crouch and sneak away' --top 6",
+  "registry_count": 538,
+  "returned": 6,
+  "query_tags_detected": [
+   "crouch",
+   "look",
+   "sneak",
+   "walk"
+  ],
+  "returned_verified_paths_all_exist": true,
+  "candidates": [
+   {
+    "asset_id": "anim_walk_88fb2497c072",
+    "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Walking Forward, Looking Right.fbx",
+    "name": "walking forward looking right",
+    "description": "walking forward looking right — low posture, in_place root travel, low energy, ~0.03s at 30fps assumption.",
+    "tags": [
+     "look",
+     "walk"
+    ],
+    "posture": "low",
+    "direction": "in_place",
+    "energy": "low",
+    "duration_seconds_estimated": 0.033,
+    "frame_range": [
+     1,
+     2
+    ],
+    "root_motion_m": 0.0,
+    "foot_contact": {
+     "left_contact_ratio": 1.0,
+     "right_contact_ratio": 1.0,
+     "baseline_foot_height_m": 0.1457
+    },
+    "score": 21.61
+   },
+   {
+    "asset_id": "anim_idle_381e4543d4af",
+    "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Crouching Looking Over Object With Bow.fbx",
+    "name": "crouching looking over object with bow",
+    "description": "crouching looking over object with bow — crouched posture, in_place root travel, low energy, ~4.4s at 30fps assumption.",
+    "tags": [
+     "crouch",
+     "look"
+    ],
+    "posture": "crouched",
+    "direction": "in_place",
+    "energy": "low",
+    "duration_seconds_estimated": 4.4,
+    "frame_range": [
+     1,
+     133
+    ],
+    "root_motion_m": 0.0,
+    "foot_contact": {
+     "left_contact_ratio": 1.0,
+     "right_contact_ratio": 1.0,
+     "baseline_foot_height_m": 0.1331
+    },
+    "score": 21.52
+   },
+   {
+    "asset_id": "anim_idle_6605ee6b618a",
+    "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Crouching Looking Around With Bow.fbx",
+    "name": "crouching looking around with bow",
+    "description": "crouching looking around with bow — crouched posture, in_place root travel, low energy, ~4.67s at 30fps assumption.",
+    "tags": [
+     "crouch",
+     "look"
+    ],
+    "posture": "crouched",
+    "direction": "in_place",
+    "energy": "low",
+    "duration_seconds_estimated": 4.667,
+    "frame_range": [
+     1,
+     141
+    ],
+    "root_motion_m": 0.0,
+    "foot_contact": {
+     "left_contact_ratio": 1.0,
+     "right_contact_ratio": 1.0,
+     "baseline_foot_height_m": 0.1331
+    },
+    "score": 21.47
+   },
+   {
+    "asset_id": "anim_idle_abc486439c02",
+    "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Crouch Idle Looking Around.fbx",
+    "name": "crouch idle looking around",
+    "description": "crouch idle looking around — crouched posture, in_place root travel, low energy, ~5.27s at 30fps assumption.",
+    "tags": [
+     "crouch",
+     "idle",
+     "look"
+    ],
+    "posture": "crouched",
+    "direction": "in_place",
+    "energy": "low",
+    "duration_seconds_estimated": 5.267,
+    "frame_range": [
+     1,
+     159
+    ],
+    "root_motion_m": 0.0,
+    "foot_contact": {
+     "left_contact_ratio": 1.0,
+     "right_contact_ratio": 0.417,
+     "baseline_foot_height_m": 0.1328
+    },
+    "score": 21.35
+   },
+   {
+    "asset_id": "anim_walk_8943cdf8efb8",
+    "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Careful Walk.fbx",
+    "name": "careful walk",
+    "description": "careful walk — low posture, backward root travel, medium energy, ~1.97s at 30fps assumption.",
+    "tags": [
+     "sneak",
+     "walk"
+    ],
+    "posture": "low",
+    "direction": "backward",
+    "energy": "medium",
+    "duration_seconds_estimated": 1.967,
+    "frame_range": [
+     1,
+     60
+    ],
+    "root_motion_m": 1.1529,
+    "foot_contact": {
+     "left_contact_ratio": 0.417,
+     "right_contact_ratio": 0.458,
+     "baseline_foot_height_m": 0.1326
+    },
+    "score": 19.99
+   },
+   {
+    "asset_id": "anim_idle_692c85040dec",
+    "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Rifle Crouch Idle To Crouch Walk.fbx",
+    "name": "rifle crouch idle to crouch walk",
+    "description": "rifle crouch idle to crouch walk — crouched posture, vertical root travel, medium energy, ~1.93s at 30fps assumption.",
+    "tags": [
+     "crouch",
+     "idle",
+     "walk"
+    ],
+    "posture": "crouched",
+    "direction": "vertical",
+    "energy": "medium",
+    "duration_seconds_estimated": 1.933,
+    "frame_range": [
+     1,
+     59
+    ],
+    "root_motion_m": 0.4287,
+    "foot_contact": {
+     "left_contact_ratio": 0.875,
+     "right_contact_ratio": 0.625,
+     "baseline_foot_height_m": 0.1128
+    },
+    "score": 19.99
+   }
+  ]
+ },
+ "unresolved_issues": [
+  {
+   "id": "ISSUE-001",
+   "severity": "warning",
+   "scope": "retrieval_examples",
+   "description": "Top-scoring candidate anim_walk_88fb2497c072 is a degenerate 1-frame clip (frame_start=1, frame_end=2, duration_frames=1, ~0.033s at the 30fps assumption) yet scores 21.61 because scoring rewards tag overlap and near-2s duration only weakly. Downstream selection should apply a minimum-duration or minimum-frame filter.",
+   "blocks_job": false
+  },
+  {
+   "id": "ISSUE-002",
+   "severity": "info",
+   "scope": "retrieval_examples",
+   "description": "registry_query.py performs flat tag-OR candidate retrieval; it does not resolve the four-beat temporal sequence in the test intent ('careful walk -> look around -> crouch -> sneak away'). Ordering and continuity must be assembled by downstream planning agents from asset_id + verified_path.",
+   "blocks_job": false
+  },
+  {
+   "id": "ISSUE-003",
+   "severity": "info",
+   "scope": "semantic_measured_separation",
+   "description": "Semantic tags/descriptions are deterministic inferences from filename tokens plus measured motion (source recorded per record); they were not human/visually verified in this job. Measured fields are Blender-derived with evidence recorded in the detail file; frame-by-frame re-verification was out of scope.",
+   "blocks_job": false
+  },
+  {
+   "id": "ISSUE-004",
+   "severity": "info",
+   "scope": "registry_coverage",
+   "description": "assets/characters, environments, backgrounds, props and audio are empty; only the animation registry (538 assets) exists to verify. character/environment/prop/audio registries were not produced in this job.",
+   "blocks_job": false
+  }
+ ],
+ "data_handling": {
+  "fbx_contents_sent_to_agents": false,
+  "full_registry_sent_to_agents": false,
+  "retrieval_payload_limited_to_top_n": 6
+ }
+}

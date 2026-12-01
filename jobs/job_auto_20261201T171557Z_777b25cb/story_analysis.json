@@ -1,0 +1,116 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_auto_20261201T171557Z_777b25cb",
+  "agent_id": "story-intelligence",
+  "created_at": "2026-12-01T17:17:00.845712+00:00",
+  "input_artifact_references": [
+    "audio_analysis.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [
+    "Full transcript in a fresh request. Beat times copied from Whisper phrases."
+  ],
+  "unresolved_issues": [],
+  "global_interpretation": {
+    "summary": "The narrative contrasts the moon's harsh, cratered surface with Earth's lush, vibrant landscape, emphasizing the moon's unique geological history, lack of atmosphere, and frequent asteroid impacts. The moon's stark contrast serves as a metaphor for the harsh realities of the cosmos.",
+    "intended_meaning": "To highlight the differences between Earth and the moon, and to underscore the moon's inhospitable nature.",
+    "figurative_language": "The phrase 'stark contrast' is used figuratively to emphasize the significant differences between the two planets.",
+    "final_payoff": "The moon stands as a testament to the harsh realities of the cosmos, contrasting with Earth's vibrant and life-supporting environment."
+  },
+  "beats": [
+    {
+      "start_phrase": 1,
+      "event": "Introduction of the moon's surface characteristics",
+      "meaning": "The moon's surface is described as cratered and pitted, highlighting its harsh and inhospitable nature.",
+      "purpose": "To set the stage for the moon's unique geological features.",
+      "emotion": "Curiosity and wonder about the moon's surface.",
+      "character_intention": "To inform the audience about the moon's surface features.",
+      "physical_state": "The moon's surface is described as cratered and pitted, with a thin exosphere.",
+      "beat_id": "beat_01",
+      "start_time": 0,
+      "end_time": 11.44,
+      "last_phrase": 5,
+      "transcript_excerpt": "Imagine a world where the sky is always the same, where the ground is pockmarked by countless craters. This is the moon, Earth's closest neighbor, and it's vastly different from our planet."
+    },
+    {
+      "start_phrase": 6,
+      "event": "Explanation of the moon's surface features",
+      "meaning": "The moon's surface is explained as being cratered and pitted due to impacts by asteroids and meteorites.",
+      "purpose": "To provide a scientific explanation for the moon's surface features.",
+      "emotion": "Interest and amazement at the moon's geological history.",
+      "character_intention": "To educate the audience about the moon's geological past.",
+      "physical_state": "The moon's surface is described as cratered and pitted, with a thin exosphere.",
+      "beat_id": "beat_02",
+      "start_time": 11.44,
+      "end_time": 17.72,
+      "last_phrase": 8,
+      "transcript_excerpt": "The moon's surface is cratered and pitted from impacts by asteroids, meteorites, and comets."
+    },
+    {
+      "start_phrase": 9,
+      "event": "Description of the moon's atmosphere",
+      "meaning": "The moon's atmosphere is described as a thin exosphere that cannot support life as we know it.",
+      "purpose": "To emphasize the moon's inhospitable environment.",
+      "emotion": "Realization of the moon's harsh conditions.",
+      "character_intention": "To highlight the moon's lack of atmosphere and its implications for life.",
+      "physical_state": "The moon's atmosphere is described as a thin exosphere.",
+      "beat_id": "beat_03",
+      "start_time": 17.72,
+      "end_time": 24.88,
+      "last_phrase": 11,
+      "transcript_excerpt": "Unlike Earth, it has a very thin and tenuous atmosphere called an exosphere, which cannot support life as we know it."
+    },
+    {
+      "start_phrase": 12,
+      "event": "Explanation of the moon's tidal locking",
+      "meaning": "The moon's tidal locking is explained, with the same side always facing Earth and the other side often called the dark side.",
+      "purpose": "To provide context for the moon's unique geological features.",
+      "emotion": "Interest in the moon's unique characteristics.",
+      "character_intention": "To inform the audience about the moon's tidal locking and its implications.",
+      "physical_state": "The moon's surface is described as cratered and pitted, with a thin exosphere.",
+      "beat_id": "beat_04",
+      "start_time": 24.88,
+      "end_time": 33.76,
+      "last_phrase": 14,
+      "transcript_excerpt": "The moon is tidally locked, meaning the same side always faces Earth, while the foreside, often called the dark side, faces away."
+    },
+    {
+      "start_phrase": 15,
+      "event": "Summary of the moon's characteristics",
+      "meaning": "The moon's unique geological history, lack of atmosphere, and frequent asteroid impacts are summarized, emphasizing its stark contrast to Earth.",
+      "purpose": "To reinforce the contrast between the moon and Earth.",
+      "emotion": "Appreciation for the moon's unique nature.",
+      "character_intention": "To conclude the description of the moon's characteristics.",
+      "physical_state": "The moon's surface is described as cratered and pitted, with a thin exosphere.",
+      "beat_id": "beat_05",
+      "start_time": 33.76,
+      "end_time": 44.82,
+      "last_phrase": 17,
+      "transcript_excerpt": "This unique geological history, lack of atmosphere, and frequent asteroid impacts make the moon's surface a stark contrast to the lush, vibrant landscape of our home planet."
+    },
+    {
+      "start_phrase": 18,
+      "event": "Conclusion and final lesson",
+      "meaning": "The moon is described as a testament to the harsh realities of the cosmos, contrasting with Earth's vibrant and life-supporting environment.",
+      "purpose": "To draw a final comparison between the moon and Earth, emphasizing the moon's harsh conditions.",
+      "emotion": "Reflection on the moon's harsh environment and its implications.",
+      "character_intention": "To conclude the narrative with a final lesson.",
+      "physical_state": "The moon's surface is described as cratered and pitted, with a thin exosphere.",
+      "beat_id": "beat_06",
+      "start_time": 44.82,
+      "end_time": 50.16,
+      "last_phrase": 20,
+      "transcript_excerpt": "In the void of space, the moon stands as a testament to the harsh realities of the The Cosmos"
+    }
+  ],
+  "reasoning": {
+    "model": "qwen2.5:7b",
+    "roles": [
+      "story-intelligence"
+    ],
+    "attempts": 1,
+    "prompt_tokens": 891,
+    "output_tokens": 943
+  }
+}

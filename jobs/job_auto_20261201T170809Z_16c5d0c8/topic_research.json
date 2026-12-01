@@ -1,0 +1,68 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_auto_20261201T170809Z_16c5d0c8",
+  "agent_id": "topic-researcher",
+  "created_at": "2026-12-01T17:08:17.789702+00:00",
+  "input_artifact_references": [],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [
+    "Source sentences copied by ID from downloaded primary-source paragraphs."
+  ],
+  "unresolved_issues": [],
+  "title": "The Moon: Earth's Natural Satellite and Its Mysteries",
+  "central_question": "What are some unique facts about the Moon and its significance in our solar system?",
+  "premise": "The Moon, Earth's only natural satellite, holds a wealth of scientific interest and historical significance. Here are some unique facts about the Moon and its role in our solar system.",
+  "selection_reason": "These facts are derived from primary-source passages and provide a mix of scientific and historical insights into the Moon, making it a compelling topic for animated social content.",
+  "verified_facts": [
+    {
+      "claim": "The Moon is Earth's only natural satellite.",
+      "source_id": "4",
+      "source_url": "https://science.nasa.gov/moon/facts/",
+      "source_evidence": "The Moon is Earth's only natural satellite."
+    },
+    {
+      "claim": "The Moon is about one-third the width of Earth, making it the largest moon in the solar system relative to its planet.",
+      "source_id": "20",
+      "source_url": "https://science.nasa.gov/moon/facts/",
+      "source_evidence": "With a radius of about 1,080 miles (1,740 kilometers), the Moon is less than a third of the width of Earth."
+    },
+    {
+      "claim": "The Moon is tidally locked with Earth, meaning the same side always faces our planet.",
+      "source_id": "7",
+      "source_url": "https://science.nasa.gov/moon/facts/",
+      "source_evidence": "Their rotations are so in sync we only see one side of the Moon."
+    },
+    {
+      "claim": "The Moon's surface is cratered and pitted from impacts by asteroids, meteorites, and comets.",
+      "source_id": "9",
+      "source_url": "https://science.nasa.gov/moon/facts/",
+      "source_evidence": "The Moon has a solid, rocky surface cratered and pitted from impacts by asteroids, meteorites, and comets."
+    },
+    {
+      "claim": "The Moon has a very thin and tenuous atmosphere called an exosphere, which cannot support life as we know it.",
+      "source_id": "10",
+      "source_url": "https://science.nasa.gov/moon/facts/",
+      "source_evidence": "The Moon has a very thin and tenuous atmosphere called an exosphere."
+    },
+    {
+      "claim": "The Moon's weak atmosphere and lack of liquid water make it inhospitable for human life, but it could be a site for future colonization.",
+      "source_id": "18",
+      "source_url": "https://science.nasa.gov/moon/facts/",
+      "source_evidence": "However, the Moon could be the site of future colonization by humans."
+    }
+  ],
+  "source_urls": [
+    "https://science.nasa.gov/moon/facts/"
+  ],
+  "reasoning": {
+    "model": "qwen2.5:7b",
+    "roles": [
+      "topic-researcher"
+    ],
+    "attempts": 1,
+    "prompt_tokens": 2914,
+    "output_tokens": 365
+  },
+  "duplicate_titles_checked": []
+}

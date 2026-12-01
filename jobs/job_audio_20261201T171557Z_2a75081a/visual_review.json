@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T171557Z_2a75081a",
+  "agent_id": "quality-control",
+  "created_at": "2026-12-01T17:19:48.618257+00:00",
+  "input_artifact_references": [
+    "preview_frames.json",
+    "storyboard.json",
+    "quality_report.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "status": "sampled_stills_reviewed",
+  "review_method": "Independent visual inspection of rendered stills",
+  "observation": "At 36.93 s the lead holds the stones. At 37.80 s both stones are near the floor. At 54.33 s the lead stands upright with the props gone. The storyboard identifies the stones as past regrets and future worries.",
+  "preview_times_seconds": [
+    36.93333333333333,
+    37.8,
+    54.333333333333336
+  ],
+  "full_motion_visual_review": false,
+  "blend_sha256": "1c9710b2c741b39664b3abf38abec4415381725b7315ddf755abd07da6053c5f"
+}

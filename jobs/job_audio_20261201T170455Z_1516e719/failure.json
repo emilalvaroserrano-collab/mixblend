@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T170455Z_1516e719",
+  "agent_id": "main-director",
+  "created_at": "2026-12-01T17:05:40.402055+00:00",
+  "input_artifact_references": [],
+  "output_status": "failed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "error": "Independent QC or artifact validation failed. See /Users/masterdee/mixamo-studio/jobs/job_audio_20261201T170455Z_1516e719/quality_report.json."
+}

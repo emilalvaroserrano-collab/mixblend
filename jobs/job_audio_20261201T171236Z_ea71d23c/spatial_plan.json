@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T171236Z_ea71d23c",
+  "agent_id": "spatial-intelligence",
+  "created_at": "2026-12-01T17:14:34.655282+00:00",
+  "input_artifact_references": [
+    "character_performance.json",
+    "environment_plan.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "characters": [
+    {
+      "character_id": "char_mixamo_ch09",
+      "rig_path": "/Users/masterdee/mixamo-studio/assets/characters/char_mixamo_ch09.blend",
+      "skin_type": "textured_weighted_humanoid",
+      "narrative_role": "neutral"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "actor_origin",
+      "position_m": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "planned_symbols": [
+    {
+      "beat_id": "beat_01",
+      "symbol": "stones",
+      "cue_time": 0.0,
+      "end_time": 11.24
+    },
+    {
+      "beat_id": "beat_02",
+      "symbol": "stones",
+      "cue_time": 11.040000000000001,
+      "end_time": 37.2
+    },
+    {
+      "beat_id": "beat_03",
+      "symbol": "stones",
+      "cue_time": 37.0,
+      "end_time": 45.84
+    },
+    {
+      "beat_id": "beat_04",
+      "symbol": "stones",
+      "cue_time": 45.64,
+      "end_time": 58.88
+    }
+  ],
+  "offscreen_interaction": "Lead reaction and gaze; one character rig in the current package."
+}

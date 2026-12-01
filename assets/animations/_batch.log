@@ -1,0 +1,1012 @@
+[1/26] === idle === 2026-12-01 14:12:42
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+Using primary character: Ch09_nonPBR (6354c284-4547-4dc2-8bdc-9ec3768bbdc4)
+Found 470 animation(s) for keyword: idle
+[1/470] Preparing Transition From Fight Idle To Standing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Transition From Fight Idle To Standing Idle.fbx
+  Waiting 30.0s before the next animation.
+[2/470] Preparing Transition From Action Idle To Fight Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Transition From Action Idle To Fight Idle.fbx
+  Waiting 30.0s before the next animation.
+[3/470] Preparing Transition From Action Idle To Standing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Transition From Action Idle To Standing Idle.fbx
+  Waiting 30.0s before the next animation.
+[4/470] Preparing Transition From Standing Idle To Fight Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Transition From Standing Idle To Fight Idle.fbx
+  Waiting 30.0s before the next animation.
+[5/470] Preparing Standing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Standing Idle.fbx
+  Waiting 30.0s before the next animation.
+[6/470] Preparing Standing Short Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Standing Short Idle.fbx
+  Waiting 30.0s before the next animation.
+[7/470] Preparing Weight Shift Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Weight Shift Idle.fbx
+  Waiting 30.0s before the next animation.
+[8/470] Preparing Standing Idle
+  Skipping existing non-empty file: /Users/masterdee/mixamo-studio/assets/animations/idle/Standing Idle.fbx
+[9/470] Preparing Breathing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Breathing Idle.fbx
+  Waiting 30.0s before the next animation.
+[10/470] Preparing Kneeling Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Kneeling Idle.fbx
+  Waiting 30.0s before the next animation.
+[11/470] Preparing Standing Idle
+  Skipping existing non-empty file: /Users/masterdee/mixamo-studio/assets/animations/idle/Standing Idle.fbx
+[12/470] Preparing Standing Idle
+  Skipping existing non-empty file: /Users/masterdee/mixamo-studio/assets/animations/idle/Standing Idle.fbx
+[13/470] Preparing Sad Idle Variation 1
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Sad Idle Variation 1.fbx
+  Waiting 30.0s before the next animation.
+[14/470] Preparing Neutral Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Neutral Idle.fbx
+  Waiting 30.0s before the next animation.
+[15/470] Preparing Female Orc Standing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Female Orc Standing Idle.fbx
+  Waiting 30.0s before the next animation.
+[16/470] Preparing Happy Idle Variation 2
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Mixamo returned HTTP 429; waiting 1.0s before retry 1/8.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Happy Idle Variation 2.fbx
+  Waiting 30.0s before the next animation.
+[17/470] Preparing Great Sword Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Great Sword Idle.fbx
+  Waiting 30.0s before the next animation.
+[18/470] Preparing Female Dwarf Idle Var. 3
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Female Dwarf Idle Var. 3.fbx
+  Waiting 30.0s before the next animation.
+[19/470] Preparing Male Orc Standing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Male Orc Standing Idle.fbx
+  Waiting 30.0s before the next animation.
+[20/470] Preparing Hanging From A Ledge Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Hanging From A Ledge Idle.fbx
+  Waiting 30.0s before the next animation.
+[21/470] Preparing Great Sword Admiring Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Great Sword Admiring Idle.fbx
+  Waiting 30.0s before the next animation.
+[22/470] Preparing Big Vegas Defeat Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Big Vegas Defeat Idle.fbx
+  Waiting 30.0s before the next animation.
+[23/470] Preparing Female Ninja Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Female Ninja Idle.fbx
+  Waiting 30.0s before the next animation.
+[24/470] Preparing Happy Idle Variation 1
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Happy Idle Variation 1.fbx
+  Waiting 30.0s before the next animation.
+[25/470] Preparing Female Ninja Idle Var. 2
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Female Ninja Idle Var. 2.fbx
+  Waiting 30.0s before the next animation.
+[26/470] Preparing Female Ninja Idle Var. 3
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Female Ninja Idle Var. 3.fbx
+  Waiting 30.0s before the next animation.
+[27/470] Preparing Rifle Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Rifle Idle.fbx
+  Waiting 30.0s before the next animation.
+[28/470] Preparing Female Dwarf Standing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Female Dwarf Standing Idle.fbx
+  Waiting 30.0s before the next animation.
+[29/470] Preparing Female Idle To Twist Right Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Female Idle To Twist Right Idle.fbx
+  Waiting 30.0s before the next animation.
+[30/470] Preparing Laying On A Bed Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Laying On A Bed Idle.fbx
+  Waiting 30.0s before the next animation.
+[31/470] Preparing Mutant Stretching Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Mutant Stretching Idle.fbx
+  Waiting 30.0s before the next animation.
+[32/470] Preparing Old Man Standing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Old Man Standing Idle.fbx
+  Waiting 30.0s before the next animation.
+[33/470] Preparing Big Vegas Victory Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Big Vegas Victory Idle.fbx
+  Waiting 30.0s before the next animation.
+[34/470] Preparing Standing Idle- Loop
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Standing Idle- Loop.fbx
+  Waiting 30.0s before the next animation.
+[35/470] Preparing Female Ninja Idle Var. 1
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Female Ninja Idle Var. 1.fbx
+  Waiting 30.0s before the next animation.
+[36/470] Preparing Great Sword Strike A Pose Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Great Sword Strike A Pose Idle.fbx
+  Waiting 30.0s before the next animation.
+[37/470] Preparing Injured Standard Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Injured Standard Idle.fbx
+  Waiting 30.0s before the next animation.
+[38/470] Preparing Great Sword Look Around Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Great Sword Look Around Idle.fbx
+  Waiting 30.0s before the next animation.
+[39/470] Preparing Great Sword Look Around Idle
+  Skipping existing non-empty file: /Users/masterdee/mixamo-studio/assets/animations/idle/Great Sword Look Around Idle.fbx
+[40/470] Preparing Unarmed Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Unarmed Idle.fbx
+  Waiting 30.0s before the next animation.
+[41/470] Preparing Rifle Idle Looking Around
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Rifle Idle Looking Around.fbx
+  Waiting 30.0s before the next animation.
+[42/470] Preparing Male Boxing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Male Boxing Idle.fbx
+  Waiting 30.0s before the next animation.
+[43/470] Preparing Female Dwarf Idle Var. 1
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Female Dwarf Idle Var. 1.fbx
+  Waiting 30.0s before the next animation.
+[44/470] Preparing Female Dwarf Idle Var. 2
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Female Dwarf Idle Var. 2.fbx
+  Waiting 30.0s before the next animation.
+[45/470] Preparing Rifle Standing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Rifle Standing Idle.fbx
+  Waiting 30.0s before the next animation.
+[46/470] Preparing Standing Idle Holding Suitcase
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Standing Idle Holding Suitcase.fbx
+  Waiting 30.0s before the next animation.
+[47/470] Preparing Warrior Stretching Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Warrior Stretching Idle.fbx
+  Waiting 30.0s before the next animation.
+[48/470] Preparing Holding A Full Wheelbarrow Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Holding A Full Wheelbarrow Idle.fbx
+  Waiting 30.0s before the next animation.
+[49/470] Preparing Sporty Granny Vicotry Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Sporty Granny Vicotry Idle.fbx
+  Waiting 30.0s before the next animation.
+[50/470] Preparing Standing Idle Unarmed
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Standing Idle Unarmed.fbx
+  Waiting 30.0s before the next animation.
+[51/470] Preparing Drunk Idle Variation Hiccup
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Drunk Idle Variation Hiccup.fbx
+  Waiting 30.0s before the next animation.
+[52/470] Preparing Offensive Soccer Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Offensive Soccer Idle.fbx
+  Waiting 30.0s before the next animation.
+[53/470] Preparing Sword And Shield Look Around Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Sword And Shield Look Around Idle.fbx
+  Waiting 30.0s before the next animation.
+[54/470] Preparing Injured Stumbling Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Injured Stumbling Idle.fbx
+  Waiting 30.0s before the next animation.
+[55/470] Preparing Crouch Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Crouch Idle.fbx
+  Waiting 30.0s before the next animation.
+[56/470] Preparing Ready To Combat To Defensive Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Ready To Combat To Defensive Idle.fbx
+  Waiting 30.0s before the next animation.
+[57/470] Preparing Male Fight Idle Boxing Stance
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Male Fight Idle Boxing Stance.fbx
+  Waiting 30.0s before the next animation.
+[58/470] Preparing Standing Idle Holding Suitcase
+  Skipping existing non-empty file: /Users/masterdee/mixamo-studio/assets/animations/idle/Standing Idle Holding Suitcase.fbx
+[59/470] Preparing Standing Idle
+  Skipping existing non-empty file: /Users/masterdee/mixamo-studio/assets/animations/idle/Standing Idle Holding Suitcase.fbx
+[60/470] Preparing Female Twist Right Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Female Twist Right Idle.fbx
+  Waiting 30.0s before the next animation.
+[61/470] Preparing Male Twist Left Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Male Twist Left Idle.fbx
+  Waiting 30.0s before the next animation.
+[62/470] Preparing Female Twist Left Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Female Twist Left Idle.fbx
+  Waiting 30.0s before the next animation.
+[63/470] Preparing Mutant Breathing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Mutant Breathing Idle.fbx
+  Waiting 30.0s before the next animation.
+[64/470] Preparing Seated Idle With Hands On A Table
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Seated Idle With Hands On A Table.fbx
+  Waiting 30.0s before the next animation.
+[65/470] Preparing Male Standing Idle 01
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Male Standing Idle 01.fbx
+  Waiting 30.0s before the next animation.
+[66/470] Preparing Male Standing Idle 02
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Male Standing Idle 02.fbx
+  Waiting 30.0s before the next animation.
+[67/470] Preparing Drunk Idle Variation Stumble
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Drunk Idle Variation Stumble.fbx
+  Waiting 30.0s before the next animation.
+[68/470] Preparing Two Hand Lowered Gun Rifle Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Two Hand Lowered Gun Rifle Idle.fbx
+  Waiting 30.0s before the next animation.
+[69/470] Preparing Rifle Standing Idle Aiming
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Rifle Standing Idle Aiming.fbx
+  Waiting 30.0s before the next animation.
+[70/470] Preparing Male Twist Right Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Male Twist Right Idle.fbx
+  Waiting 30.0s before the next animation.
+[71/470] Preparing Rifle Crouched Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Rifle Crouched Idle.fbx
+  Waiting 30.0s before the next animation.
+[72/470] Preparing Crouch Idle Looking Around
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Crouch Idle Looking Around.fbx
+  Waiting 30.0s before the next animation.
+[73/470] Preparing Hurt Ground Idle From A Soccer Fall
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Hurt Ground Idle From A Soccer Fall.fbx
+  Waiting 30.0s before the next animation.
+[74/470] Preparing Two Hand Rifle Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Two Hand Rifle Idle.fbx
+  Waiting 30.0s before the next animation.
+[75/470] Preparing Goalkeeper Idle Without Ball
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Goalkeeper Idle Without Ball.fbx
+  Waiting 30.0s before the next animation.
+[76/470] Preparing Goalkeeper Idle Holding Ball
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Goalkeeper Idle Holding Ball.fbx
+  Waiting 30.0s before the next animation.
+[77/470] Preparing Injured Holding Hurt Leg Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Injured Holding Hurt Leg Idle.fbx
+  Waiting 30.0s before the next animation.
+[78/470] Preparing Injured Wave For Help Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Injured Wave For Help Idle.fbx
+  Waiting 30.0s before the next animation.
+[79/470] Preparing Idle Holding Pistol, Kicking Out And Shaking Legs
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Idle Holding Pistol, Kicking Out And Shaking Legs.fbx
+  Waiting 30.0s before the next animation.
+[80/470] Preparing Transition From Standing Idle To Action Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Transition From Standing Idle To Action Idle.fbx
+  Waiting 30.0s before the next animation.
+[81/470] Preparing Transition From Fight Idle To Action Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Transition From Fight Idle To Action Idle.fbx
+  Waiting 30.0s before the next animation.
+[82/470] Preparing Standing Idle Looking Behind
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Standing Idle Looking Behind.fbx
+  Waiting 30.0s before the next animation.
+[83/470] Preparing Sword And Shield Left Crouch Idle- Loop
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Sword And Shield Left Crouch Idle- Loop.fbx
+  Waiting 30.0s before the next animation.
+[84/470] Preparing Male Fight Idle Empty Stance
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Male Fight Idle Empty Stance.fbx
+  Waiting 30.0s before the next animation.
+[85/470] Preparing Rifle Standing Aiming Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Rifle Standing Aiming Idle.fbx
+  Waiting 30.0s before the next animation.
+[86/470] Preparing Fishing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Fishing Idle.fbx
+  Waiting 30.0s before the next animation.
+[87/470] Preparing Cover Idle Against A Wall With Rifle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Cover Idle Against A Wall With Rifle.fbx
+  Waiting 30.0s before the next animation.
+[88/470] Preparing Transition From Idle To Fitness Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Transition From Idle To Fitness Idle.fbx
+  Waiting 30.0s before the next animation.
+[89/470] Preparing Standing Idle Looking Around
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Standing Idle Looking Around.fbx
+  Waiting 30.0s before the next animation.
+[90/470] Preparing Rifle Kneeling Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Rifle Kneeling Idle.fbx
+  Waiting 30.0s before the next animation.
+[91/470] Preparing Standing Idle Looking Around
+  Skipping existing non-empty file: /Users/masterdee/mixamo-studio/assets/animations/idle/Standing Idle Looking Around.fbx
+[92/470] Preparing Standing Idle With Axe
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Standing Idle With Axe.fbx
+  Waiting 30.0s before the next animation.
+[93/470] Preparing Crouch Idle With Axe
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Crouch Idle With Axe.fbx
+  Waiting 30.0s before the next animation.
+[94/470] Preparing Jump To A Braced Hang From Standing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Jump To A Braced Hang From Standing Idle.fbx
+  Waiting 30.0s before the next animation.
+[95/470] Preparing Zombie Twitching Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Zombie Twitching Idle.fbx
+  Waiting 30.0s before the next animation.
+[96/470] Preparing Zombie Standing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Zombie Standing Idle.fbx
+  Waiting 30.0s before the next animation.
+[97/470] Preparing Bouncing Fight Idle With Guard Up
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Bouncing Fight Idle With Guard Up.fbx
+  Waiting 30.0s before the next animation.
+[98/470] Preparing Female Idle
+  Skipping existing non-empty file: /Users/masterdee/mixamo-studio/assets/animations/idle/Female Idle To Twist Right Idle.fbx
+[99/470] Preparing Baseball Batter At Bat Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Baseball Batter At Bat Idle.fbx
+  Waiting 30.0s before the next animation.
+[100/470] Preparing Zombie Upright Twitching Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Zombie Upright Twitching Idle.fbx
+  Waiting 30.0s before the next animation.
+[101/470] Preparing Zombie Alert Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Zombie Alert Idle.fbx
+  Waiting 30.0s before the next animation.
+[102/470] Preparing Mma Standing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Mma Standing Idle.fbx
+  Waiting 30.0s before the next animation.
+[103/470] Preparing Male Fitness Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Male Fitness Idle.fbx
+  Waiting 30.0s before the next animation.
+[104/470] Preparing Standing Idle Ready To Cast Spell
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Standing Idle Ready To Cast Spell.fbx
+  Waiting 30.0s before the next animation.
+[105/470] Preparing Bouncing Boxing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Bouncing Boxing Idle.fbx
+  Waiting 30.0s before the next animation.
+[106/470] Preparing Kneeling Idle With Aimed Pistol
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Kneeling Idle With Aimed Pistol.fbx
+  Waiting 30.0s before the next animation.
+[107/470] Preparing Rifle Crouched Idle Aiming
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Rifle Crouched Idle Aiming.fbx
+  Waiting 30.0s before the next animation.
+[108/470] Preparing Aiming Idle With Bow
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Aiming Idle With Bow.fbx
+  Waiting 30.0s before the next animation.
+[109/470] Preparing Standard Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Standard Idle.fbx
+  Waiting 30.0s before the next animation.
+[110/470] Preparing Sword And Shield Crouch Block Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Sword And Shield Crouch Block Idle.fbx
+  Waiting 30.0s before the next animation.
+[111/470] Preparing Transition From Standing Idle To Crouch Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Transition From Standing Idle To Crouch Idle.fbx
+  Waiting 30.0s before the next animation.
+[112/470] Preparing Batting Idle Variation
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Batting Idle Variation.fbx
+  Waiting 30.0s before the next animation.
+[113/470] Preparing Sad Idle Variation 2
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Sad Idle Variation 2.fbx
+  Waiting 30.0s before the next animation.
+[114/470] Preparing Holding An Object Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Holding An Object Idle.fbx
+  Waiting 30.0s before the next animation.
+[115/470] Preparing Male Orc Standing Idle
+  Skipping existing non-empty file: /Users/masterdee/mixamo-studio/assets/animations/idle/Male Orc Standing Idle.fbx
+[116/470] Preparing Female Standing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Female Standing Idle.fbx
+  Waiting 30.0s before the next animation.
+[117/470] Preparing Drunken Basic Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Drunken Basic Idle.fbx
+  Waiting 30.0s before the next animation.
+[118/470] Preparing Female Idle To Twist Left Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Female Idle To Twist Left Idle.fbx
+  Waiting 30.0s before the next animation.
+[119/470] Preparing Low Crouching Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Low Crouching Idle.fbx
+  Waiting 30.0s before the next animation.
+[120/470] Preparing Aj Victory Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Aj Victory Idle.fbx
+  Waiting 30.0s before the next animation.
+[121/470] Preparing Scary Clown Ready Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Scary Clown Ready Idle.fbx
+  Waiting 30.0s before the next animation.
+[122/470] Preparing Aj Defeat Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Aj Defeat Idle.fbx
+  Waiting 30.0s before the next animation.
+[123/470] Preparing Playing With Ball Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Playing With Ball Idle.fbx
+  Waiting 30.0s before the next animation.
+[124/470] Preparing Aiming Idle Looking Around With Bow
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Aiming Idle Looking Around With Bow.fbx
+  Waiting 30.0s before the next animation.
+[125/470] Preparing Sitting With Breathing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Sitting With Breathing Idle.fbx
+  Waiting 30.0s before the next animation.
+[126/470] Preparing Sporty Granny Defeat Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Sporty Granny Defeat Idle.fbx
+  Waiting 30.0s before the next animation.
+[127/470] Preparing Mutant Stretching Idle With Breathing
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Mutant Stretching Idle With Breathing.fbx
+  Waiting 30.0s before the next animation.
+[128/470] Preparing Trasition From Pistol To Fitness Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Trasition From Pistol To Fitness Idle.fbx
+  Waiting 30.0s before the next animation.
+[129/470] Preparing Sword And Shield Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Sword And Shield Idle.fbx
+  Waiting 30.0s before the next animation.
+[130/470] Preparing Situp Transition To Fitness Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Situp Transition To Fitness Idle.fbx
+  Waiting 30.0s before the next animation.
+[131/470] Preparing Idle With Aimed Pistol
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Idle With Aimed Pistol.fbx
+  Waiting 30.0s before the next animation.
+[132/470] Preparing Sword And Shield Stretch Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Sword And Shield Stretch Idle.fbx
+  Waiting 30.0s before the next animation.
+[133/470] Preparing Crouch Idle
+  Skipping existing non-empty file: /Users/masterdee/mixamo-studio/assets/animations/idle/Crouch Idle Looking Around.fbx
+[134/470] Preparing Sword And Shield Sword Play Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Sword And Shield Sword Play Idle.fbx
+  Waiting 30.0s before the next animation.
+[135/470] Preparing Transition From Crouch To Standing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Transition From Crouch To Standing Idle.fbx
+  Waiting 30.0s before the next animation.
+[136/470] Preparing Breakdance Ground Footwork To Stand Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Breakdance Ground Footwork To Stand Idle.fbx
+  Waiting 30.0s before the next animation.
+[137/470] Preparing Standing Idle Looking Around
+  Skipping existing non-empty file: /Users/masterdee/mixamo-studio/assets/animations/idle/Standing Idle Looking Around.fbx
+[138/470] Preparing Basic Push Up Transition To Fitness Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Basic Push Up Transition To Fitness Idle.fbx
+  Waiting 30.0s before the next animation.
+[139/470] Preparing Fitness Idle Transition To Basic Push Up
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Fitness Idle Transition To Basic Push Up.fbx
+  Waiting 30.0s before the next animation.
+[140/470] Preparing Female Idle To Walk Forward
+  Attempt failed: HTTPSConnectionPool(host='www.mixamo.com', port=443): Read timed out. (read timeout=60)
+  Waiting 120.0s before retry 1/3.
+[140/470] Retrying Female Idle To Walk Forward (1/3)
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Female Idle To Walk Forward.fbx
+  Waiting 30.0s before the next animation.
+[141/470] Preparing Idle Holding A Rifle While Shaking Legs
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Mixamo returned HTTP 429; waiting 2.1s before retry 1/8.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Idle Holding A Rifle While Shaking Legs.fbx
+  Waiting 30.0s before the next animation.
+[142/470] Preparing Rifle Crouch Walking To Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Rifle Crouch Walking To Idle.fbx
+  Waiting 30.0s before the next animation.
+[143/470] Preparing Bboy Pose To Standing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Bboy Pose To Standing Idle.fbx
+  Waiting 30.0s before the next animation.
+[144/470] Preparing Male Fight Idle Thai Chi To Open Stance
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Male Fight Idle Thai Chi To Open Stance.fbx
+  Waiting 30.0s before the next animation.
+[145/470] Preparing Transition From Fitness Idle To Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Transition From Fitness Idle To Idle.fbx
+  Waiting 30.0s before the next animation.
+[146/470] Preparing Male Idle To Walk Forward
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Male Idle To Walk Forward.fbx
+  Waiting 30.0s before the next animation.
+[147/470] Preparing Sword And Shield Block Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Sword And Shield Block Idle.fbx
+  Waiting 30.0s before the next animation.
+[148/470] Preparing Standing Idle With Bow
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Standing Idle With Bow.fbx
+  Waiting 30.0s before the next animation.
+[149/470] Preparing Rifle Crouch Idle To Crouch Walk
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Rifle Crouch Idle To Crouch Walk.fbx
+  Waiting 30.0s before the next animation.
+[150/470] Preparing Zombie Scratching Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Attempt failed: Timed out waiting for Mixamo export after 180 seconds.
+  Waiting 120.0s before retry 1/3.
+[150/470] Retrying Zombie Scratching Idle (1/3)
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Zombie Scratching Idle.fbx
+  Waiting 30.0s before the next animation.
+[151/470] Preparing Landing From Running Jump Into Standing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Landing From Running Jump Into Standing Idle.fbx
+  Waiting 30.0s before the next animation.
+[152/470] Preparing Female Idle To Walk Forward - Knees High
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Female Idle To Walk Forward - Knees High.fbx
+  Waiting 30.0s before the next animation.
+[153/470] Preparing Male Fitness Idle
+  Skipping existing non-empty file: /Users/masterdee/mixamo-studio/assets/animations/idle/Male Fitness Idle.fbx
+[154/470] Preparing Land From Fall B To Standing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Land From Fall B To Standing Idle.fbx
+  Waiting 30.0s before the next animation.
+[155/470] Preparing Land From Fall A To Standing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Land From Fall A To Standing Idle.fbx
+  Waiting 30.0s before the next animation.
+[156/470] Preparing Male Fitness Idle With Breathing
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Male Fitness Idle With Breathing.fbx
+  Waiting 30.0s before the next animation.
+[157/470] Preparing Running  Jump To Standing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Running Jump To Standing Idle.fbx
+  Waiting 30.0s before the next animation.
+[158/470] Preparing Mid-Air Falling Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Mid-Air Falling Idle.fbx
+  Waiting 30.0s before the next animation.
+[159/470] Preparing Thriller Dance Beginning Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Thriller Dance Beginning Idle.fbx
+  Waiting 30.0s before the next animation.
+[160/470] Preparing Transition From Crouch Idle To Standing Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Transition From Crouch Idle To Standing Idle.fbx
+  Waiting 30.0s before the next animation.
+[161/470] Preparing Start Sprint From Action Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Start Sprint From Action Idle.fbx
+  Waiting 30.0s before the next animation.
+[162/470] Preparing Fitness Idle Transition To Situp
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Fitness Idle Transition To Situp.fbx
+  Waiting 30.0s before the next animation.
+[163/470] Preparing Rifle Idle To Crouch Walk
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Rifle Idle To Crouch Walk.fbx
+  Waiting 30.0s before the next animation.
+[164/470] Preparing Transition From Crouch To Standing Idle
+  Skipping existing non-empty file: /Users/masterdee/mixamo-studio/assets/animations/idle/Transition From Crouch To Standing Idle.fbx
+[165/470] Preparing Breakdance Ground Footwork To Hands On Hips Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Breakdance Ground Footwork To Hands On Hips Idle.fbx
+  Waiting 30.0s before the next animation.
+[166/470] Preparing Female Idle To Walk Forward - Legs Crossing
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Female Idle To Walk Forward - Legs Crossing.fbx
+  Waiting 30.0s before the next animation.
+[167/470] Preparing Crouched For Cover Against Object
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Crouched For Cover Against Object.fbx
+  Waiting 30.0s before the next animation.
+[168/470] Preparing Ready Pose To Adjusting Stance
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Ready Pose To Adjusting Stance.fbx
+  Waiting 30.0s before the next animation.
+[169/470] Preparing Rocking Back And Forth As If Dizzy
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Rocking Back And Forth As If Dizzy.fbx
+  Waiting 30.0s before the next animation.
+[170/470] Preparing Looking Over Both Shoulders
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Looking Over Both Shoulders.fbx
+  Waiting 30.0s before the next animation.
+[171/470] Preparing Land From Fall A To Standing Idle
+  Skipping existing non-empty file: /Users/masterdee/mixamo-studio/assets/animations/idle/Land From Fall A To Standing Idle.fbx
+[172/470] Preparing Crouched For Cover Against Object
+  Skipping existing non-empty file: /Users/masterdee/mixamo-studio/assets/animations/idle/Crouched For Cover Against Object.fbx
+[173/470] Preparing Hanging By Hands Gently Swaying
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Hanging By Hands Gently Swaying.fbx
+  Waiting 30.0s before the next animation.
+[174/470] Preparing Standing Cover Against Object
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Standing Cover Against Object.fbx
+  Waiting 30.0s before the next animation.
+[175/470] Preparing Sitting In Chair Hands Resting On Thighs
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Sitting In Chair Hands Resting On Thighs.fbx
+  Waiting 30.0s before the next animation.
+[176/470] Preparing Looking Over Both Shoulders
+  Skipping existing non-empty file: /Users/masterdee/mixamo-studio/assets/animations/idle/Looking Over Both Shoulders.fbx
+[177/470] Preparing Standing In A Sad Disposition
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Standing In A Sad Disposition.fbx
+  Waiting 30.0s before the next animation.
+[178/470] Preparing Laying On Back Looking Around
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Mixamo returned HTTP 429; waiting 2.0s before retry 1/8.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Laying On Back Looking Around.fbx
+  Waiting 30.0s before the next animation.
+[179/470] Preparing Restless Sleeping
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Restless Sleeping.fbx
+  Waiting 30.0s before the next animation.
+[180/470] Preparing Carrying A Box
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Carrying A Box.fbx
+  Waiting 30.0s before the next animation.
+[181/470] Preparing Ready Alert Two Hand Pistol Grip
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Ready Alert Two Hand Pistol Grip.fbx
+  Waiting 30.0s before the next animation.
+[182/470] Preparing Hanging By Hands Against Wall
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Hanging By Hands Against Wall.fbx
+  Waiting 30.0s before the next animation.
+[183/470] Preparing Sitting On The Floor
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Sitting On The Floor.fbx
+  Waiting 30.0s before the next animation.
+[184/470] Preparing Armed Villain Holding A Hostage From Behind
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Armed Villain Holding A Hostage From Behind.fbx
+  Waiting 30.0s before the next animation.
+[185/470] Preparing Male Twist Left Idle To Twist Right Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Male Twist Left Idle To Twist Right Idle.fbx
+  Waiting 30.0s before the next animation.
+[186/470] Preparing Armed Villain Holding A Hostage From Behind
+  Skipping existing non-empty file: /Users/masterdee/mixamo-studio/assets/animations/idle/Armed Villain Holding A Hostage From Behind.fbx
+[187/470] Preparing Lying Down Prone With Rifle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Mixamo returned HTTP 429; waiting 1.0s before retry 1/8.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Lying Down Prone With Rifle.fbx
+  Waiting 30.0s before the next animation.
+[188/470] Preparing Knife On The Rear Hand, Reverse Grip
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Knife On The Rear Hand, Reverse Grip.fbx
+  Waiting 30.0s before the next animation.
+[189/470] Preparing Female Twist Right Idle To Twist Left Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Female Twist Right Idle To Twist Left Idle.fbx
+  Waiting 30.0s before the next animation.
+[190/470] Preparing Blocking With Both Arms Out
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Blocking With Both Arms Out.fbx
+  Waiting 30.0s before the next animation.
+[191/470] Preparing Crouching With Bow
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Crouching With Bow.fbx
+  Waiting 30.0s before the next animation.
+[192/470] Preparing Looking Around
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Looking Around.fbx
+  Waiting 30.0s before the next animation.
+[193/470] Preparing Looking Around
+  Skipping existing non-empty file: /Users/masterdee/mixamo-studio/assets/animations/idle/Looking Around.fbx
+[194/470] Preparing Idle Stand Looking Around
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Idle Stand Looking Around.fbx
+  Waiting 30.0s before the next animation.
+[195/470] Preparing Crouching Holding A Rifle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Crouching Holding A Rifle.fbx
+  Waiting 30.0s before the next animation.
+[196/470] Preparing Standing Around Bored Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Standing Around Bored Idle.fbx
+  Waiting 30.0s before the next animation.
+[197/470] Preparing Playing With Magic
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Attempt failed: Timed out waiting for Mixamo export after 180 seconds.
+  Waiting 120.0s before retry 1/3.
+[197/470] Retrying Playing With Magic (1/3)
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Attempt failed: Timed out waiting for Mixamo export after 180 seconds.
+  Waiting 120.0s before retry 2/3.
+[197/470] Retrying Playing With Magic (2/3)
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Attempt failed: Timed out waiting for Mixamo export after 180 seconds.
+  Waiting 120.0s before retry 3/3.
+[197/470] Retrying Playing With Magic (3/3)
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Failed after 4 attempt(s); skipping. Last error: Timed out waiting for Mixamo export after 180 seconds.
+[198/470] Preparing Here'S The Windup…And The Pitch…BOOM
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Here'S The Windup…And The Pitch…BOOM.fbx
+  Waiting 30.0s before the next animation.
+[199/470] Preparing Standing Cover Against Object
+  Skipping existing non-empty file: /Users/masterdee/mixamo-studio/assets/animations/idle/Standing Cover Against Object.fbx
+[200/470] Preparing Wiping Sweat Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Attempt failed: Timed out waiting for Mixamo export after 180 seconds.
+  Waiting 120.0s before retry 1/3.
+[200/470] Retrying Wiping Sweat Idle (1/3)
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Wiping Sweat Idle.fbx
+  Waiting 30.0s before the next animation.
+[201/470] Preparing Examining Bow
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Examining Bow.fbx
+  Waiting 30.0s before the next animation.
+[202/470] Preparing Zombie Looking Around
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Zombie Looking Around.fbx
+  Waiting 30.0s before the next animation.
+[203/470] Preparing Looking Around With Axe
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Looking Around With Axe.fbx
+  Waiting 30.0s before the next animation.
+[204/470] Preparing Looking Around With Axe
+  Skipping existing non-empty file: /Users/masterdee/mixamo-studio/assets/animations/idle/Looking Around With Axe.fbx
+[205/470] Preparing Blocking An Attack With Axe
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Blocking An Attack With Axe.fbx
+  Waiting 30.0s before the next animation.
+[206/470] Preparing Laying While Breathless Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Laying While Breathless Idle.fbx
+  Waiting 30.0s before the next animation.
+[207/470] Preparing Crouching Looking Over Object With Bow
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Mixamo returned HTTP 429; waiting 1.1s before retry 1/8.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Crouching Looking Over Object With Bow.fbx
+  Waiting 30.0s before the next animation.
+[208/470] Preparing Tapping Fingers From A Sitting Position
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Tapping Fingers From A Sitting Position.fbx
+  Waiting 30.0s before the next animation.
+[209/470] Preparing Sleeping Deeply
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Sleeping Deeply.fbx
+  Waiting 30.0s before the next animation.
+[210/470] Preparing Sitting Reclined On The Floor
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Sitting Reclined On The Floor.fbx
+  Waiting 30.0s before the next animation.
+[211/470] Preparing Sitting Still In A Chair
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Sitting Still In A Chair.fbx
+  Waiting 30.0s before the next animation.
+[212/470] Preparing Female Twist Left Idle To Twist Right Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Female Twist Left Idle To Twist Right Idle.fbx
+  Waiting 30.0s before the next animation.
+[213/470] Preparing Male Twist Right Idle To Twist Left Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Male Twist Right Idle To Twist Left Idle.fbx
+  Waiting 30.0s before the next animation.
+[214/470] Preparing Kneeling On One Knee Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Kneeling On One Knee Idle.fbx
+  Waiting 30.0s before the next animation.
+[215/470] Preparing Seated Idle With Hands On A Table
+  Skipping existing non-empty file: /Users/masterdee/mixamo-studio/assets/animations/idle/Seated Idle With Hands On A Table.fbx
+[216/470] Preparing Great Sword Blocking Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Great Sword Blocking Idle.fbx
+  Waiting 30.0s before the next animation.
+[217/470] Preparing Great Sword Crouch Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Great Sword Crouch Idle.fbx
+  Waiting 30.0s before the next animation.
+[218/470] Preparing Seated Idle With Hands On A Table Being Rude
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Seated Idle With Hands On A Table Being Rude.fbx
+  Waiting 30.0s before the next animation.
+[219/470] Preparing Great Sword Crouching Block Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Great Sword Crouching Block Idle.fbx
+  Waiting 30.0s before the next animation.
+[220/470] Preparing Two Handed Weapon Stance
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Two Handed Weapon Stance.fbx
+  Waiting 30.0s before the next animation.
+[221/470] Preparing Start Running While Aiming Rifle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Start Running While Aiming Rifle.fbx
+  Waiting 30.0s before the next animation.
+[222/470] Preparing Looking Around With Bow
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Looking Around With Bow.fbx
+  Waiting 30.0s before the next animation.
+[223/470] Preparing Standing Adventure Idle To Crouched
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Standing Adventure Idle To Crouched.fbx
+  Waiting 30.0s before the next animation.
+[224/470] Preparing Crouching Looking Around With Bow
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Crouching Looking Around With Bow.fbx
+  Waiting 30.0s before the next animation.
+[225/470] Preparing 45 Degree Left Turn From Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/45 Degree Left Turn From Idle.fbx
+  Waiting 30.0s before the next animation.
+[226/470] Preparing Mutant 90 Degree Right Turn From Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Mutant 90 Degree Right Turn From Idle.fbx
+  Waiting 30.0s before the next animation.
+[227/470] Preparing Baseball Batter Stepping Back And Milling About
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Baseball Batter Stepping Back And Milling About.fbx
+  Waiting 30.0s before the next animation.
+[228/470] Preparing Fall B Idle With Bow
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Fall B Idle With Bow.fbx
+  Waiting 30.0s before the next animation.
+[229/470] Preparing Mutant 45 Degree Right Turn From Idle
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Mutant 45 Degree Right Turn From Idle.fbx
+  Waiting 30.0s before the next animation.
+[230/470] Preparing Male Cheering With Two Fists Pump
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Male Cheering With Two Fists Pump.fbx
+  Waiting 30.0s before the next animation.
+[231/470] Preparing Sitting On A Toilet
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Sitting On A Toilet.fbx
+  Waiting 30.0s before the next animation.
+[232/470] Preparing Male Crouch To Stand
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Male Crouch To Stand.fbx
+  Waiting 30.0s before the next animation.
+[233/470] Preparing Blowing A Kiss
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Blowing A Kiss.fbx
+  Waiting 30.0s before the next animation.
+[234/470] Preparing Pointing Behind With Thumb
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Pointing Behind With Thumb.fbx
+  Waiting 30.0s before the next animation.
+[235/470] Preparing Leaning Square With Shoulders Against A Wall
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Leaning Square With Shoulders Against A Wall.fbx
+  Waiting 30.0s before the next animation.
+[236/470] Preparing Leaning Square Against A Wall With One Leg Up
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+  Saved /Users/masterdee/mixamo-studio/assets/animations/idle/Leaning Square Against A Wall With One Leg Up.fbx
+  Waiting 30.0s before the next animation.
+[237/470] Preparing Sit With Fidgeting Feet
+  In-place parameter was not exposed by Mixamo for this animation; exporting defaults.
+[1/26] idle exit=1
+[2/26] === walk === 2026-12-01 23:41:21
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[2/26] walk exit=1
+[3/26] === run === 2026-12-01 23:41:22
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[3/26] run exit=1
+[4/26] === jump === 2026-12-01 23:41:22
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[4/26] jump exit=1
+[5/26] === sit === 2026-12-01 23:41:23
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[5/26] sit exit=1
+[6/26] === stand === 2026-12-01 23:41:24
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[6/26] stand exit=1
+[7/26] === talk === 2026-12-01 23:41:24
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[7/26] talk exit=1
+[8/26] === explain === 2026-12-01 23:41:25
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[8/26] explain exit=1
+[9/26] === argue === 2026-12-01 23:41:26
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[9/26] argue exit=1
+[10/26] === point === 2026-12-01 23:41:26
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[10/26] point exit=1
+[11/26] === listen === 2026-12-01 23:41:27
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[11/26] listen exit=1
+[12/26] === laugh === 2026-12-01 23:41:28
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[12/26] laugh exit=1
+[13/26] === cry === 2026-12-01 23:41:29
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[13/26] cry exit=1
+[14/26] === angry === 2026-12-01 23:41:29
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[14/26] angry exit=1
+[15/26] === sad === 2026-12-01 23:41:30
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[15/26] sad exit=1
+[16/26] === happy === 2026-12-01 23:41:31
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[16/26] happy exit=1
+[17/26] === fight === 2026-12-01 23:41:31
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[17/26] fight exit=1
+[18/26] === fall === 2026-12-01 23:41:32
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[18/26] fall exit=1
+[19/26] === dance === 2026-12-01 23:41:33
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[19/26] dance exit=1
+[20/26] === wave === 2026-12-01 23:41:34
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[20/26] wave exit=1
+[21/26] === think === 2026-12-01 23:41:34
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[21/26] think exit=1
+[22/26] === carry === 2026-12-01 23:41:35
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[22/26] carry exit=1
+[23/26] === push === 2026-12-01 23:41:36
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[23/26] push exit=1
+[24/26] === pull === 2026-12-01 23:41:36
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[24/26] pull exit=1
+[25/26] === climb === 2026-12-01 23:41:37
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[25/26] climb exit=1
+[26/26] === celebrate === 2026-12-01 23:41:38
+Error: Mixamo rejected the access token. Copy a fresh token from your signed-in browser.
+[26/26] celebrate exit=1
+BATCH COMPLETE 2026-12-01 23:41:38

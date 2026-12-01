@@ -1,0 +1,37 @@
+{
+ "generated_at": "2026-12-01T15:48:24.061070+00:00",
+ "total": 538,
+ "status_counts": {
+  "ok": 538
+ },
+ "category_counts": {
+  "idle": 214,
+  "walk": 324
+ },
+ "tag_counts": {
+  "idle": 208,
+  "turn": 48,
+  "attack": 44,
+  "look": 19,
+  "carry": 16,
+  "sit": 37,
+  "standup": 61,
+  "defend": 14,
+  "crouch": 59,
+  "run": 13,
+  "down": 13,
+  "walk": 270,
+  "happy": 10,
+  "gesture": 12,
+  "jump": 10,
+  "sad": 8,
+  "backward": 48,
+  "sneak": 11,
+  "angry": 1,
+  "afraid": 1
+ },
+ "indexing": {
+  "fps_assumption": 30,
+  "meters_per_unit": 0.01
+ }
+}

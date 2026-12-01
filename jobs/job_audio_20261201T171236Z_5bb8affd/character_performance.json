@@ -1,0 +1,97 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T171236Z_5bb8affd",
+  "agent_id": "character-intelligence",
+  "created_at": "2026-12-01T17:14:25.686921+00:00",
+  "input_artifact_references": [
+    "storyboard.json",
+    "story_analysis.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "characters": [
+    {
+      "character_id": "char_mixamo_ch09",
+      "rig_path": "/Users/masterdee/mixamo-studio/assets/characters/char_mixamo_ch09.blend",
+      "skin_type": "textured_weighted_humanoid",
+      "narrative_role": "Max"
+    }
+  ],
+  "per_segment_performance": [
+    {
+      "beat_id": "beat_01",
+      "audience_view": "Pip, Max, and Roo are walking in the park together, enjoying their time.",
+      "posture": "Walking and talking, with a friendly and open body language.",
+      "emotion": "Happiness and camaraderie",
+      "transition": "onset",
+      "mode": "neutral",
+      "gaze": "forward",
+      "symbol": "none",
+      "framing": "wide",
+      "cue": "onset",
+      "start_time": 0,
+      "end_time": 2.92,
+      "cue_time": 0.0,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "Walking and talking.",
+      "character_intention": "To spend time together and enjoy the outdoors."
+    },
+    {
+      "beat_id": "beat_02",
+      "audience_view": "A rain cloud follows Max, symbolizing his unique, perhaps sensitive, nature.",
+      "posture": "Observing the cloud with curiosity and a gentle expression.",
+      "emotion": "Curiosity and observation",
+      "transition": "onset",
+      "mode": "reflective",
+      "gaze": "up",
+      "symbol": "cloud",
+      "framing": "medium",
+      "cue": "onset",
+      "start_time": 2.92,
+      "end_time": 6.16,
+      "cue_time": 2.92,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "Walking and observing the cloud.",
+      "character_intention": "To notice and interpret the cloud's behavior."
+    },
+    {
+      "beat_id": "beat_03",
+      "audience_view": "Roo opens an umbrella to protect the group, showing his caring and protective role.",
+      "posture": "Opening and using the umbrella, with a caring and protective expression.",
+      "emotion": "Protection and care",
+      "transition": "onset",
+      "mode": "explain",
+      "gaze": "forward",
+      "symbol": "umbrella",
+      "framing": "medium",
+      "cue": "onset",
+      "start_time": 6.16,
+      "end_time": 10.24,
+      "cue_time": 6.16,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "Opening and using the umbrella.",
+      "character_intention": "To ensure everyone stays dry and safe."
+    },
+    {
+      "beat_id": "beat_04",
+      "audience_view": "Max interprets the cloud as a flower, adding a layer of whimsy and wonder to the scene.",
+      "posture": "Talking and interpreting the cloud with joy and imagination.",
+      "emotion": "Joy and imagination",
+      "transition": "onset",
+      "mode": "explain",
+      "gaze": "up",
+      "symbol": "cloud",
+      "framing": "medium",
+      "cue": "onset",
+      "start_time": 10.24,
+      "end_time": 12.36,
+      "cue_time": 10.24,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "Talking and interpreting the cloud.",
+      "character_intention": "To find meaning and beauty in the cloud's presence."
+    }
+  ],
+  "rig_validation": "Performed in Blender using source bone data and evaluated motion."
+}

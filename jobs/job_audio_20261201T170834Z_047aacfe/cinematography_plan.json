@@ -1,0 +1,23 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T170834Z_047aacfe",
+  "agent_id": "cinematography",
+  "created_at": "2026-12-01T17:09:55.594009+00:00",
+  "input_artifact_references": [
+    "storyboard.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "framing": "medium",
+      "start_time": 0.0,
+      "end_time": 59.04,
+      "transition": "cut",
+      "beat_id": "beat_01"
+    }
+  ]
+}

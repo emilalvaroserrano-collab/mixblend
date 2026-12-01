@@ -1,0 +1,272 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_auto_20261201T171557Z_777b25cb",
+  "agent_id": "timeline-compiler",
+  "created_at": "2026-12-01T17:17:18.636603+00:00",
+  "input_artifact_references": [
+    "audio_analysis.json",
+    "motion_plan.json",
+    "environment_plan.json",
+    "cinematography_plan.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "master_clock_source": "decoded_original_narration",
+  "duration_seconds": 50.3674375,
+  "fps": 30,
+  "audio_path": "narration.wav",
+  "audio_sha256": "36806d343bc65ae9d2b737589f02f195829ecca908a27949852545f530058718",
+  "clips": [
+    {
+      "timeline_start": 0.0,
+      "timeline_end": 50.3674375,
+      "mode": "explain",
+      "emotion": "curiosity",
+      "beat_ids": [
+        "beat_01",
+        "beat_02",
+        "beat_03",
+        "beat_04",
+        "beat_05",
+        "beat_06"
+      ],
+      "clip_id": "clip_01",
+      "character_id": "char_mixamo_ch09",
+      "asset_id": "anim_walk_ca4502f03d46",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Asking A Question With Two Hands.fbx",
+      "semantic_intent": "explain",
+      "selection_reason": "asking a question with two hands — standing posture, in_place root travel, low energy, ~3.13s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 3.9166666666666665,
+      "source_frame_range": [
+        1,
+        95
+      ],
+      "source_fps": 24,
+      "blend_in": 0,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 6.328,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_walk_ca4502f03d46",
+          "score": 6.328
+        },
+        {
+          "asset_id": "anim_walk_f3e208f12695",
+          "score": 6.326
+        }
+      ]
+    }
+  ],
+  "representations": "educational_illustration",
+  "performances": [
+    {
+      "beat_id": "beat_01",
+      "audience_view": "The audience sees a close-up of the moon's surface, with craters and a thin exosphere. The moon's surface is depicted as a desolate, rocky landscape with a few distant stars in the background.",
+      "posture": "neutral",
+      "emotion": "curiosity",
+      "transition": "fade_in",
+      "mode": "explain",
+      "gaze": "up",
+      "symbol": "moon",
+      "framing": "wide",
+      "cue": "onset",
+      "start_time": 0,
+      "end_time": 11.44,
+      "cue_time": 0.0,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "The moon's surface is described as cratered and pitted, with a thin exosphere.",
+      "character_intention": "To inform the audience about the moon's surface features."
+    },
+    {
+      "beat_id": "beat_02",
+      "audience_view": "The audience sees a close-up of the moon's surface, with craters and a thin exosphere. The moon's surface is depicted as a desolate, rocky landscape with a few distant stars in the background.",
+      "posture": "neutral",
+      "emotion": "interest",
+      "transition": "cut",
+      "mode": "explain",
+      "gaze": "up",
+      "symbol": "moon",
+      "framing": "wide",
+      "cue": "onset",
+      "start_time": 11.44,
+      "end_time": 17.72,
+      "cue_time": 11.44,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "The moon's surface is described as cratered and pitted, with a thin exosphere.",
+      "character_intention": "To educate the audience about the moon's geological past."
+    },
+    {
+      "beat_id": "beat_03",
+      "audience_view": "The audience sees a close-up of the moon's surface, with craters and a thin exosphere. The moon's surface is depicted as a desolate, rocky landscape with a few distant stars in the background.",
+      "posture": "neutral",
+      "emotion": "realization",
+      "transition": "cut",
+      "mode": "explain",
+      "gaze": "up",
+      "symbol": "moon",
+      "framing": "wide",
+      "cue": "onset",
+      "start_time": 17.72,
+      "end_time": 24.88,
+      "cue_time": 17.72,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "The moon's atmosphere is described as a thin exosphere.",
+      "character_intention": "To highlight the moon's lack of atmosphere and its implications for life."
+    },
+    {
+      "beat_id": "beat_04",
+      "audience_view": "The audience sees a close-up of the moon's surface, with craters and a thin exosphere. The moon's surface is depicted as a desolate, rocky landscape with a few distant stars in the background.",
+      "posture": "neutral",
+      "emotion": "interest",
+      "transition": "cut",
+      "mode": "explain",
+      "gaze": "up",
+      "symbol": "moon",
+      "framing": "wide",
+      "cue": "onset",
+      "start_time": 24.88,
+      "end_time": 33.76,
+      "cue_time": 24.88,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "The moon's surface is described as cratered and pitted, with a thin exosphere.",
+      "character_intention": "To inform the audience about the moon's tidal locking and its implications."
+    },
+    {
+      "beat_id": "beat_05",
+      "audience_view": "The audience sees a close-up of the moon's surface, with craters and a thin exosphere. The moon's surface is depicted as a desolate, rocky landscape with a few distant stars in the background.",
+      "posture": "neutral",
+      "emotion": "appreciation",
+      "transition": "cut",
+      "mode": "explain",
+      "gaze": "up",
+      "symbol": "moon",
+      "framing": "wide",
+      "cue": "onset",
+      "start_time": 33.76,
+      "end_time": 44.82,
+      "cue_time": 33.76,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "The moon's surface is described as cratered and pitted, with a thin exosphere.",
+      "character_intention": "To conclude the description of the moon's characteristics."
+    },
+    {
+      "beat_id": "beat_06",
+      "audience_view": "The audience sees a close-up of the moon's surface, with craters and a thin exosphere. The moon's surface is depicted as a desolate, rocky landscape with a few distant stars in the background.",
+      "posture": "neutral",
+      "emotion": "reflection",
+      "transition": "fade_out",
+      "mode": "explain",
+      "gaze": "up",
+      "symbol": "moon",
+      "framing": "wide",
+      "cue": "onset",
+      "start_time": 44.82,
+      "end_time": 50.16,
+      "cue_time": 44.82,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "The moon's surface is described as cratered and pitted, with a thin exosphere.",
+      "character_intention": "To conclude the narrative with a final lesson."
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "framing": "wide",
+      "start_time": 0.0,
+      "end_time": 50.3674375,
+      "transition": "cut",
+      "beat_id": "beat_01"
+    }
+  ],
+  "environment": {
+    "scene_id": "scene_01",
+    "background_type": "plain_black",
+    "start_time": 0,
+    "end_time": 50.3674375,
+    "image_path": null
+  },
+  "character": {
+    "character_id": "char_mixamo_ch09",
+    "rig_path": "/Users/masterdee/mixamo-studio/assets/characters/char_mixamo_ch09.blend",
+    "skin_type": "textured_weighted_humanoid",
+    "narrative_role": "none"
+  },
+  "symbol_events": [],
+  "tracks": {
+    "characters": [
+      "char_mixamo_ch09"
+    ],
+    "environments": [
+      "scene_01"
+    ],
+    "camera": [
+      "shot_01"
+    ],
+    "sound": [
+      "narration.wav"
+    ]
+  },
+  "corrections": [
+    {
+      "attempt": 2,
+      "trigger": [
+        {
+          "check": "skeletal_assignment_clip_01",
+          "evidence": {
+            "asset_id": "anim_walk_7fa039803788",
+            "clip_id": "clip_01",
+            "reason": "Incompatible rest axes or joint parents: LeftHand"
+          },
+          "suggested_fix": "Select another compatible registry asset for this performance.",
+          "asset_id": "anim_walk_7fa039803788"
+        },
+        {
+          "check": "evaluated_motion",
+          "evidence": {
+            "moving_frames": 0,
+            "total_frames": 1512,
+            "movement_threshold_m": 0.00045
+          },
+          "suggested_fix": "Replace static or unassigned actions with evaluated skeletal performance."
+        }
+      ],
+      "excluded_assets": [
+        "anim_walk_7fa039803788"
+      ],
+      "changes": "Rebuild with verified replacement motions when indicated, stronger contact correction and wider camera framing."
+    },
+    {
+      "attempt": 3,
+      "trigger": [
+        {
+          "check": "skeletal_assignment_clip_01",
+          "evidence": {
+            "asset_id": "anim_walk_c7fd0c16086d",
+            "clip_id": "clip_01",
+            "reason": "Incompatible rest axes or joint parents: LeftHand"
+          },
+          "suggested_fix": "Select another compatible registry asset for this performance.",
+          "asset_id": "anim_walk_c7fd0c16086d"
+        },
+        {
+          "check": "evaluated_motion",
+          "evidence": {
+            "moving_frames": 0,
+            "total_frames": 1512,
+            "movement_threshold_m": 0.00045
+          },
+          "suggested_fix": "Replace static or unassigned actions with evaluated skeletal performance."
+        }
+      ],
+      "excluded_assets": [
+        "anim_walk_7fa039803788",
+        "anim_walk_c7fd0c16086d"
+      ],
+      "changes": "Rebuild with verified replacement motions when indicated, stronger contact correction and wider camera framing."
+    }
+  ]
+}

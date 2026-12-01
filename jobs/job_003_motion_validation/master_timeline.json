@@ -1,0 +1,297 @@
+{
+ "schema_version": "1.0",
+ "job_id": "job_003_motion_validation",
+ "agent_id": "timeline-compiler",
+ "created_at": "2026-12-02T00:00:00Z",
+ "input_artifact_references": [
+  "motion_plan.json",
+  "character_performance.json",
+  "environment_plan.json",
+  "spatial_plan.json",
+  "storyboard.json",
+  "story_analysis.json"
+ ],
+ "output_status": "passed",
+ "assumptions": [
+  "clock_source=planned_10s_timeline_not_measured_audio",
+  "fps=30",
+  "duration_seconds=10.0",
+  "narration.wav absent: all timings planned, not measured"
+ ],
+ "evidence": [
+  "validated motion_plan.json",
+  "character_performance.json",
+  "spatial_plan.json",
+  "environment_plan.json",
+  "storyboard.json"
+ ],
+ "unresolved_issues": [
+  "No true startle / abrupt-stop micro-freeze clip exists in the four candidate pools; segment 002 approximates it with an in-place rapid turn plus a held end pose. The hard tonal cut must be verified visually.",
+  "No dedicated stationary look-around / rearward-check clip exists (no such query was returned); segment 003 uses a 180-degree walk-turn with root translation cancelled, plus a proposed head/torso IK scan layer.",
+  "The crouch candidate begins already crouched; no pure standing-to-crouch concealment clip was returned. The visible height drop in segment 004 must be authored as a pose blend / IK descent.",
+  "Three selected clips are weapon-named (rifle game blend turn, rifle crouch walking to kneel idle). Arm/hand poses must be neutralized; otherwise the storyboard's 'no prop' rule is violated.",
+  "Source root travel labels are 'backward' for both selected locomotion clips and for the crouch clip, and the 180-turn source has forward root travel. Screen-forward consistency requires explicit root-yaw correction/translation cancellation in Blender; not verifiable from compact records alone.",
+  "The 180-turn source is named 'Female' and is retargeted onto the male-coded protagonist; silhouette must be checked after retarget.",
+  "The sneak clip's final pose is a continuing locomotion pose, not a designed resting endpoint; a clean held pose at 10.0s must be authored via blend_out/hold.",
+  "All timings remain planned, not audio-derived; keep the planned label in all downstream artifacts."
+ ],
+ "master_clock_source": "planned_10s_timeline_not_measured_audio",
+ "fps": 30,
+ "duration_seconds": 10.0,
+ "tracks": {
+  "characters": [
+   "char_prototype_01"
+  ],
+  "environments": [
+   {
+    "scene": "scene_001",
+    "background_source": "procedural"
+   },
+   {
+    "scene": "scene_002",
+    "background_source": "procedural"
+   },
+   {
+    "scene": "scene_003",
+    "background_source": "procedural"
+   },
+   {
+    "scene": "scene_004",
+    "background_source": "procedural"
+   },
+   {
+    "scene": "scene_005",
+    "background_source": "procedural"
+   }
+  ],
+  "camera": [
+   "shot_001"
+  ],
+  "sound": []
+ },
+ "clips": [
+  {
+   "clip_id": "clip_01",
+   "asset_id": "anim_walk_8943cdf8efb8",
+   "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Careful Walk.fbx",
+   "character_id": "char_prototype_01",
+   "semantic_intent": "Careful, restrained forward advance establishing a calm-but-uneasy baseline: slow even steps, subdued arm swing, attentive forward carriage.",
+   "source_duration": 1.967,
+   "source_frame_range": [
+    1,
+    60
+   ],
+   "timeline_start": 0.0,
+   "timeline_end": 2.5,
+   "playback_speed": 0.787,
+   "blend_in": 0.15,
+   "blend_out": 0.15,
+   "loop_count": 0,
+   "root_motion_mode": "apply_root_translation_with_yaw_correction - source labeled backward root travel (local +Z-style measured travel, 1.1529m over [1,60]); rotate root yaw so the net displacement reads as screen-forward, not backward, and verify the measured sign in Blender before playback. Keep foot locking against the 0.1326m baseline foot height.",
+   "previous_pose": "No prior context (story starts in medias res): standing upright, already mid-stride in forward locomotion, attention ahead, calm-but-uneasy baseline.",
+   "resulting_pose": "Standing height, forward-facing orientation, mid-path forward position, attention ahead, subdued tension intact - ready to be interrupted by the segment 002 micro-freeze.",
+   "required_ik_adjustments": "Lift the spine/head slightly from the source's low carriage to an upright attentive posture; damp arm swing; keep hands neutral (no weapon); lock feet during contact portions (left 0.417 / right 0.458 contact ratios) to avoid foot slide after root-yaw correction.",
+   "confidence": 0.88,
+   "root_yaw_deg": 0.0,
+   "root_translation_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "notes": []
+  },
+  {
+   "clip_id": "clip_02",
+   "asset_id": "anim_walk_905d565ceedd",
+   "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/45 Degree Right Turn While Aiming A Rifle Game Blend.fbx",
+   "character_id": "char_prototype_01",
+   "semantic_intent": "Sudden sensed threat behind: forward walk dies into a startled micro-freeze, shoulders tighten, head/torso begin a sharp reorientation toward the rear while ground position and standing height stay fixed.",
+   "source_duration": 0.8,
+   "source_frame_range": [
+    1,
+    25
+   ],
+   "timeline_start": 2.5,
+   "timeline_end": 4.0,
+   "playback_speed": 1.0,
+   "blend_in": 0.2,
+   "blend_out": 0.15,
+   "loop_count": 0,
+   "root_motion_mode": "in_place_no_root_translation - source root_motion_m 0.0; apply only rig/root yaw (about 45 degrees right) and zero translation so the character holds the segment 001 ground position. No local +Z correction needed for translation here; verify the yaw matches the segment 003 turn direction.",
+   "previous_pose": "Standing, forward-facing, mid-path, still in the restrained careful walk from segment 001.",
+   "resulting_pose": "Standing height unchanged, same ground position, forward momentum dead, upper body taut, orientation turned about 45 degrees right toward the rear - ready to complete the check in segment 003.",
+   "required_ik_adjustments": "Override the rifle-aim arm pose to a neutral, hands-low tense set (no visible weapon); add shoulder/upper-body tension and a brief head snap toward the rear; stabilize feet (left 0.75 / right 1.0 contact ratios) so the stop reads as a crisp planted halt, not a slide.",
+   "confidence": 0.62,
+   "root_yaw_deg": 0.0,
+   "root_translation_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "notes": []
+  },
+  {
+   "clip_id": "clip_03",
+   "asset_id": "anim_walk_f245c887aafc",
+   "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Female Walk Start Turning 180 To The Right.fbx",
+   "character_id": "char_prototype_01",
+   "semantic_intent": "Look around / confirm the sensed presence: head and torso rotate to complete an unmistakable rearward check over the shoulder, eyes sweep the surroundings, body stays poised and ready but holds its ground position.",
+   "source_duration": 2.067,
+   "source_frame_range": [
+    1,
+    63
+   ],
+   "timeline_start": 4.0,
+   "timeline_end": 6.0,
+   "playback_speed": 1.034,
+   "blend_in": 0.2,
+   "blend_out": 0.15,
+   "loop_count": 0,
+   "root_motion_mode": "cancel_root_translation_keep_yaw - ignore the source's forward root travel (0.4396m) so position stays essentially fixed during assessment; keep only the 180-degree yaw, which completes the rearward orientation carried into segments 004-005. No +Z-to-screen-forward translation is applied in this beat; the yaw handoff into segment 005 must be re-checked.",
+   "previous_pose": "Standing, same ground position, ~45-degree right reorientation begun, taut micro-freeze releasing from segment 002.",
+   "resulting_pose": "Standing height maintained, rearward/check orientation completed and held (about 180 degrees right of the opening forward heading), same ground position, guarded and poised - resolves into the downward drop of segment 004.",
+   "required_ik_adjustments": "Add a head/eye scan layer with short pauses between glances while the torso holds the turn; suppress the source walking stride (feet essentially planted, contact ratios 0.958/0.958) and lock feet to the segment 002 position; keep arms neutral, no weapon; verify female-source silhouette after retarget onto char_prototype_01.",
+   "confidence": 0.6,
+   "root_yaw_deg": 0.0,
+   "root_translation_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "notes": []
+  },
+  {
+   "clip_id": "clip_04",
+   "asset_id": "anim_walk_c09a23f02e21",
+   "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Rifle Crouch Walking To Kneel Idle.fbx",
+   "character_id": "char_prototype_01",
+   "semantic_intent": "Lower the body into a deliberate concealment crouch: knees bend, hips drop, head lowers relative to the shoulders, silhouette compresses, weight settles low and balanced, hold the low stance to launch the escape.",
+   "source_duration": 2.2,
+   "source_frame_range": [
+    1,
+    67
+   ],
+   "timeline_start": 6.0,
+   "timeline_end": 7.5,
+   "playback_speed": 1.467,
+   "blend_in": 0.2,
+   "blend_out": 0.15,
+   "loop_count": 0,
+   "root_motion_mode": "cancel_root_translation_hold_ground_position - ignore the source's backward root travel (1.1719m, local +Z-style measurement) so the crouch happens in place; no net screen displacement, no uncorrected backward drift. Preserve the segment 003 rearward yaw through the drop.",
+   "previous_pose": "Standing, rearward/check orientation, same location, poised and guarded at the end of segment 003.",
+   "resulting_pose": "Crouched low stance with compressed silhouette and low balanced weight, orientation preserved, same ground position - ready to launch directly into rapid quiet locomotion.",
+   "required_ik_adjustments": "Author a continuous standing-to-crouch IK descent over the first ~0.4s (no height jump from segment 003); compress hips/knees and lower head relative to shoulders while keeping the gaze toward the check direction; neutralize rifle-aim arms/hands to a concealed non-weapon pose; hold the kneel-idle low pose steady at the end; lock feet against the 0.0912m baseline foot height after root cancellation.",
+   "confidence": 0.7,
+   "root_yaw_deg": 0.0,
+   "root_translation_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "notes": []
+  },
+  {
+   "clip_id": "clip_05",
+   "asset_id": "anim_walk_b7bcc48b00dd",
+   "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Sneaking Forward Quickly.fbx",
+   "character_id": "char_prototype_01",
+   "semantic_intent": "Quick, covert retreat: rapid low quiet steps away from the implied rearward threat, crouched stealth profile carried over from segment 004, controlled urgency rather than a panicked sprint, easing to a stable defined endpoint at 10.0s.",
+   "source_duration": 1.333,
+   "source_frame_range": [
+    1,
+    41
+   ],
+   "timeline_start": 7.5,
+   "timeline_end": 10.0,
+   "playback_speed": 1.066,
+   "blend_in": 0.2,
+   "blend_out": 0.2,
+   "loop_count": 1,
+   "root_motion_mode": "apply_root_translation_with_yaw_correction - source labeled backward root travel (local +Z-style, 2.895m per pass); apply root yaw so both passes travel in one consistent screen-forward/away-from-threat direction rather than backward. Resolve the yaw handoff from segment 003's ~180-degree checked orientation into this exit heading before playback; re-check accumulated translation so the 10.0s endpoint is on stage.",
+   "previous_pose": "Crouched low stance, low balanced weight, checked orientation, same ground position at the end of segment 004.",
+   "resulting_pose": "Defined stable exit position in a low stealth posture at 10.0s, escape in progress, threat still implied and never shown; no further action specified.",
+   "required_ik_adjustments": "Preserve the segment 004 crouched height and low center of gravity on every loop pass; damp foot impact and keep contact ratios (left 0.542 / right 0.625) foot-locked after yaw correction so the exit reads quiet, not stomping; suppress any arm pose that reads as weapon handling; ease the final pass into a stable held stealth pose for the 10.0s cut.",
+   "confidence": 0.86,
+   "root_yaw_deg": 0.0,
+   "root_translation_m": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "notes": []
+  }
+ ],
+ "shots": [
+  {
+   "shot_id": "shot_001",
+   "scene_id": "scene_001",
+   "timeline_start": 0.0,
+   "timeline_end": 10.0,
+   "shot_type": "static_portrait",
+   "camera_position_m": [
+    0.0,
+    -7.2,
+    1.75
+   ],
+   "camera_target_m": [
+    0.0,
+    0.0,
+    1.05
+   ],
+   "focal_mm": 52,
+   "framing": "medium_close_up_of_upper_body_and_head",
+   "depth_cues": "single character, backdrop gradient, ground plane",
+   "lighting_direction": "key_from_right",
+   "color_temp": "warm_cool_balanced",
+   "transition": "cut",
+   "rationale": "continuous coverage; avoids extra camera motion on flat stage"
+  }
+ ],
+ "coverage": {
+  "covered_seconds": [
+   0.0,
+   2.5,
+   4.0,
+   6.0,
+   7.5,
+   10.0
+  ],
+  "narrative_beats": [
+   [
+    "beat_001",
+    0.0,
+    2.5
+   ],
+   [
+    "beat_002",
+    2.5,
+    4.0
+   ],
+   [
+    "beat_003",
+    4.0,
+    6.0
+   ],
+   [
+    "beat_004",
+    6.0,
+    7.5
+   ],
+   [
+    "beat_005",
+    7.5,
+    10.0
+   ]
+  ],
+  "scenes": [
+   "scene_001",
+   "scene_002",
+   "scene_003",
+   "scene_004",
+   "scene_005"
+  ],
+  "environments_reused": [
+   "proc_stage_neutral_gradient_ground_softspot_v1"
+  ]
+ }
+}

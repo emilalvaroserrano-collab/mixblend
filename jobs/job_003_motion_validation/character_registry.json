@@ -1,0 +1,72 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_003_motion_validation",
+  "agent_id": "character-intelligence",
+  "created_at": "2026-12-01T00:15:00Z",
+  "output_status": "created",
+  "input_artifact_references": [
+    "jobs/job_003_motion_validation/story_analysis.json",
+    "jobs/job_003_motion_validation/storyboard.json",
+    "jobs/job_003_motion_validation/job_context.json"
+  ],
+  "assumptions": [
+    "One character only, per job_context.json character_count = 1 and the single protagonist specified in story_analysis.json and storyboard.json.",
+    "char_prototype_01 is a single agreed prototype identifier for this job; it is a logical ID, not a filename, and is to be resolved to a concrete rig by blender-engineer.",
+    "Measured registry facts supplied to this agent are authoritative: all 538 FBX are animation-only (mesh_count = 0); two skeleton variants exist (65-bone Mixamo-compatible and 83-bone nonstandard); bone namespaces vary between 'mixamorig:' and 'mixamorig6:'.",
+    "The prototype is built by blender-engineer as a procedural humanoid rig with the 65-bone Mixamo-compatible hierarchy; no source character mesh is expected from the FBX library because mesh_count = 0 for every clip.",
+    "Animation compatibility is asserted for the 65-bone Mixamo variant only, after canonical namespace normalization to 'mixamorig:'; the 83-bone nonstandard variant is excluded from this job's compatibility claim.",
+    "No FBX filenames, animation IDs, or asset paths are guessed here; asset resolution belongs to Asset Registry and Animation Intelligence."
+  ],
+  "evidence": [
+    "story_analysis.json: character_count = 1; a lone protagonist advances cautiously, senses an implied presence behind, checks, crouches, and sneaks away.",
+    "storyboard.json: required_characters in all five scenes is a single protagonist; no second character, pursuer, or prop is introduced.",
+    "MEASURED (Asset Registry): 538/538 FBX have mesh_count = 0 (animation-only); two skeleton variants exist — 65-bone Mixamo-compatible and 83-bone nonstandard; bone namespaces vary ('mixamorig:', 'mixamorig6:').",
+    "JOB DIRECTIVE: char_prototype_01 will be built by blender-engineer as a procedural humanoid with the 65-bone Mixamo hierarchy.",
+    "job_context.json: mode = MODE_B_SYNTHETIC_TEXT_FIXTURE; clock_source = planned_10s_timeline_not_measured_audio; fps = 30."
+  ],
+  "unresolved_issues": [
+    "The procedural humanoid's final body mesh/appearance is unspecified; this registry defines identity and rig compatibility only, not visual design.",
+    "Namespace normalization policy for 'mixamorig6:' clips must be applied by Animation Intelligence / blender-engineer before retargeting; this registry records the requirement, not a completed normalization.",
+    "No clip has been selected for any of the five beats, so verified_animation_compat is a rig-level compatibility statement, not a claim that matching animation clips exist.",
+    "Identity/nature of the 'something behind him' remains implied and off-screen; no second character entry is created for it.",
+    "Exact escape direction and final world position are undecided; they affect staging but not rig compatibility."
+  ],
+  "skeleton_variant_summary": [
+    {
+      "skeleton_variant": "mixamo_65bone",
+      "bone_count": 65,
+      "mixamo_compatible": true,
+      "namespace_observation": "Both 'mixamorig:' and 'mixamorig6:' bone namespaces were measured in the library; canonical target for this job is 'mixamorig:'.",
+      "used_by_characters": ["char_prototype_01"]
+    },
+    {
+      "skeleton_variant": "nonstandard_83bone",
+      "bone_count": 83,
+      "mixamo_compatible": false,
+      "namespace_observation": "Measured as a distinct variant; excluded from this job's prototype and compatibility claim.",
+      "used_by_characters": []
+    }
+  ],
+  "characters": [
+    {
+      "character_id": "char_prototype_01",
+      "display_name": "Prototype Humanoid",
+      "role": "single protagonist",
+      "skeleton_variant": "mixamo_65bone",
+      "bone_count": 65,
+      "source": "procedural_rig",
+      "verified_animation_compat": true,
+      "rig_owner": "blender-engineer",
+      "namespace_policy": {
+        "canonical_bone_namespace": "mixamorig:",
+        "observed_source_namespaces": ["mixamorig:", "mixamorig6:"],
+        "normalization_required": true,
+        "note": "Retargeting of library clips requires normalizing 'mixamorig6:' bone names to the canonical 'mixamorig:' hierarchy of this rig."
+      },
+      "compatibility_basis": "Measured 65-bone Mixamo-compatible skeleton variant; all 538 library FBX are animation-only (mesh_count = 0), so clips may be retargeted onto this procedural rig but cannot supply the character mesh.",
+      "appearance_status": "unspecified_procedural_mesh",
+      "segment_coverage": ["beat_001", "beat_002", "beat_003", "beat_004", "beat_005"],
+      "notes": "Continuity anchor for the whole vignette: one consistent body, one consistent standing-to-crouched height transition, and one consistent orientation reorientation from forward to rearward before departure."
+    }
+  ]
+}

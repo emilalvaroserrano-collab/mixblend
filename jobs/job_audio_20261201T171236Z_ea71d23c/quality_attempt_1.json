@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T171236Z_ea71d23c",
+  "agent_id": "quality-control",
+  "created_at": "2026-12-01T17:14:41.834843+00:00",
+  "input_artifact_references": [
+    "quality_report.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "report": {
+    "schema_version": "1.0",
+    "job_id": "job_audio_20261201T171236Z_ea71d23c",
+    "agent_id": "quality-control",
+    "created_at": "2026-12-01T17:14:41.741083+00:00",
+    "input_artifact_references": [
+      "master_timeline.json",
+      "blender_execution_report.json",
+      "blend_pose_samples.json"
+    ],
+    "output_status": "passed",
+    "assumptions": [],
+    "evidence": [
+      "Blender reopened the saved project in an independent process."
+    ],
+    "unresolved_issues": [],
+    "status": "passed",
+    "defects": [],
+    "checks": {
+      "effective_fps": {
+        "status": true,
+        "details": {
+          "target": 30,
+          "fps": 30,
+          "fps_base": 1.0,
+          "effective_fps": 30.0
+        }
+      },
+      "timeline_duration": {
+        "status": true,
+        "details": {
+          "start": 1,
+          "end": 1772,
+          "frames": 1772,
+          "blender_seconds": 59.06666666666667,
+          "measured_narration_seconds": 59.04,
+          "frame_rounding_seconds": 0.026666666666670835
+        }
+      },
+      "audio_coverage": {
+        "status": true,
+        "details": {
+          "sound_strip_count": 1,
+          "sync_mode": "AUDIO_SYNC",
+          "start_frame": 1,
+          "end_frame_exclusive": 1772,
+          "strip_seconds": 59.03333333333333,
+          "muted": false,
+          "packed": true,
+          "original_bytes_match": true
+        }
+      },
+      "character_consistency": {
+        "status": true,
+        "details": {
+          "rig": "Character_Rig",
+          "mesh": "Character_Body",
+          "character_id": "char_mixamo_ch09"
+        }
+      },
+      "skeletal_assignment_clip_01": {
+        "status": true,
+        "details": {
+          "track": "clip_01 anim_idle_8e0da611a2b8",
+          "action": "Motion Carrying A Box",
+          "start": 1.0,
+          "end": 340.0010070800781,
+          "action_slot": "OBSlot",
+          "mapped_bone_curves": 520,
+          "activated": true,
+          "animated_time": true,
+          "time_curve_count": 1
+        }
+      },
+      "skeletal_assignment_clip_02": {
+        "status": true,
+        "details": {
+          "track": "clip_02 anim_idle_1b14ce37b7b7",
+          "action": "Motion Sad Idle Variation 2",
+          "start": 332.0,
+          "end": 1119.0009765625,
+          "action_slot": "OBSlot",
+          "mapped_bone_curves": 520,
+          "activated": true,
+          "animated_time": true,
+          "time_curve_count": 1
+        }
+      },
+      "skeletal_assignment_clip_03": {
+        "status": true,
+        "details": {
+          "track": "clip_03 anim_idle_6e77babf378c",
+          "action": "Motion Happy Idle Variation 2",
+          "start": 1111.0,
+          "end": 1378.0009765625,
+          "action_slot": "OBSlot",
+          "mapped_bone_curves": 520,
+          "activated": true,
+          "animated_time": true,
+          "time_curve_count": 1
+        }
+      },
+      "skeletal_assignment_clip_04": {
+        "status": true,
+        "details": {
+          "track": "clip_04 anim_idle_413868e6dceb",
+          "action": "Motion Injured Wave For Help Idle",
+          "start": 1370.0,
+          "end": 1773.0009765625,
+          "action_slot": "OBSlot",
+          "mapped_bone_curves": 520,
+          "activated": true,
+          "animated_time": true,
+          "time_curve_count": 1
+        }
+      },
+      "evaluated_motion": {
+        "status": true,
+        "details": {
+          "moving_frames": 1708,
+          "total_frames": 1772,
+          "movement_threshold_m": 0.00045
+        }
+      },
+      "root_continuity": {
+        "status": true,
+        "details": {
+          "max_step_m": 0.006521004335297547,
+          "limit_m_per_frame": 0.12
+        }
+      },
+      "transition_continuity": {
+        "status": true,
+        "details": {
+          "max_joint_step_m": 0.09205172486573314,
+          "worst_frame": 1655,
+          "limit_m_per_frame": 0.23
+        }
+      },
+      "floor_contact": {
+        "status": true,
+        "details": {
+          "penetrating_frames": 0,
+          "floating_frames": 0,
+          "sampled_mesh_min_z": 0.003999999724328518,
+          "mesh_tolerance_m": 0.09
+        }
+      },
+      "foot_sliding": {
+        "status": true,
+        "details": {
+          "suspect_frames": 11,
+          "max_support_toe_speed_mps": 0.476042101714558,
+          "worst_frame": 1371,
+          "support_speed_threshold_mps": 0.36,
+          "max_fraction": 0.13
+        }
+      },
+      "camera_visibility": {
+        "status": true,
+        "details": {
+          "invisible_frames": 0,
+          "camera_count": 1
+        }
+      },
+      "environment_assembled": {
+        "status": true,
+        "details": {
+          "background_type": "minimalist",
+          "symbols": [
+            "Narrative Symbol stones",
+            "Narrative Symbol stones.001",
+            "Narrative Symbol release_stones",
+            "Narrative Symbol release_stones.001"
+          ]
+        }
+      }
+    },
+    "subjective_review": {
+      "status": "pending_visual_review",
+      "criteria": [
+        "Narrative-to-motion accuracy",
+        "visual staging",
+        "emotional naturalness",
+        "perceptible foot slip",
+        "intended metaphor representation"
+      ]
+    }
+  }
+}

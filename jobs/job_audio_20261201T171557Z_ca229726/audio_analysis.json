@@ -1,0 +1,639 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T171557Z_ca229726",
+  "agent_id": "audio-intelligence",
+  "created_at": "2026-12-01T17:15:58.833056+00:00",
+  "input_artifact_references": [
+    "job_context.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [
+    "Original narration decoded to PCM for analysis only."
+  ],
+  "unresolved_issues": [],
+  "status": "ok",
+  "error": null,
+  "audio_path": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_ca229726/narration.wav",
+  "clock_source": "decoded_original_narration",
+  "total_duration_seconds": 12.5591875,
+  "duration": 12.5591875,
+  "ffprobe_duration_seconds": 12.559188,
+  "analysis_sample_rate": 16000,
+  "language": "en",
+  "provider": "whisper.cpp",
+  "model": "ggml-small.bin",
+  "metal_observed": true,
+  "vad_enabled": false,
+  "confidence_method": "mean decoder probability of lexical tokens",
+  "transcript": "Pip, Max, and Roo are walking in the park. A tiny rain cloud follows Max wherever he goes. Roo opens a bright umbrella, and all three friends squeeze underneath it. Max says the cloud must think he is a flower.",
+  "segments": [
+    {
+      "start": 0,
+      "end": 2.92,
+      "text": "Pip, Max, and Roo are walking in the park.",
+      "words": [
+        {
+          "text": "Pip,",
+          "start": 0.04,
+          "end": 0.21,
+          "confidence": 0.24264
+        },
+        {
+          "text": "Max,",
+          "start": 0.49,
+          "end": 0.64,
+          "confidence": 0.9898
+        },
+        {
+          "text": "and",
+          "start": 0.85,
+          "end": 0.96,
+          "confidence": 0.99026
+        },
+        {
+          "text": "Roo",
+          "start": 1.21,
+          "end": 1.28,
+          "confidence": 0.60775
+        },
+        {
+          "text": "are",
+          "start": 1.28,
+          "end": 1.52,
+          "confidence": 0.99465
+        },
+        {
+          "text": "walking",
+          "start": 1.52,
+          "end": 2.09,
+          "confidence": 0.99884
+        },
+        {
+          "text": "in",
+          "start": 2.09,
+          "end": 2.23,
+          "confidence": 0.999
+        },
+        {
+          "text": "the",
+          "start": 2.35,
+          "end": 2.49,
+          "confidence": 0.9989
+        },
+        {
+          "text": "park.[_TT_146]",
+          "start": 2.49,
+          "end": 2.61,
+          "confidence": 0.54546
+        }
+      ],
+      "confidence": 0.81859,
+      "rms_dbfs": -19.61
+    },
+    {
+      "start": 2.92,
+      "end": 6.16,
+      "text": "A tiny rain cloud follows Max wherever he goes.",
+      "words": [
+        {
+          "text": "A",
+          "start": 2.97,
+          "end": 2.99,
+          "confidence": 0.98578
+        },
+        {
+          "text": "tiny",
+          "start": 2.99,
+          "end": 3.14,
+          "confidence": 0.98716
+        },
+        {
+          "text": "rain",
+          "start": 3.41,
+          "end": 3.61,
+          "confidence": 0.97023
+        },
+        {
+          "text": "cloud",
+          "start": 3.61,
+          "end": 3.84,
+          "confidence": 0.94758
+        },
+        {
+          "text": "follows",
+          "start": 4.13,
+          "end": 4.55,
+          "confidence": 0.99739
+        },
+        {
+          "text": "Max",
+          "start": 4.55,
+          "end": 4.76,
+          "confidence": 0.99159
+        },
+        {
+          "text": "wherever",
+          "start": 4.83,
+          "end": 5.41,
+          "confidence": 0.98871
+        },
+        {
+          "text": "he",
+          "start": 5.41,
+          "end": 5.53,
+          "confidence": 0.99943
+        },
+        {
+          "text": "goes.[_TT_308]",
+          "start": 5.86,
+          "end": 5.87,
+          "confidence": 0.55232
+        }
+      ],
+      "confidence": 0.93558,
+      "rms_dbfs": -18.56
+    },
+    {
+      "start": 6.16,
+      "end": 10.24,
+      "text": "Roo opens a bright umbrella, and all three friends squeeze underneath it.",
+      "words": [
+        {
+          "text": "Roo",
+          "start": 6.21,
+          "end": 6.37,
+          "confidence": 0.99816
+        },
+        {
+          "text": "opens",
+          "start": 6.37,
+          "end": 6.72,
+          "confidence": 0.99554
+        },
+        {
+          "text": "a",
+          "start": 6.72,
+          "end": 6.79,
+          "confidence": 0.99674
+        },
+        {
+          "text": "bright",
+          "start": 6.79,
+          "end": 6.94,
+          "confidence": 0.99861
+        },
+        {
+          "text": "umbrella,",
+          "start": 7.37,
+          "end": 7.77,
+          "confidence": 0.99677
+        },
+        {
+          "text": "and",
+          "start": 7.92,
+          "end": 8.09,
+          "confidence": 0.9775
+        },
+        {
+          "text": "all",
+          "start": 8.09,
+          "end": 8.26,
+          "confidence": 0.99931
+        },
+        {
+          "text": "three",
+          "start": 8.26,
+          "end": 8.55,
+          "confidence": 0.95749
+        },
+        {
+          "text": "friends",
+          "start": 8.55,
+          "end": 8.77,
+          "confidence": 0.98547
+        },
+        {
+          "text": "squeeze",
+          "start": 9.11,
+          "end": 9.35,
+          "confidence": 0.99568
+        },
+        {
+          "text": "underneath",
+          "start": 9.35,
+          "end": 9.81,
+          "confidence": 0.99881
+        },
+        {
+          "text": "it.[_TT_512]",
+          "start": 9.92,
+          "end": 10.03,
+          "confidence": 0.53727
+        }
+      ],
+      "confidence": 0.95311,
+      "rms_dbfs": -18.62
+    },
+    {
+      "start": 10.24,
+      "end": 12.36,
+      "text": "Max says the cloud must think he is a flower.",
+      "words": [
+        {
+          "text": "Max",
+          "start": 10.29,
+          "end": 10.41,
+          "confidence": 0.99769
+        },
+        {
+          "text": "says",
+          "start": 10.41,
+          "end": 10.45,
+          "confidence": 0.99916
+        },
+        {
+          "text": "the",
+          "start": 10.73,
+          "end": 10.81,
+          "confidence": 0.99492
+        },
+        {
+          "text": "cloud",
+          "start": 10.81,
+          "end": 11.02,
+          "confidence": 0.94504
+        },
+        {
+          "text": "must",
+          "start": 11.09,
+          "end": 11.22,
+          "confidence": 0.99674
+        },
+        {
+          "text": "think",
+          "start": 11.45,
+          "end": 11.62,
+          "confidence": 0.99789
+        },
+        {
+          "text": "he",
+          "start": 11.62,
+          "end": 11.73,
+          "confidence": 0.99686
+        },
+        {
+          "text": "is",
+          "start": 11.73,
+          "end": 11.84,
+          "confidence": 0.99768
+        },
+        {
+          "text": "a",
+          "start": 11.84,
+          "end": 11.89,
+          "confidence": 0.99872
+        },
+        {
+          "text": "flower.[_TT_618]",
+          "start": 11.89,
+          "end": 12.32,
+          "confidence": 0.6087
+        }
+      ],
+      "confidence": 0.95334,
+      "rms_dbfs": -19.33
+    }
+  ],
+  "words": [
+    {
+      "text": "Pip,",
+      "start": 0.04,
+      "end": 0.21,
+      "confidence": 0.24264
+    },
+    {
+      "text": "Max,",
+      "start": 0.49,
+      "end": 0.64,
+      "confidence": 0.9898
+    },
+    {
+      "text": "and",
+      "start": 0.85,
+      "end": 0.96,
+      "confidence": 0.99026
+    },
+    {
+      "text": "Roo",
+      "start": 1.21,
+      "end": 1.28,
+      "confidence": 0.60775
+    },
+    {
+      "text": "are",
+      "start": 1.28,
+      "end": 1.52,
+      "confidence": 0.99465
+    },
+    {
+      "text": "walking",
+      "start": 1.52,
+      "end": 2.09,
+      "confidence": 0.99884
+    },
+    {
+      "text": "in",
+      "start": 2.09,
+      "end": 2.23,
+      "confidence": 0.999
+    },
+    {
+      "text": "the",
+      "start": 2.35,
+      "end": 2.49,
+      "confidence": 0.9989
+    },
+    {
+      "text": "park.[_TT_146]",
+      "start": 2.49,
+      "end": 2.61,
+      "confidence": 0.54546
+    },
+    {
+      "text": "A",
+      "start": 2.97,
+      "end": 2.99,
+      "confidence": 0.98578
+    },
+    {
+      "text": "tiny",
+      "start": 2.99,
+      "end": 3.14,
+      "confidence": 0.98716
+    },
+    {
+      "text": "rain",
+      "start": 3.41,
+      "end": 3.61,
+      "confidence": 0.97023
+    },
+    {
+      "text": "cloud",
+      "start": 3.61,
+      "end": 3.84,
+      "confidence": 0.94758
+    },
+    {
+      "text": "follows",
+      "start": 4.13,
+      "end": 4.55,
+      "confidence": 0.99739
+    },
+    {
+      "text": "Max",
+      "start": 4.55,
+      "end": 4.76,
+      "confidence": 0.99159
+    },
+    {
+      "text": "wherever",
+      "start": 4.83,
+      "end": 5.41,
+      "confidence": 0.98871
+    },
+    {
+      "text": "he",
+      "start": 5.41,
+      "end": 5.53,
+      "confidence": 0.99943
+    },
+    {
+      "text": "goes.[_TT_308]",
+      "start": 5.86,
+      "end": 5.87,
+      "confidence": 0.55232
+    },
+    {
+      "text": "Roo",
+      "start": 6.21,
+      "end": 6.37,
+      "confidence": 0.99816
+    },
+    {
+      "text": "opens",
+      "start": 6.37,
+      "end": 6.72,
+      "confidence": 0.99554
+    },
+    {
+      "text": "a",
+      "start": 6.72,
+      "end": 6.79,
+      "confidence": 0.99674
+    },
+    {
+      "text": "bright",
+      "start": 6.79,
+      "end": 6.94,
+      "confidence": 0.99861
+    },
+    {
+      "text": "umbrella,",
+      "start": 7.37,
+      "end": 7.77,
+      "confidence": 0.99677
+    },
+    {
+      "text": "and",
+      "start": 7.92,
+      "end": 8.09,
+      "confidence": 0.9775
+    },
+    {
+      "text": "all",
+      "start": 8.09,
+      "end": 8.26,
+      "confidence": 0.99931
+    },
+    {
+      "text": "three",
+      "start": 8.26,
+      "end": 8.55,
+      "confidence": 0.95749
+    },
+    {
+      "text": "friends",
+      "start": 8.55,
+      "end": 8.77,
+      "confidence": 0.98547
+    },
+    {
+      "text": "squeeze",
+      "start": 9.11,
+      "end": 9.35,
+      "confidence": 0.99568
+    },
+    {
+      "text": "underneath",
+      "start": 9.35,
+      "end": 9.81,
+      "confidence": 0.99881
+    },
+    {
+      "text": "it.[_TT_512]",
+      "start": 9.92,
+      "end": 10.03,
+      "confidence": 0.53727
+    },
+    {
+      "text": "Max",
+      "start": 10.29,
+      "end": 10.41,
+      "confidence": 0.99769
+    },
+    {
+      "text": "says",
+      "start": 10.41,
+      "end": 10.45,
+      "confidence": 0.99916
+    },
+    {
+      "text": "the",
+      "start": 10.73,
+      "end": 10.81,
+      "confidence": 0.99492
+    },
+    {
+      "text": "cloud",
+      "start": 10.81,
+      "end": 11.02,
+      "confidence": 0.94504
+    },
+    {
+      "text": "must",
+      "start": 11.09,
+      "end": 11.22,
+      "confidence": 0.99674
+    },
+    {
+      "text": "think",
+      "start": 11.45,
+      "end": 11.62,
+      "confidence": 0.99789
+    },
+    {
+      "text": "he",
+      "start": 11.62,
+      "end": 11.73,
+      "confidence": 0.99686
+    },
+    {
+      "text": "is",
+      "start": 11.73,
+      "end": 11.84,
+      "confidence": 0.99768
+    },
+    {
+      "text": "a",
+      "start": 11.84,
+      "end": 11.89,
+      "confidence": 0.99872
+    },
+    {
+      "text": "flower.[_TT_618]",
+      "start": 11.89,
+      "end": 12.32,
+      "confidence": 0.6087
+    }
+  ],
+  "sentences": [
+    {
+      "id": 1,
+      "text": "Pip, Max, and Roo are walking in the park.[_TT_146] A tiny rain cloud follows Max wherever he goes.[_TT_308] Roo opens a bright umbrella, and all three friends squeeze underneath it.[_TT_512] Max says the cloud must think he is a flower.[_TT_618]",
+      "start": 0.04,
+      "end": 12.32,
+      "rms_dbfs": -18.9,
+      "timing_evidence": "whisper.cpp lexical token offsets"
+    }
+  ],
+  "natural_pauses": [
+    {
+      "start": 0.21,
+      "end": 0.49,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 2.61,
+      "end": 2.97,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 3.84,
+      "end": 4.13,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 5.53,
+      "end": 5.86,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 5.87,
+      "end": 6.21,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 6.94,
+      "end": 7.37,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 8.77,
+      "end": 9.11,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 10.45,
+      "end": 10.73,
+      "source": "inter-word Whisper gap"
+    }
+  ],
+  "silence_intervals": [
+    {
+      "start": 0.25,
+      "end": 0.45
+    },
+    {
+      "start": 1.0,
+      "end": 1.2
+    },
+    {
+      "start": 2.65,
+      "end": 2.95
+    },
+    {
+      "start": 5.85,
+      "end": 6.05
+    },
+    {
+      "start": 7.6,
+      "end": 7.8
+    },
+    {
+      "start": 9.7,
+      "end": 9.95
+    },
+    {
+      "start": 12.35,
+      "end": 12.5591875
+    }
+  ],
+  "silence_threshold_dbfs": -44.65,
+  "speech_pacing": 3.236,
+  "pacing_units": "words per second of aligned phrases",
+  "overall_words_per_minute": 191.1,
+  "intensity_units": "RMS dBFS",
+  "confidence": 0.91896,
+  "source_sha256": "190d90863e4c8471f631c8539fb46172f14f6bf6224673f0d62c960286a8f4dd"
+}

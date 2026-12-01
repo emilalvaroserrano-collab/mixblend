@@ -1,0 +1,31 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T171557Z_2a75081a",
+  "agent_id": "quality-control",
+  "created_at": "2026-12-01T17:19:08.529221+00:00",
+  "input_artifact_references": [
+    "quality_report.json",
+    "master_timeline.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "previews": [
+    {
+      "path": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_2a75081a/previews/frame_01109.png",
+      "frame": 1109,
+      "time_seconds": 36.93333333333333
+    },
+    {
+      "path": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_2a75081a/previews/frame_01135.png",
+      "frame": 1135,
+      "time_seconds": 37.8
+    },
+    {
+      "path": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_2a75081a/previews/frame_01631.png",
+      "frame": 1631,
+      "time_seconds": 54.333333333333336
+    }
+  ]
+}

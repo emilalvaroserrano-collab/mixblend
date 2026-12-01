@@ -1,0 +1,28 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_auto_20261201T171729Z_058e7f70",
+  "agent_id": "script-reviewer",
+  "created_at": "2026-12-01T17:17:44.953900+00:00",
+  "input_artifact_references": [
+    "topic_research.json"
+  ],
+  "output_status": "revision_required",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "status": "revision_required",
+  "notes": "",
+  "issues": [
+    "Use 130 to 150 spoken words."
+  ],
+  "revision": 3,
+  "reasoning": {
+    "model": "qwen2.5:7b",
+    "roles": [
+      "script-reviewer"
+    ],
+    "attempts": 1,
+    "prompt_tokens": 653,
+    "output_tokens": 20
+  }
+}

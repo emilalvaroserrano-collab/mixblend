@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T180843Z_33a37b0b",
+  "agent_id": "main-director",
+  "created_at": "2026-12-01T18:08:43.349372+00:00",
+  "input_artifact_references": [],
+  "output_status": "started",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "mode": "audio",
+  "source": "/Users/masterdee/mixamo-studio/inputaudio/Generated Audio December 01, 2026 - 10_37AM.wav"
+}

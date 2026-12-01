@@ -1,0 +1,32 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_auto_20261201T171557Z_777b25cb",
+  "agent_id": "scriptwriter",
+  "created_at": "2026-12-01T17:16:42.365666+00:00",
+  "input_artifact_references": [
+    "topic_research.json",
+    "script_review.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "title": "The Moon: Why Its Surface Is So Different from Earth",
+  "hook": "Imagine a world where the sky is always the same, where the ground is pockmarked by countless craters. This is the Moon, Earth's closest neighbor, and it's vastly different from our planet.",
+  "language": "en",
+  "target_duration_seconds": [
+    55,
+    60
+  ],
+  "estimated_word_count": 135,
+  "estimated_duration_seconds": 55.86,
+  "reasoning": {
+    "model": "qwen2.5:7b",
+    "roles": [
+      "scriptwriter"
+    ],
+    "attempts": 1,
+    "prompt_tokens": 906,
+    "output_tokens": 246
+  }
+}

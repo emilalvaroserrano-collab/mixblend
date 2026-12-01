@@ -1,0 +1,110 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T171236Z_ea71d23c",
+  "agent_id": "blender-engineer",
+  "created_at": "2026-12-01T17:14:38.865782+00:00",
+  "input_artifact_references": [
+    "master_timeline.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [
+    "Imported local FBX files and checked bones against the existing rig."
+  ],
+  "unresolved_issues": [],
+  "blend_path": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171236Z_ea71d23c/production.blend",
+  "applied_clips": [
+    {
+      "asset_id": "anim_idle_8e0da611a2b8",
+      "clip_id": "clip_01",
+      "action": "Motion Carrying A Box",
+      "scene_frames": [
+        1,
+        340
+      ],
+      "channels_mapped": 520,
+      "required_joints_verified": 20,
+      "max_rest_axis_delta_degrees": 13.41,
+      "import_fps": 24.0,
+      "action_frames": [
+        1.0,
+        152.0
+      ],
+      "root_travel_xy_m": [
+        1.668930060816365e-08,
+        1.1920870957027319e-09
+      ]
+    },
+    {
+      "asset_id": "anim_idle_1b14ce37b7b7",
+      "clip_id": "clip_02",
+      "action": "Motion Sad Idle Variation 2",
+      "scene_frames": [
+        332,
+        1119
+      ],
+      "channels_mapped": 520,
+      "required_joints_verified": 20,
+      "max_rest_axis_delta_degrees": 13.41,
+      "import_fps": 24.0,
+      "action_frames": [
+        1.0,
+        65.0
+      ],
+      "root_travel_xy_m": [
+        -1.8352269535171217e-06,
+        1.3411046495548362e-07
+      ]
+    },
+    {
+      "asset_id": "anim_idle_6e77babf378c",
+      "clip_id": "clip_03",
+      "action": "Motion Happy Idle Variation 2",
+      "scene_frames": [
+        1111,
+        1378
+      ],
+      "channels_mapped": 520,
+      "required_joints_verified": 20,
+      "max_rest_axis_delta_degrees": 13.41,
+      "import_fps": 24.0,
+      "action_frames": [
+        1.0,
+        71.0
+      ],
+      "root_travel_xy_m": [
+        -2.223253261490754e-07,
+        -6.234646434677416e-07
+      ]
+    },
+    {
+      "asset_id": "anim_idle_413868e6dceb",
+      "clip_id": "clip_04",
+      "action": "Motion Injured Wave For Help Idle",
+      "scene_frames": [
+        1370,
+        1773
+      ],
+      "channels_mapped": 520,
+      "required_joints_verified": 20,
+      "max_rest_axis_delta_degrees": 13.41,
+      "import_fps": 24.0,
+      "action_frames": [
+        1.0,
+        122.0
+      ],
+      "root_travel_xy_m": [
+        6.295740373474246e-09,
+        4.76837147544984e-09
+      ]
+    }
+  ],
+  "warnings": [],
+  "scene_frames": [
+    1,
+    1772
+  ],
+  "fps": 30,
+  "fps_base": 1.0,
+  "narration_packed": true
+}

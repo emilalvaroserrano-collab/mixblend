@@ -1,0 +1,191 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_auto_20261201T171557Z_777b25cb",
+  "agent_id": "quality-control",
+  "created_at": "2026-12-01T17:17:18.613347+00:00",
+  "input_artifact_references": [
+    "quality_report.json"
+  ],
+  "output_status": "failed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "report": {
+    "schema_version": "1.0",
+    "job_id": "job_auto_20261201T171557Z_777b25cb",
+    "agent_id": "quality-control",
+    "created_at": "2026-12-01T17:17:18.556800+00:00",
+    "input_artifact_references": [
+      "master_timeline.json",
+      "blender_execution_report.json",
+      "blend_pose_samples.json"
+    ],
+    "output_status": "failed",
+    "assumptions": [],
+    "evidence": [
+      "Blender reopened the saved project in an independent process."
+    ],
+    "unresolved_issues": [
+      {
+        "check": "skeletal_assignment_clip_01",
+        "evidence": {
+          "asset_id": "anim_walk_c7fd0c16086d",
+          "clip_id": "clip_01",
+          "reason": "Incompatible rest axes or joint parents: LeftHand"
+        },
+        "suggested_fix": "Select another compatible registry asset for this performance.",
+        "asset_id": "anim_walk_c7fd0c16086d"
+      },
+      {
+        "check": "evaluated_motion",
+        "evidence": {
+          "moving_frames": 0,
+          "total_frames": 1512,
+          "movement_threshold_m": 0.00045
+        },
+        "suggested_fix": "Replace static or unassigned actions with evaluated skeletal performance."
+      }
+    ],
+    "status": "failed",
+    "defects": [
+      {
+        "check": "skeletal_assignment_clip_01",
+        "evidence": {
+          "asset_id": "anim_walk_c7fd0c16086d",
+          "clip_id": "clip_01",
+          "reason": "Incompatible rest axes or joint parents: LeftHand"
+        },
+        "suggested_fix": "Select another compatible registry asset for this performance.",
+        "asset_id": "anim_walk_c7fd0c16086d"
+      },
+      {
+        "check": "evaluated_motion",
+        "evidence": {
+          "moving_frames": 0,
+          "total_frames": 1512,
+          "movement_threshold_m": 0.00045
+        },
+        "suggested_fix": "Replace static or unassigned actions with evaluated skeletal performance."
+      }
+    ],
+    "checks": {
+      "effective_fps": {
+        "status": true,
+        "details": {
+          "target": 30,
+          "fps": 30,
+          "fps_base": 1.0,
+          "effective_fps": 30.0
+        }
+      },
+      "timeline_duration": {
+        "status": true,
+        "details": {
+          "start": 1,
+          "end": 1512,
+          "frames": 1512,
+          "blender_seconds": 50.4,
+          "measured_narration_seconds": 50.3674375,
+          "frame_rounding_seconds": 0.032562499999997385
+        }
+      },
+      "audio_coverage": {
+        "status": true,
+        "details": {
+          "sound_strip_count": 1,
+          "sync_mode": "AUDIO_SYNC",
+          "start_frame": 1,
+          "end_frame_exclusive": 1512,
+          "strip_seconds": 50.36666666666667,
+          "muted": false,
+          "packed": true,
+          "original_bytes_match": true
+        }
+      },
+      "character_consistency": {
+        "status": true,
+        "details": {
+          "rig": "Character_Rig",
+          "mesh": "Character_Body",
+          "character_id": "char_mixamo_ch09"
+        }
+      },
+      "skeletal_assignment_clip_01": {
+        "status": false,
+        "details": {
+          "asset_id": "anim_walk_c7fd0c16086d",
+          "clip_id": "clip_01",
+          "reason": "Incompatible rest axes or joint parents: LeftHand"
+        }
+      },
+      "evaluated_motion": {
+        "status": false,
+        "details": {
+          "moving_frames": 0,
+          "total_frames": 1512,
+          "movement_threshold_m": 0.00045
+        }
+      },
+      "root_continuity": {
+        "status": true,
+        "details": {
+          "max_step_m": 0.0,
+          "limit_m_per_frame": 0.12
+        }
+      },
+      "transition_continuity": {
+        "status": true,
+        "details": {
+          "max_joint_step_m": 0.0,
+          "worst_frame": null,
+          "limit_m_per_frame": 0.23
+        }
+      },
+      "floor_contact": {
+        "status": true,
+        "details": {
+          "penetrating_frames": 0,
+          "floating_frames": 0,
+          "sampled_mesh_min_z": -2.524667941372627e-08,
+          "mesh_tolerance_m": 0.09
+        }
+      },
+      "foot_sliding": {
+        "status": true,
+        "details": {
+          "suspect_frames": 0,
+          "max_support_toe_speed_mps": 0.0,
+          "worst_frame": null,
+          "support_speed_threshold_mps": 0.36,
+          "max_fraction": 0.13
+        }
+      },
+      "camera_visibility": {
+        "status": true,
+        "details": {
+          "invisible_frames": 0,
+          "camera_count": 1
+        }
+      },
+      "environment_assembled": {
+        "status": true,
+        "details": {
+          "background_type": "plain_black",
+          "symbols": [
+            "Narrative Symbol moon"
+          ]
+        }
+      }
+    },
+    "subjective_review": {
+      "status": "pending_visual_review",
+      "criteria": [
+        "Narrative-to-motion accuracy",
+        "visual staging",
+        "emotional naturalness",
+        "perceptible foot slip",
+        "intended metaphor representation"
+      ]
+    }
+  }
+}

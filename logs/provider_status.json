@@ -1,0 +1,47 @@
+{
+ "schema_version": "1.0",
+ "policy": "adapters_only_no_fabrication_local_first",
+ "providers": {
+  "transcription": {
+   "kind": "transcription",
+   "provider": "unset",
+   "configured": false,
+   "missing_env_var_names": [
+    "TRANSCRIPTION_API_KEY"
+   ],
+   "secret_values_exposed": false,
+   "implementation": "local_stub_no_network_call"
+  },
+  "tts": {
+   "kind": "tts",
+   "provider": "unset",
+   "configured": false,
+   "missing_env_var_names": [
+    "TTS_API_KEY"
+   ],
+   "secret_values_exposed": false,
+   "implementation": "local_stub_no_network_call"
+  },
+  "image": {
+   "kind": "image",
+   "provider": "unset",
+   "configured": false,
+   "missing_env_var_names": [
+    "IMAGE_API_KEY"
+   ],
+   "secret_values_exposed": false,
+   "implementation": "local_stub_no_network_call"
+  },
+  "sound": {
+   "kind": "sound",
+   "provider": "unset",
+   "configured": false,
+   "missing_env_var_names": [
+    "SOUND_API_KEY"
+   ],
+   "secret_values_exposed": false,
+   "implementation": "local_stub_no_network_call"
+  }
+ },
+ "local_prototype_unblocked": true
+}

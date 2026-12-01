@@ -1,0 +1,58 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_auto_20261201T171557Z_777b25cb",
+  "agent_id": "topic-researcher",
+  "created_at": "2026-12-01T17:16:03.756116+00:00",
+  "input_artifact_references": [],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [
+    "Source sentences copied by ID from downloaded primary-source paragraphs."
+  ],
+  "unresolved_issues": [],
+  "title": "The Moon: Why Its Surface Is So Different from Earth",
+  "central_question": "What makes the Moon's surface so different from Earth's?",
+  "premise": "The Moon's surface is vastly different from Earth's due to its unique geological history, lack of atmosphere, and frequent asteroid impacts.",
+  "selection_reason": "This topic is original, factually supported, and not a repeat of previous titles. It highlights the Moon's distinct characteristics, making it an engaging subject for animated content.",
+  "verified_facts": [
+    {
+      "claim": "The Moon's surface is cratered and pitted from impacts by asteroids, meteorites, and comets.",
+      "source_id": "9",
+      "source_url": "https://science.nasa.gov/moon/facts/",
+      "source_evidence": "The Moon has a solid, rocky surface cratered and pitted from impacts by asteroids, meteorites, and comets."
+    },
+    {
+      "claim": "The Moon has a very thin and tenuous atmosphere called an exosphere, which cannot support life as we know it.",
+      "source_id": "10",
+      "source_url": "https://science.nasa.gov/moon/facts/",
+      "source_evidence": "The Moon has a very thin and tenuous atmosphere called an exosphere."
+    },
+    {
+      "claim": "The Moon is tidally locked, meaning the same side always faces Earth, while the far side, often called the 'dark side,' faces away.",
+      "source_id": "7",
+      "source_url": "https://science.nasa.gov/moon/facts/",
+      "source_evidence": "Their rotations are so in sync we only see one side of the Moon."
+    },
+    {
+      "claim": "The Moon's weak atmosphere and lack of liquid water make it inhospitable for known life forms.",
+      "source_id": "13",
+      "source_url": "https://science.nasa.gov/moon/facts/",
+      "source_evidence": "The Moon's weak atmosphere and its lack of liquid water cannot support life as we know it."
+    }
+  ],
+  "source_urls": [
+    "https://science.nasa.gov/moon/facts/"
+  ],
+  "reasoning": {
+    "model": "qwen2.5:7b",
+    "roles": [
+      "topic-researcher"
+    ],
+    "attempts": 1,
+    "prompt_tokens": 1838,
+    "output_tokens": 289
+  },
+  "duplicate_titles_checked": [
+    "The Moon: Earth's Natural Satellite and Its Mysteries"
+  ]
+}

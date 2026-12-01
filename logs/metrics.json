@@ -1,0 +1,310 @@
+{
+ "schema_version": "1.0",
+ "generated_at": "2026-12-01T16:21:39.468818+00:00",
+ "job_id": "job_003_motion_validation",
+ "measured": {
+  "agent_definitions_discovered": 29,
+  "cli_delegation_sessions": 18,
+  "artifacts_produced": 18,
+  "artifact_wall_clock_seconds": 2102.92,
+  "registry_assets_indexed": 538,
+  "registry_status_counts": {
+   "ok": 538
+  },
+  "registry_tag_counts_top": {
+   "walk": 270,
+   "idle": 208,
+   "standup": 61,
+   "crouch": 59,
+   "turn": 48,
+   "backward": 48,
+   "attack": 44,
+   "sit": 37
+  },
+  "validation_issues": 0,
+  "validation_status": "passed",
+  "qc_status": "passed",
+  "qc_defects": 0,
+  "blend_file": {
+   "path": "output/motion_validation.blend",
+   "bytes": 2536730,
+   "modified_utc": "2026-12-01T16:21:32.033326+00:00"
+  },
+  "provider_readiness": {
+   "transcription": {
+    "kind": "transcription",
+    "provider": "unset",
+    "configured": false,
+    "missing_env_var_names": [
+     "TRANSCRIPTION_API_KEY"
+    ],
+    "secret_values_exposed": false,
+    "implementation": "local_stub_no_network_call"
+   },
+   "tts": {
+    "kind": "tts",
+    "provider": "unset",
+    "configured": false,
+    "missing_env_var_names": [
+     "TTS_API_KEY"
+    ],
+    "secret_values_exposed": false,
+    "implementation": "local_stub_no_network_call"
+   },
+   "image": {
+    "kind": "image",
+    "provider": "unset",
+    "configured": false,
+    "missing_env_var_names": [
+     "IMAGE_API_KEY"
+    ],
+    "secret_values_exposed": false,
+    "implementation": "local_stub_no_network_call"
+   },
+   "sound": {
+    "kind": "sound",
+    "provider": "unset",
+    "configured": false,
+    "missing_env_var_names": [
+     "SOUND_API_KEY"
+    ],
+    "secret_values_exposed": false,
+    "implementation": "local_stub_no_network_call"
+   }
+  }
+ },
+ "unresolved_blockers": [
+  {
+   "artifact": "character_performance.json",
+   "issue": "No audio_analysis.json: beat boundaries are planned, not measured speech; downstream agents must keep the 'planned' label and not present these timings as transcription-derived."
+  },
+  {
+   "artifact": "character_performance.json",
+   "issue": "Identity/nature of 'something behind him' is unspecified and kept implied; no pursuer performance is authored and none should be added without explicit direction."
+  },
+  {
+   "artifact": "character_performance.json",
+   "issue": "One-shoulder check versus full turn, and straight-back versus lateral/diagonal escape, remain staging choices; directives specify intent, gaze target, and state continuity rather than fixed angles or coordinates."
+  },
+  {
+   "artifact": "character_performance.json",
+   "issue": "No clips are selected yet; rig-level compatibility does not guarantee that a suitable careful-walk, startle, look-around, crouch, or sneak-locomotion motion exists in the library. Asset Registry / Animation Intelligence must verify."
+  },
+  {
+   "artifact": "character_performance.json",
+   "issue": "Namespace normalization ('mixamorig6:' -> canonical 'mixamorig:') is a prerequisite for retargeting onto char_prototype_01 and is not yet confirmed complete."
+  },
+  {
+   "artifact": "character_performance.json",
+   "issue": "Final appearance/mesh of char_prototype_01 is unspecified; performance directions apply to the body rig regardless of final styling."
+  },
+  {
+   "artifact": "character_registry.json",
+   "issue": "The procedural humanoid's final body mesh/appearance is unspecified; this registry defines identity and rig compatibility only, not visual design."
+  },
+  {
+   "artifact": "character_registry.json",
+   "issue": "Namespace normalization policy for 'mixamorig6:' clips must be applied by Animation Intelligence / blender-engineer before retargeting; this registry records the requirement, not a completed normalization."
+  },
+  {
+   "artifact": "character_registry.json",
+   "issue": "No clip has been selected for any of the five beats, so verified_animation_compat is a rig-level compatibility statement, not a claim that matching animation clips exist."
+  },
+  {
+   "artifact": "character_registry.json",
+   "issue": "Identity/nature of the 'something behind him' remains implied and off-screen; no second character entry is created for it."
+  },
+  {
+   "artifact": "character_registry.json",
+   "issue": "Exact escape direction and final world position are undecided; they affect staging but not rig compatibility."
+  },
+  {
+   "artifact": "environment_plan.json",
+   "issue": "Exact gradient tones, ground color, and spotlight intensity/angle are not fixed by upstream artifacts; left to Cinematography / Blender Engineer with the constraint that the look stays neutral, low-contrast, and non-distracting so the performance reads first."
+  },
+  {
+   "artifact": "environment_plan.json",
+   "issue": "If a later creative direction requires a richer or location-specific background, no image provider is configured in this job; an authorized provider would have to be configured first. No such generation is performed here."
+  },
+  {
+   "artifact": "environment_plan.json",
+   "issue": "The stage is intentionally flat (no parallax or set geometry). If Cinematography requires substantive camera moves that need real 3D geometry for parallax/collision, that must be revisited; the current plan does not build it."
+  },
+  {
+   "artifact": "environment_plan.json",
+   "issue": "scene_005 exit travels two locomotion passes; the procedural ground plane must be sized large enough to keep the defined 10.0s endpoint on stage. Final extent is left to Spatial Intelligence / Blender Engineer."
+  },
+  {
+   "artifact": "environment_plan.json",
+   "issue": "No measured audio; all scene timings remain 'planned' and must not be presented as transcription-derived in downstream artifacts."
+  },
+  {
+   "artifact": "master_timeline.json",
+   "issue": "No true startle / abrupt-stop micro-freeze clip exists in the four candidate pools; segment 002 approximates it with an in-place rapid turn plus a held end pose. The hard tonal cut must be verified visually."
+  },
+  {
+   "artifact": "master_timeline.json",
+   "issue": "No dedicated stationary look-around / rearward-check clip exists (no such query was returned); segment 003 uses a 180-degree walk-turn with root translation cancelled, plus a proposed head/torso IK scan layer."
+  },
+  {
+   "artifact": "master_timeline.json",
+   "issue": "The crouch candidate begins already crouched; no pure standing-to-crouch concealment clip was returned. The visible height drop in segment 004 must be authored as a pose blend / IK descent."
+  },
+  {
+   "artifact": "master_timeline.json",
+   "issue": "Three selected clips are weapon-named (rifle game blend turn, rifle crouch walking to kneel idle). Arm/hand poses must be neutralized; otherwise the storyboard's 'no prop' rule is violated."
+  },
+  {
+   "artifact": "master_timeline.json",
+   "issue": "Source root travel labels are 'backward' for both selected locomotion clips and for the crouch clip, and the 180-turn source has forward root travel. Screen-forward consistency requires explicit root-yaw correction/translation cancellation in Blender; not verifiable from compact records alone."
+  },
+  {
+   "artifact": "master_timeline.json",
+   "issue": "The 180-turn source is named 'Female' and is retargeted onto the male-coded protagonist; silhouette must be checked after retarget."
+  },
+  {
+   "artifact": "master_timeline.json",
+   "issue": "The sneak clip's final pose is a continuing locomotion pose, not a designed resting endpoint; a clean held pose at 10.0s must be authored via blend_out/hold."
+  },
+  {
+   "artifact": "master_timeline.json",
+   "issue": "All timings remain planned, not audio-derived; keep the planned label in all downstream artifacts."
+  },
+  {
+   "artifact": "motion_plan.json",
+   "issue": "No true startle / abrupt-stop micro-freeze clip exists in the four candidate pools; segment 002 approximates it with an in-place rapid turn plus a held end pose. The hard tonal cut must be verified visually."
+  },
+  {
+   "artifact": "motion_plan.json",
+   "issue": "No dedicated stationary look-around / rearward-check clip exists (no such query was returned); segment 003 uses a 180-degree walk-turn with root translation cancelled, plus a proposed head/torso IK scan layer."
+  },
+  {
+   "artifact": "motion_plan.json",
+   "issue": "The crouch candidate begins already crouched; no pure standing-to-crouch concealment clip was returned. The visible height drop in segment 004 must be authored as a pose blend / IK descent."
+  },
+  {
+   "artifact": "motion_plan.json",
+   "issue": "Three selected clips are weapon-named (rifle game blend turn, rifle crouch walking to kneel idle). Arm/hand poses must be neutralized; otherwise the storyboard's 'no prop' rule is violated."
+  },
+  {
+   "artifact": "motion_plan.json",
+   "issue": "Source root travel labels are 'backward' for both selected locomotion clips and for the crouch clip, and the 180-turn source has forward root travel. Screen-forward consistency requires explicit root-yaw correction/translation cancellation in Blender; not verifiable from compact records alone."
+  },
+  {
+   "artifact": "motion_plan.json",
+   "issue": "The 180-turn source is named 'Female' and is retargeted onto the male-coded protagonist; silhouette must be checked after retarget."
+  },
+  {
+   "artifact": "motion_plan.json",
+   "issue": "The sneak clip's final pose is a continuing locomotion pose, not a designed resting endpoint; a clean held pose at 10.0s must be authored via blend_out/hold."
+  },
+  {
+   "artifact": "motion_plan.json",
+   "issue": "All timings remain planned, not audio-derived; keep the planned label in all downstream artifacts."
+  },
+  {
+   "artifact": "quality_report.json",
+   "issue": "motion plan unresolved issues require agent-level judgment: 8"
+  },
+  {
+   "artifact": "quality_report.json",
+   "issue": "FPS=24 persisted in .blend file; 30fps target per master_timeline (Blender 5.3 I/O limitation)"
+  },
+  {
+   "artifact": "quality_report.json",
+   "issue": "No true startle / abrupt-stop micro-freeze clip exists in the four candidate pools; segment 002 approximates it with an in-place rapid turn plus a held end pose. The hard tonal cut must be verified visually."
+  },
+  {
+   "artifact": "quality_report.json",
+   "issue": "No dedicated stationary look-around / rearward-check clip exists (no such query was returned); segment 003 uses a 180-degree walk-turn with root translation cancelled, plus a proposed head/torso IK scan layer."
+  },
+  {
+   "artifact": "quality_report.json",
+   "issue": "The crouch candidate begins already crouched; no pure standing-to-crouch concealment clip was returned. The visible height drop in segment 004 must be authored as a pose blend / IK descent."
+  },
+  {
+   "artifact": "quality_report.json",
+   "issue": "Three selected clips are weapon-named (rifle game blend turn, rifle crouch walking to kneel idle). Arm/hand poses must be neutralized; otherwise the storyboard's 'no prop' rule is violated."
+  },
+  {
+   "artifact": "quality_report.json",
+   "issue": "Source root travel labels are 'backward' for both selected locomotion clips and for the crouch clip, and the 180-turn source has forward root travel. Screen-forward consistency requires explicit root-yaw correction/translation cancellation in Blender; not verifiable from compact records alone."
+  },
+  {
+   "artifact": "quality_report.json",
+   "issue": "The 180-turn source is named 'Female' and is retargeted onto the male-coded protagonist; silhouette must be checked after retarget."
+  },
+  {
+   "artifact": "quality_report.json",
+   "issue": "The sneak clip's final pose is a continuing locomotion pose, not a designed resting endpoint; a clean held pose at 10.0s must be authored via blend_out/hold."
+  },
+  {
+   "artifact": "quality_report.json",
+   "issue": "All timings remain planned, not audio-derived; keep the planned label in all downstream artifacts."
+  },
+  {
+   "artifact": "spatial_plan.json",
+   "issue": "Tight exit margin: segment_005 endpoint root y = -1.7421 leaves only ~0.26m to the -Y camera bound of -2.0. With an assumed 0.35m footprint, the lead foot / forward body surface of the held stealth pose may approach or cross y = -2.0. Recommend Cinematography frame to y ~= -2.3, or Blender Engineer shift the whole path +0.3m in Y, or ease the final settle so no root drift occurs after the hold begins. The root itself remains in bounds."
+  },
+  {
+   "artifact": "spatial_plan.json",
+   "issue": "Root-yaw sign mapping is not verified: motion_plan gap_005 flags that measured local root direction is labeled 'backward' (local +Z-style) for the walk/sneak/crouch clips and 'forward' for the 180 turn. Absolute scene yaws (0/45/180/180/180) are recorded as directed, but the source 'right turn' -> +Z scene-yaw mapping and the post-correction displacement sign must be confirmed in Blender before playback."
+  },
+  {
+   "artifact": "spatial_plan.json",
+   "issue": "Crouch ground contact: segment_004 clip baseline foot height is 0.0912m versus the 0.1326m ground plane; an IK foot-height correction is required or the crouched feet will penetrate/float relative to the plane. The standing-to-crouch height drop is authored as a pose/IK descent (motion_plan gap_003), not a measured clip transition."
+  },
+  {
+   "artifact": "spatial_plan.json",
+   "issue": "Weapon-named source clips (segments 002 and 004) require upper-body IK neutralization to a hands-low, non-weapon pose (motion_plan gap_004); no prop is introduced, so there is no prop collision to manage."
+  },
+  {
+   "artifact": "spatial_plan.json",
+   "issue": "Segment_003 'look around' is a 180-degree walk-turn with root translation cancelled plus a head/eye scan IK layer (motion_plan gap_002); feet are effectively planted at the segment_002 anchor. Segment_002 startle is an in-place turn plus held end pose (gap_001). These are staging approximations, not verified stationary check/startle clips."
+  },
+  {
+   "artifact": "spatial_plan.json",
+   "issue": "Segment_005 ends in a continuing locomotion pose; a procedural settle / held stealth pose must be authored before 10.0s so feet stay planted and the endpoint stays fixed (motion_plan gap_006)."
+  },
+  {
+   "artifact": "spatial_plan.json",
+   "issue": "All timings are planned, not audio-derived; keep the 'planned' label in every downstream artifact."
+  },
+  {
+   "artifact": "story_analysis.json",
+   "issue": "Nature/identity of the 'something behind him' is unspecified; it should remain implied rather than shown unless Creative Director deliberately chooses otherwise."
+  },
+  {
+   "artifact": "story_analysis.json",
+   "issue": "No audio_analysis.json exists, so all beat timings are planned and cannot be validated against measured speech; downstream agents must preserve the planned label."
+  },
+  {
+   "artifact": "story_analysis.json",
+   "issue": "Whether the character checks over one shoulder or turns fully around is a staging choice left to Creative Director / Character Intelligence."
+  },
+  {
+   "artifact": "story_analysis.json",
+   "issue": "Exact direction of the escape (straight back, lateral, or diagonal) is not specified; intent is only 'away from the sensed threat, quietly and quickly'."
+  },
+  {
+   "artifact": "storyboard.json",
+   "issue": "Nature/identity of the 'something behind him' is unspecified; this storyboard keeps it implied and off-screen and does not show a pursuer."
+  },
+  {
+   "artifact": "storyboard.json",
+   "issue": "No audio_analysis.json exists, so all beat timings are planned and cannot be validated against measured speech; downstream agents must preserve the planned label."
+  },
+  {
+   "artifact": "storyboard.json",
+   "issue": "Whether the character checks over one shoulder or turns fully around is left to Character Intelligence / Cinematography; this storyboard specifies intent (a clear rearward check) without fixing the exact mechanics."
+  },
+  {
+   "artifact": "storyboard.json",
+   "issue": "Exact escape direction (straight back, lateral, or diagonal) is not specified; this storyboard specifies intent \u2014 away from the sensed threat, quietly and quickly \u2014 and a clean exit position at 10s, leaving the precise vector to Spatial Intelligence."
+  },
+  {
+   "artifact": "storyboard.json",
+   "issue": "No assets exist in the registry for these specific actions yet; downstream agents must verify availability rather than assume a matching FBX."
+  }
+ ]
+}

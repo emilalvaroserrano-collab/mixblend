@@ -1,0 +1,13 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T170834Z_1b168c3d",
+  "agent_id": "main-director",
+  "created_at": "2026-12-01T17:08:34.651018+00:00",
+  "input_artifact_references": [],
+  "output_status": "started",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "mode": "audio",
+  "source": "/private/tmp/mixamo-compressed.WTo2vi/narration.mp3"
+}

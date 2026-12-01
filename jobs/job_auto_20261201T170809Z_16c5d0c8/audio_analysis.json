@@ -1,0 +1,2404 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_auto_20261201T170809Z_16c5d0c8",
+  "agent_id": "audio-intelligence",
+  "created_at": "2026-12-01T17:18:28.999663+00:00",
+  "input_artifact_references": [
+    "job_context.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [
+    "Original narration decoded to PCM for analysis only."
+  ],
+  "unresolved_issues": [],
+  "status": "ok",
+  "error": null,
+  "audio_path": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T170809Z_16c5d0c8/narration.wav",
+  "clock_source": "decoded_original_narration",
+  "total_duration_seconds": 58.1599375,
+  "duration": 58.1599375,
+  "ffprobe_duration_seconds": 58.159917,
+  "analysis_sample_rate": 16000,
+  "language": "en",
+  "provider": "whisper.cpp",
+  "model": "ggml-small.bin",
+  "metal_observed": true,
+  "vad_enabled": false,
+  "confidence_method": "mean decoder probability of lexical tokens",
+  "transcript": "Imagine a world without the moon. Our only natural satellite, the moon, is more than just a glowing orb in the night sky. It's a key player in our solar system, with unique features that make it a fascinating subject of study. Did you know that the moon is about one-third the width of Earth, making it the largest moon in the solar system relative to its planet? This size difference means the moon's gravity is much weaker, allowing it to escape Earth's atmosphere and reveal its cratered and pitted surface, a testament to billions of years of asteroid impacts. The moon is also tidally locked with Earth, meaning the same side always faces our planet. This alignment has influenced Earth's tides and even our own biological rhythms. Despite its thin exosphere, the moon's surface is inhospitable for life as we know it, but it could be a site for future human colonization. The moon's mysteries continue to captivate scientists and inspire dreams of exploration.",
+  "segments": [
+    {
+      "start": 0,
+      "end": 2.2,
+      "text": "Imagine a world without the moon.",
+      "words": [
+        {
+          "text": "Imagine",
+          "start": 0.01,
+          "end": 0.51,
+          "confidence": 0.88641
+        },
+        {
+          "text": "a",
+          "start": 0.51,
+          "end": 0.58,
+          "confidence": 0.99487
+        },
+        {
+          "text": "world",
+          "start": 0.58,
+          "end": 0.95,
+          "confidence": 0.9959
+        },
+        {
+          "text": "without",
+          "start": 0.95,
+          "end": 1.46,
+          "confidence": 0.99848
+        },
+        {
+          "text": "the",
+          "start": 1.46,
+          "end": 1.68,
+          "confidence": 0.99747
+        },
+        {
+          "text": "moon.[_TT_110]",
+          "start": 1.68,
+          "end": 1.81,
+          "confidence": 0.31323
+        }
+      ],
+      "confidence": 0.86439,
+      "rms_dbfs": -15.25
+    },
+    {
+      "start": 2.2,
+      "end": 7.13,
+      "text": "Our only natural satellite, the moon, is more than just a glowing orb in",
+      "words": [
+        {
+          "text": "Our",
+          "start": 2.21,
+          "end": 2.44,
+          "confidence": 0.99751
+        },
+        {
+          "text": "only",
+          "start": 2.44,
+          "end": 2.76,
+          "confidence": 0.99626
+        },
+        {
+          "text": "natural",
+          "start": 2.76,
+          "end": 3.33,
+          "confidence": 0.99169
+        },
+        {
+          "text": "satellite,",
+          "start": 3.33,
+          "end": 4.0,
+          "confidence": 0.99597
+        },
+        {
+          "text": "the",
+          "start": 4.3,
+          "end": 4.48,
+          "confidence": 0.95871
+        },
+        {
+          "text": "moon,",
+          "start": 4.48,
+          "end": 4.8,
+          "confidence": 0.84127
+        },
+        {
+          "text": "is",
+          "start": 4.96,
+          "end": 5.08,
+          "confidence": 0.97858
+        },
+        {
+          "text": "more",
+          "start": 5.13,
+          "end": 5.41,
+          "confidence": 0.99879
+        },
+        {
+          "text": "than",
+          "start": 5.41,
+          "end": 5.71,
+          "confidence": 0.99514
+        },
+        {
+          "text": "just",
+          "start": 5.71,
+          "end": 6.01,
+          "confidence": 0.99671
+        },
+        {
+          "text": "a",
+          "start": 6.01,
+          "end": 6.08,
+          "confidence": 0.99617
+        },
+        {
+          "text": "glowing",
+          "start": 6.08,
+          "end": 6.6,
+          "confidence": 0.99695
+        },
+        {
+          "text": "orb",
+          "start": 6.6,
+          "end": 6.82,
+          "confidence": 0.99671
+        },
+        {
+          "text": "in",
+          "start": 6.82,
+          "end": 6.88,
+          "confidence": 0.99711
+        }
+      ],
+      "confidence": 0.98125,
+      "rms_dbfs": -15.1
+    },
+    {
+      "start": 7.13,
+      "end": 8.04,
+      "text": "the night sky.",
+      "words": [
+        {
+          "text": "the",
+          "start": 7.13,
+          "end": 7.19,
+          "confidence": 0.99799
+        },
+        {
+          "text": "night",
+          "start": 7.19,
+          "end": 7.53,
+          "confidence": 0.9974
+        },
+        {
+          "text": "sky.[_TT_402]",
+          "start": 7.56,
+          "end": 7.78,
+          "confidence": 0.54645
+        }
+      ],
+      "confidence": 0.84728,
+      "rms_dbfs": -19.06
+    },
+    {
+      "start": 8.04,
+      "end": 12.29,
+      "text": "It's a key player in our solar system, with unique features that make it a",
+      "words": [
+        {
+          "text": "It's",
+          "start": 8.05,
+          "end": 8.3,
+          "confidence": 0.98659
+        },
+        {
+          "text": "a",
+          "start": 8.3,
+          "end": 8.36,
+          "confidence": 0.99959
+        },
+        {
+          "text": "key",
+          "start": 8.36,
+          "end": 8.56,
+          "confidence": 0.99686
+        },
+        {
+          "text": "player",
+          "start": 8.56,
+          "end": 8.92,
+          "confidence": 0.99394
+        },
+        {
+          "text": "in",
+          "start": 8.97,
+          "end": 9.08,
+          "confidence": 0.99975
+        },
+        {
+          "text": "our",
+          "start": 9.15,
+          "end": 9.29,
+          "confidence": 0.99977
+        },
+        {
+          "text": "solar",
+          "start": 9.29,
+          "end": 9.62,
+          "confidence": 0.93238
+        },
+        {
+          "text": "system,",
+          "start": 9.62,
+          "end": 9.84,
+          "confidence": 0.99972
+        },
+        {
+          "text": "with",
+          "start": 10.15,
+          "end": 10.41,
+          "confidence": 0.99321
+        },
+        {
+          "text": "unique",
+          "start": 10.41,
+          "end": 10.81,
+          "confidence": 0.99957
+        },
+        {
+          "text": "features",
+          "start": 10.81,
+          "end": 11.26,
+          "confidence": 0.99934
+        },
+        {
+          "text": "that",
+          "start": 11.37,
+          "end": 11.6,
+          "confidence": 0.99915
+        },
+        {
+          "text": "make",
+          "start": 11.6,
+          "end": 11.86,
+          "confidence": 0.99805
+        },
+        {
+          "text": "it",
+          "start": 11.86,
+          "end": 11.95,
+          "confidence": 0.99952
+        },
+        {
+          "text": "a",
+          "start": null,
+          "end": null,
+          "confidence": 0.99781
+        }
+      ],
+      "confidence": 0.99302,
+      "rms_dbfs": -15.89
+    },
+    {
+      "start": 12.29,
+      "end": 12.88,
+      "text": "fascinating",
+      "words": [
+        {
+          "text": "fascinating[_TT_644]",
+          "start": 12.29,
+          "end": 12.72,
+          "confidence": 0.68973
+        }
+      ],
+      "confidence": 0.68973,
+      "rms_dbfs": -14.28
+    },
+    {
+      "start": 12.88,
+      "end": 14.48,
+      "text": "subject of study.",
+      "words": [
+        {
+          "text": "subject",
+          "start": 12.89,
+          "end": 13.53,
+          "confidence": 0.99789
+        },
+        {
+          "text": "of",
+          "start": 13.53,
+          "end": 13.71,
+          "confidence": 0.99772
+        },
+        {
+          "text": "study.[_TT_724]",
+          "start": 13.71,
+          "end": 14.18,
+          "confidence": 0.65446
+        }
+      ],
+      "confidence": 0.88336,
+      "rms_dbfs": -17.62
+    },
+    {
+      "start": 14.48,
+      "end": 18.08,
+      "text": "Did you know that the moon is about one-third the width of Earth, making it",
+      "words": [
+        {
+          "text": "Did",
+          "start": 14.49,
+          "end": 14.65,
+          "confidence": 0.99633
+        },
+        {
+          "text": "you",
+          "start": 14.65,
+          "end": 14.8,
+          "confidence": 0.99901
+        },
+        {
+          "text": "know",
+          "start": 14.84,
+          "end": 15.05,
+          "confidence": 0.99965
+        },
+        {
+          "text": "that",
+          "start": 15.05,
+          "end": 15.28,
+          "confidence": 0.99951
+        },
+        {
+          "text": "the",
+          "start": 15.28,
+          "end": 15.45,
+          "confidence": 0.99777
+        },
+        {
+          "text": "moon",
+          "start": 15.45,
+          "end": 15.68,
+          "confidence": 0.90928
+        },
+        {
+          "text": "is",
+          "start": 15.68,
+          "end": 15.78,
+          "confidence": 0.99921
+        },
+        {
+          "text": "about",
+          "start": 15.87,
+          "end": 16.08,
+          "confidence": 0.99896
+        },
+        {
+          "text": "one-third",
+          "start": 16.08,
+          "end": 16.59,
+          "confidence": 0.89309
+        },
+        {
+          "text": "the",
+          "start": 16.59,
+          "end": 16.76,
+          "confidence": 0.99612
+        },
+        {
+          "text": "width",
+          "start": 16.76,
+          "end": 17.05,
+          "confidence": 0.99827
+        },
+        {
+          "text": "of",
+          "start": 17.05,
+          "end": 17.16,
+          "confidence": 0.9989
+        },
+        {
+          "text": "Earth,",
+          "start": 17.16,
+          "end": 17.42,
+          "confidence": 0.88221
+        },
+        {
+          "text": "making",
+          "start": 17.64,
+          "end": 17.97,
+          "confidence": 0.979
+        },
+        {
+          "text": "it",
+          "start": 17.97,
+          "end": 18.08,
+          "confidence": 0.9991
+        }
+      ],
+      "confidence": 0.97643,
+      "rms_dbfs": -15.3
+    },
+    {
+      "start": 18.08,
+      "end": 18.64,
+      "text": "the largest",
+      "words": [
+        {
+          "text": "the",
+          "start": 18.08,
+          "end": 18.24,
+          "confidence": 0.99726
+        },
+        {
+          "text": "largest[_TT_932]",
+          "start": 18.24,
+          "end": 18.39,
+          "confidence": 0.69843
+        }
+      ],
+      "confidence": 0.84784,
+      "rms_dbfs": -15.66
+    },
+    {
+      "start": 18.64,
+      "end": 21.92,
+      "text": "moon in the solar system relative to its planet?",
+      "words": [
+        {
+          "text": "moon",
+          "start": 18.65,
+          "end": 18.95,
+          "confidence": 0.96601
+        },
+        {
+          "text": "in",
+          "start": 18.95,
+          "end": 19.1,
+          "confidence": 0.99977
+        },
+        {
+          "text": "the",
+          "start": 19.1,
+          "end": 19.33,
+          "confidence": 0.99989
+        },
+        {
+          "text": "solar",
+          "start": 19.33,
+          "end": 19.68,
+          "confidence": 0.93286
+        },
+        {
+          "text": "system",
+          "start": 19.75,
+          "end": 20.18,
+          "confidence": 0.99981
+        },
+        {
+          "text": "relative",
+          "start": 20.18,
+          "end": 20.8,
+          "confidence": 0.99801
+        },
+        {
+          "text": "to",
+          "start": 20.8,
+          "end": 20.95,
+          "confidence": 0.99992
+        },
+        {
+          "text": "its",
+          "start": 20.95,
+          "end": 21.18,
+          "confidence": 0.99469
+        },
+        {
+          "text": "planet?[_TT_1096]",
+          "start": 21.18,
+          "end": 21.64,
+          "confidence": 0.67707
+        }
+      ],
+      "confidence": 0.952,
+      "rms_dbfs": -15.42
+    },
+    {
+      "start": 21.92,
+      "end": 25.7,
+      "text": "This size difference means the moon's gravity is much weaker, allowing it",
+      "words": [
+        {
+          "text": "This",
+          "start": 21.93,
+          "end": 22.16,
+          "confidence": 0.99507
+        },
+        {
+          "text": "size",
+          "start": 22.16,
+          "end": 22.4,
+          "confidence": 0.93965
+        },
+        {
+          "text": "difference",
+          "start": 22.4,
+          "end": 22.96,
+          "confidence": 0.98907
+        },
+        {
+          "text": "means",
+          "start": 23.03,
+          "end": 23.22,
+          "confidence": 0.99947
+        },
+        {
+          "text": "the",
+          "start": 23.31,
+          "end": 23.48,
+          "confidence": 0.9984
+        },
+        {
+          "text": "moon's",
+          "start": 23.48,
+          "end": 23.74,
+          "confidence": 0.94165
+        },
+        {
+          "text": "gravity",
+          "start": 24.02,
+          "end": 24.26,
+          "confidence": 0.99915
+        },
+        {
+          "text": "is",
+          "start": 24.26,
+          "end": 24.38,
+          "confidence": 0.99878
+        },
+        {
+          "text": "much",
+          "start": 24.38,
+          "end": 24.62,
+          "confidence": 0.99956
+        },
+        {
+          "text": "weaker,",
+          "start": 24.62,
+          "end": 24.98,
+          "confidence": 0.9995
+        },
+        {
+          "text": "allowing",
+          "start": 25.1,
+          "end": 25.58,
+          "confidence": 0.99721
+        },
+        {
+          "text": "it",
+          "start": 25.58,
+          "end": 25.7,
+          "confidence": 0.99975
+        }
+      ],
+      "confidence": 0.98811,
+      "rms_dbfs": -15.32
+    },
+    {
+      "start": 25.7,
+      "end": 26.68,
+      "text": "to escape Earth's",
+      "words": [
+        {
+          "text": "to",
+          "start": 25.7,
+          "end": 25.82,
+          "confidence": 0.99966
+        },
+        {
+          "text": "escape",
+          "start": 25.82,
+          "end": 26.18,
+          "confidence": 0.99777
+        },
+        {
+          "text": "Earth's[_TT_1334]",
+          "start": 26.18,
+          "end": 26.59,
+          "confidence": 0.75284
+        }
+      ],
+      "confidence": 0.91676,
+      "rms_dbfs": -16.22
+    },
+    {
+      "start": 26.68,
+      "end": 30.93,
+      "text": "atmosphere and reveal its cratered and pitted surface, a testament to",
+      "words": [
+        {
+          "text": "atmosphere",
+          "start": 26.69,
+          "end": 27.35,
+          "confidence": 0.99928
+        },
+        {
+          "text": "and",
+          "start": 27.35,
+          "end": 27.55,
+          "confidence": 0.9987
+        },
+        {
+          "text": "reveal",
+          "start": 27.55,
+          "end": 27.95,
+          "confidence": 0.99884
+        },
+        {
+          "text": "its",
+          "start": 27.95,
+          "end": 28.15,
+          "confidence": 0.98713
+        },
+        {
+          "text": "cratered",
+          "start": 28.15,
+          "end": 28.48,
+          "confidence": 0.98477
+        },
+        {
+          "text": "and",
+          "start": 28.78,
+          "end": 28.88,
+          "confidence": 0.98554
+        },
+        {
+          "text": "pitted",
+          "start": 28.88,
+          "end": 29.27,
+          "confidence": 0.9847
+        },
+        {
+          "text": "surface,",
+          "start": 29.27,
+          "end": 29.74,
+          "confidence": 0.99968
+        },
+        {
+          "text": "a",
+          "start": 29.87,
+          "end": 29.91,
+          "confidence": 0.99503
+        },
+        {
+          "text": "testament",
+          "start": 30.01,
+          "end": 30.52,
+          "confidence": 0.99703
+        },
+        {
+          "text": "to",
+          "start": 30.52,
+          "end": 30.59,
+          "confidence": 0.99988
+        }
+      ],
+      "confidence": 0.99369,
+      "rms_dbfs": -16.18
+    },
+    {
+      "start": 30.93,
+      "end": 31.72,
+      "text": "billions of years",
+      "words": [
+        {
+          "text": "billions",
+          "start": 30.93,
+          "end": 31.19,
+          "confidence": 0.99817
+        },
+        {
+          "text": "of",
+          "start": 31.19,
+          "end": 31.31,
+          "confidence": 0.99935
+        },
+        {
+          "text": "years[_TT_252]",
+          "start": 31.32,
+          "end": 31.72,
+          "confidence": 0.79386
+        }
+      ],
+      "confidence": 0.93046,
+      "rms_dbfs": -14.37
+    },
+    {
+      "start": 31.72,
+      "end": 33.52,
+      "text": "of asteroid impacts.",
+      "words": [
+        {
+          "text": "of",
+          "start": 31.73,
+          "end": 31.9,
+          "confidence": 0.99992
+        },
+        {
+          "text": "asteroid",
+          "start": 31.9,
+          "end": 32.6,
+          "confidence": 0.99582
+        },
+        {
+          "text": "impacts.[_TT_342]",
+          "start": 32.65,
+          "end": 33.23,
+          "confidence": 0.5795
+        }
+      ],
+      "confidence": 0.85841,
+      "rms_dbfs": -17.03
+    },
+    {
+      "start": 33.52,
+      "end": 37.83,
+      "text": "The moon is also tidally locked with Earth, meaning the same side always",
+      "words": [
+        {
+          "text": "The",
+          "start": 33.53,
+          "end": 33.73,
+          "confidence": 0.99909
+        },
+        {
+          "text": "moon",
+          "start": 33.73,
+          "end": 34.01,
+          "confidence": 0.96999
+        },
+        {
+          "text": "is",
+          "start": 34.01,
+          "end": 34.15,
+          "confidence": 0.99936
+        },
+        {
+          "text": "also",
+          "start": 34.15,
+          "end": 34.4,
+          "confidence": 0.99948
+        },
+        {
+          "text": "tidally",
+          "start": 34.45,
+          "end": 34.92,
+          "confidence": 0.95304
+        },
+        {
+          "text": "locked",
+          "start": 34.92,
+          "end": 35.32,
+          "confidence": 0.97389
+        },
+        {
+          "text": "with",
+          "start": 35.62,
+          "end": 35.63,
+          "confidence": 0.99915
+        },
+        {
+          "text": "Earth,",
+          "start": 35.63,
+          "end": 35.99,
+          "confidence": 0.98611
+        },
+        {
+          "text": "meaning",
+          "start": 36.13,
+          "end": 36.63,
+          "confidence": 0.99701
+        },
+        {
+          "text": "the",
+          "start": 36.63,
+          "end": 36.75,
+          "confidence": 0.99813
+        },
+        {
+          "text": "same",
+          "start": 36.85,
+          "end": 37.12,
+          "confidence": 0.99931
+        },
+        {
+          "text": "side",
+          "start": 37.12,
+          "end": 37.39,
+          "confidence": 0.85979
+        },
+        {
+          "text": "always",
+          "start": 37.39,
+          "end": 37.83,
+          "confidence": 0.99557
+        }
+      ],
+      "confidence": 0.97922,
+      "rms_dbfs": -15.09
+    },
+    {
+      "start": 37.83,
+      "end": 39.16,
+      "text": "faces our planet.",
+      "words": [
+        {
+          "text": "faces",
+          "start": 37.83,
+          "end": 38.18,
+          "confidence": 0.99901
+        },
+        {
+          "text": "our",
+          "start": 38.19,
+          "end": 38.2,
+          "confidence": 0.99963
+        },
+        {
+          "text": "planet.[_TT_624]",
+          "start": 38.45,
+          "end": 38.83,
+          "confidence": 0.73264
+        }
+      ],
+      "confidence": 0.91043,
+      "rms_dbfs": -17.35
+    },
+    {
+      "start": 39.16,
+      "end": 43.41,
+      "text": "This alignment has influenced Earth's tides and even our own biological",
+      "words": [
+        {
+          "text": "This",
+          "start": 39.17,
+          "end": 39.42,
+          "confidence": 0.99909
+        },
+        {
+          "text": "alignment",
+          "start": 39.42,
+          "end": 40.01,
+          "confidence": 0.9986
+        },
+        {
+          "text": "has",
+          "start": 40.01,
+          "end": 40.2,
+          "confidence": 0.99978
+        },
+        {
+          "text": "influenced",
+          "start": 40.2,
+          "end": 40.85,
+          "confidence": 0.9962
+        },
+        {
+          "text": "Earth's",
+          "start": 40.85,
+          "end": 41.32,
+          "confidence": 0.99742
+        },
+        {
+          "text": "tides",
+          "start": 41.32,
+          "end": 41.64,
+          "confidence": 0.99431
+        },
+        {
+          "text": "and",
+          "start": 41.64,
+          "end": 41.83,
+          "confidence": 0.99683
+        },
+        {
+          "text": "even",
+          "start": 41.83,
+          "end": 42.04,
+          "confidence": 0.99983
+        },
+        {
+          "text": "our",
+          "start": 42.09,
+          "end": 42.28,
+          "confidence": 0.99966
+        },
+        {
+          "text": "own",
+          "start": 42.28,
+          "end": 42.39,
+          "confidence": 0.99984
+        },
+        {
+          "text": "biological",
+          "start": 42.49,
+          "end": 43.06,
+          "confidence": 0.99795
+        }
+      ],
+      "confidence": 0.99814,
+      "rms_dbfs": -14.87
+    },
+    {
+      "start": 43.41,
+      "end": 43.88,
+      "text": "rhythms.",
+      "words": [
+        {
+          "text": "rhythms.[_TT_860]",
+          "start": 43.41,
+          "end": 43.59,
+          "confidence": 0.56156
+        }
+      ],
+      "confidence": 0.56156,
+      "rms_dbfs": -22.11
+    },
+    {
+      "start": 43.88,
+      "end": 48.19,
+      "text": "Despite its thin exosphere, the moon's surface is inhospitable for life as",
+      "words": [
+        {
+          "text": "Despite",
+          "start": 43.89,
+          "end": 44.36,
+          "confidence": 0.99397
+        },
+        {
+          "text": "its",
+          "start": 44.36,
+          "end": 44.56,
+          "confidence": 0.98774
+        },
+        {
+          "text": "thin",
+          "start": 44.56,
+          "end": 44.83,
+          "confidence": 0.99858
+        },
+        {
+          "text": "exosphere,",
+          "start": 44.83,
+          "end": 45.44,
+          "confidence": 0.9678
+        },
+        {
+          "text": "the",
+          "start": 45.57,
+          "end": 45.69,
+          "confidence": 0.99725
+        },
+        {
+          "text": "moon's",
+          "start": 45.98,
+          "end": 46.17,
+          "confidence": 0.98454
+        },
+        {
+          "text": "surface",
+          "start": 46.17,
+          "end": 46.65,
+          "confidence": 0.99983
+        },
+        {
+          "text": "is",
+          "start": 46.65,
+          "end": 46.76,
+          "confidence": 0.99847
+        },
+        {
+          "text": "inhospitable",
+          "start": 46.81,
+          "end": 47.59,
+          "confidence": 0.99584
+        },
+        {
+          "text": "for",
+          "start": 47.59,
+          "end": 47.79,
+          "confidence": 0.99921
+        },
+        {
+          "text": "life",
+          "start": 47.79,
+          "end": 47.8,
+          "confidence": 0.99947
+        },
+        {
+          "text": "as",
+          "start": 48.13,
+          "end": 48.19,
+          "confidence": 0.99841
+        }
+      ],
+      "confidence": 0.99343,
+      "rms_dbfs": -16.04
+    },
+    {
+      "start": 48.19,
+      "end": 49.28,
+      "text": "we know it, but",
+      "words": [
+        {
+          "text": "we",
+          "start": 48.19,
+          "end": 48.32,
+          "confidence": 0.99972
+        },
+        {
+          "text": "know",
+          "start": 48.32,
+          "end": 48.55,
+          "confidence": 0.99696
+        },
+        {
+          "text": "it,",
+          "start": 48.81,
+          "end": 49.0,
+          "confidence": 0.9753
+        },
+        {
+          "text": "but[_TT_1130]",
+          "start": 49.25,
+          "end": 49.28,
+          "confidence": 0.69091
+        }
+      ],
+      "confidence": 0.91572,
+      "rms_dbfs": -15.68
+    },
+    {
+      "start": 49.28,
+      "end": 52.64,
+      "text": "it could be a site for future human colonization.",
+      "words": [
+        {
+          "text": "it",
+          "start": 49.29,
+          "end": 49.43,
+          "confidence": 0.99939
+        },
+        {
+          "text": "could",
+          "start": 49.43,
+          "end": 49.82,
+          "confidence": 0.99968
+        },
+        {
+          "text": "be",
+          "start": 49.82,
+          "end": 49.97,
+          "confidence": 0.99981
+        },
+        {
+          "text": "a",
+          "start": 49.97,
+          "end": 50.04,
+          "confidence": 0.99862
+        },
+        {
+          "text": "site",
+          "start": 50.04,
+          "end": 50.32,
+          "confidence": 0.89068
+        },
+        {
+          "text": "for",
+          "start": 50.39,
+          "end": 50.58,
+          "confidence": 0.99985
+        },
+        {
+          "text": "future",
+          "start": 50.58,
+          "end": 51.04,
+          "confidence": 0.99824
+        },
+        {
+          "text": "human",
+          "start": 51.04,
+          "end": 51.43,
+          "confidence": 0.99499
+        },
+        {
+          "text": "colonization.[_TT_1298]",
+          "start": 51.43,
+          "end": 52.36,
+          "confidence": 0.84164
+        }
+      ],
+      "confidence": 0.96921,
+      "rms_dbfs": -15.71
+    },
+    {
+      "start": 52.64,
+      "end": 57.06,
+      "text": "The moon's mysteries continue to captivate scientists and inspire dreams of",
+      "words": [
+        {
+          "text": "The",
+          "start": 52.65,
+          "end": 52.84,
+          "confidence": 0.98603
+        },
+        {
+          "text": "moon's",
+          "start": 52.84,
+          "end": 53.24,
+          "confidence": 0.98092
+        },
+        {
+          "text": "mysteries",
+          "start": 53.24,
+          "end": 53.86,
+          "confidence": 0.99664
+        },
+        {
+          "text": "continue",
+          "start": 53.86,
+          "end": 54.41,
+          "confidence": 0.99916
+        },
+        {
+          "text": "to",
+          "start": 54.41,
+          "end": 54.46,
+          "confidence": 0.99996
+        },
+        {
+          "text": "captivate",
+          "start": 54.74,
+          "end": 55.15,
+          "confidence": 0.99822
+        },
+        {
+          "text": "scientists",
+          "start": 55.15,
+          "end": 55.84,
+          "confidence": 0.99891
+        },
+        {
+          "text": "and",
+          "start": 55.84,
+          "end": 56.04,
+          "confidence": 0.99922
+        },
+        {
+          "text": "inspire",
+          "start": 56.04,
+          "end": 56.51,
+          "confidence": 0.99927
+        },
+        {
+          "text": "dreams",
+          "start": 56.51,
+          "end": 56.93,
+          "confidence": 0.99791
+        },
+        {
+          "text": "of",
+          "start": 56.93,
+          "end": 57.06,
+          "confidence": 0.99993
+        }
+      ],
+      "confidence": 0.99602,
+      "rms_dbfs": -15.19
+    },
+    {
+      "start": 57.06,
+      "end": 57.96,
+      "text": "exploration.",
+      "words": [
+        {
+          "text": "exploration.[_TT_266]",
+          "start": 57.06,
+          "end": 57.92,
+          "confidence": 0.60531
+        }
+      ],
+      "confidence": 0.60531,
+      "rms_dbfs": -17.16
+    }
+  ],
+  "words": [
+    {
+      "text": "Imagine",
+      "start": 0.01,
+      "end": 0.51,
+      "confidence": 0.88641
+    },
+    {
+      "text": "a",
+      "start": 0.51,
+      "end": 0.58,
+      "confidence": 0.99487
+    },
+    {
+      "text": "world",
+      "start": 0.58,
+      "end": 0.95,
+      "confidence": 0.9959
+    },
+    {
+      "text": "without",
+      "start": 0.95,
+      "end": 1.46,
+      "confidence": 0.99848
+    },
+    {
+      "text": "the",
+      "start": 1.46,
+      "end": 1.68,
+      "confidence": 0.99747
+    },
+    {
+      "text": "moon.[_TT_110]",
+      "start": 1.68,
+      "end": 1.81,
+      "confidence": 0.31323
+    },
+    {
+      "text": "Our",
+      "start": 2.21,
+      "end": 2.44,
+      "confidence": 0.99751
+    },
+    {
+      "text": "only",
+      "start": 2.44,
+      "end": 2.76,
+      "confidence": 0.99626
+    },
+    {
+      "text": "natural",
+      "start": 2.76,
+      "end": 3.33,
+      "confidence": 0.99169
+    },
+    {
+      "text": "satellite,",
+      "start": 3.33,
+      "end": 4.0,
+      "confidence": 0.99597
+    },
+    {
+      "text": "the",
+      "start": 4.3,
+      "end": 4.48,
+      "confidence": 0.95871
+    },
+    {
+      "text": "moon,",
+      "start": 4.48,
+      "end": 4.8,
+      "confidence": 0.84127
+    },
+    {
+      "text": "is",
+      "start": 4.96,
+      "end": 5.08,
+      "confidence": 0.97858
+    },
+    {
+      "text": "more",
+      "start": 5.13,
+      "end": 5.41,
+      "confidence": 0.99879
+    },
+    {
+      "text": "than",
+      "start": 5.41,
+      "end": 5.71,
+      "confidence": 0.99514
+    },
+    {
+      "text": "just",
+      "start": 5.71,
+      "end": 6.01,
+      "confidence": 0.99671
+    },
+    {
+      "text": "a",
+      "start": 6.01,
+      "end": 6.08,
+      "confidence": 0.99617
+    },
+    {
+      "text": "glowing",
+      "start": 6.08,
+      "end": 6.6,
+      "confidence": 0.99695
+    },
+    {
+      "text": "orb",
+      "start": 6.6,
+      "end": 6.82,
+      "confidence": 0.99671
+    },
+    {
+      "text": "in",
+      "start": 6.82,
+      "end": 6.88,
+      "confidence": 0.99711
+    },
+    {
+      "text": "the",
+      "start": 7.13,
+      "end": 7.19,
+      "confidence": 0.99799
+    },
+    {
+      "text": "night",
+      "start": 7.19,
+      "end": 7.53,
+      "confidence": 0.9974
+    },
+    {
+      "text": "sky.[_TT_402]",
+      "start": 7.56,
+      "end": 7.78,
+      "confidence": 0.54645
+    },
+    {
+      "text": "It's",
+      "start": 8.05,
+      "end": 8.3,
+      "confidence": 0.98659
+    },
+    {
+      "text": "a",
+      "start": 8.3,
+      "end": 8.36,
+      "confidence": 0.99959
+    },
+    {
+      "text": "key",
+      "start": 8.36,
+      "end": 8.56,
+      "confidence": 0.99686
+    },
+    {
+      "text": "player",
+      "start": 8.56,
+      "end": 8.92,
+      "confidence": 0.99394
+    },
+    {
+      "text": "in",
+      "start": 8.97,
+      "end": 9.08,
+      "confidence": 0.99975
+    },
+    {
+      "text": "our",
+      "start": 9.15,
+      "end": 9.29,
+      "confidence": 0.99977
+    },
+    {
+      "text": "solar",
+      "start": 9.29,
+      "end": 9.62,
+      "confidence": 0.93238
+    },
+    {
+      "text": "system,",
+      "start": 9.62,
+      "end": 9.84,
+      "confidence": 0.99972
+    },
+    {
+      "text": "with",
+      "start": 10.15,
+      "end": 10.41,
+      "confidence": 0.99321
+    },
+    {
+      "text": "unique",
+      "start": 10.41,
+      "end": 10.81,
+      "confidence": 0.99957
+    },
+    {
+      "text": "features",
+      "start": 10.81,
+      "end": 11.26,
+      "confidence": 0.99934
+    },
+    {
+      "text": "that",
+      "start": 11.37,
+      "end": 11.6,
+      "confidence": 0.99915
+    },
+    {
+      "text": "make",
+      "start": 11.6,
+      "end": 11.86,
+      "confidence": 0.99805
+    },
+    {
+      "text": "it",
+      "start": 11.86,
+      "end": 11.95,
+      "confidence": 0.99952
+    },
+    {
+      "text": "a",
+      "start": null,
+      "end": null,
+      "confidence": 0.99781
+    },
+    {
+      "text": "fascinating[_TT_644]",
+      "start": 12.29,
+      "end": 12.72,
+      "confidence": 0.68973
+    },
+    {
+      "text": "subject",
+      "start": 12.89,
+      "end": 13.53,
+      "confidence": 0.99789
+    },
+    {
+      "text": "of",
+      "start": 13.53,
+      "end": 13.71,
+      "confidence": 0.99772
+    },
+    {
+      "text": "study.[_TT_724]",
+      "start": 13.71,
+      "end": 14.18,
+      "confidence": 0.65446
+    },
+    {
+      "text": "Did",
+      "start": 14.49,
+      "end": 14.65,
+      "confidence": 0.99633
+    },
+    {
+      "text": "you",
+      "start": 14.65,
+      "end": 14.8,
+      "confidence": 0.99901
+    },
+    {
+      "text": "know",
+      "start": 14.84,
+      "end": 15.05,
+      "confidence": 0.99965
+    },
+    {
+      "text": "that",
+      "start": 15.05,
+      "end": 15.28,
+      "confidence": 0.99951
+    },
+    {
+      "text": "the",
+      "start": 15.28,
+      "end": 15.45,
+      "confidence": 0.99777
+    },
+    {
+      "text": "moon",
+      "start": 15.45,
+      "end": 15.68,
+      "confidence": 0.90928
+    },
+    {
+      "text": "is",
+      "start": 15.68,
+      "end": 15.78,
+      "confidence": 0.99921
+    },
+    {
+      "text": "about",
+      "start": 15.87,
+      "end": 16.08,
+      "confidence": 0.99896
+    },
+    {
+      "text": "one-third",
+      "start": 16.08,
+      "end": 16.59,
+      "confidence": 0.89309
+    },
+    {
+      "text": "the",
+      "start": 16.59,
+      "end": 16.76,
+      "confidence": 0.99612
+    },
+    {
+      "text": "width",
+      "start": 16.76,
+      "end": 17.05,
+      "confidence": 0.99827
+    },
+    {
+      "text": "of",
+      "start": 17.05,
+      "end": 17.16,
+      "confidence": 0.9989
+    },
+    {
+      "text": "Earth,",
+      "start": 17.16,
+      "end": 17.42,
+      "confidence": 0.88221
+    },
+    {
+      "text": "making",
+      "start": 17.64,
+      "end": 17.97,
+      "confidence": 0.979
+    },
+    {
+      "text": "it",
+      "start": 17.97,
+      "end": 18.08,
+      "confidence": 0.9991
+    },
+    {
+      "text": "the",
+      "start": 18.08,
+      "end": 18.24,
+      "confidence": 0.99726
+    },
+    {
+      "text": "largest[_TT_932]",
+      "start": 18.24,
+      "end": 18.39,
+      "confidence": 0.69843
+    },
+    {
+      "text": "moon",
+      "start": 18.65,
+      "end": 18.95,
+      "confidence": 0.96601
+    },
+    {
+      "text": "in",
+      "start": 18.95,
+      "end": 19.1,
+      "confidence": 0.99977
+    },
+    {
+      "text": "the",
+      "start": 19.1,
+      "end": 19.33,
+      "confidence": 0.99989
+    },
+    {
+      "text": "solar",
+      "start": 19.33,
+      "end": 19.68,
+      "confidence": 0.93286
+    },
+    {
+      "text": "system",
+      "start": 19.75,
+      "end": 20.18,
+      "confidence": 0.99981
+    },
+    {
+      "text": "relative",
+      "start": 20.18,
+      "end": 20.8,
+      "confidence": 0.99801
+    },
+    {
+      "text": "to",
+      "start": 20.8,
+      "end": 20.95,
+      "confidence": 0.99992
+    },
+    {
+      "text": "its",
+      "start": 20.95,
+      "end": 21.18,
+      "confidence": 0.99469
+    },
+    {
+      "text": "planet?[_TT_1096]",
+      "start": 21.18,
+      "end": 21.64,
+      "confidence": 0.67707
+    },
+    {
+      "text": "This",
+      "start": 21.93,
+      "end": 22.16,
+      "confidence": 0.99507
+    },
+    {
+      "text": "size",
+      "start": 22.16,
+      "end": 22.4,
+      "confidence": 0.93965
+    },
+    {
+      "text": "difference",
+      "start": 22.4,
+      "end": 22.96,
+      "confidence": 0.98907
+    },
+    {
+      "text": "means",
+      "start": 23.03,
+      "end": 23.22,
+      "confidence": 0.99947
+    },
+    {
+      "text": "the",
+      "start": 23.31,
+      "end": 23.48,
+      "confidence": 0.9984
+    },
+    {
+      "text": "moon's",
+      "start": 23.48,
+      "end": 23.74,
+      "confidence": 0.94165
+    },
+    {
+      "text": "gravity",
+      "start": 24.02,
+      "end": 24.26,
+      "confidence": 0.99915
+    },
+    {
+      "text": "is",
+      "start": 24.26,
+      "end": 24.38,
+      "confidence": 0.99878
+    },
+    {
+      "text": "much",
+      "start": 24.38,
+      "end": 24.62,
+      "confidence": 0.99956
+    },
+    {
+      "text": "weaker,",
+      "start": 24.62,
+      "end": 24.98,
+      "confidence": 0.9995
+    },
+    {
+      "text": "allowing",
+      "start": 25.1,
+      "end": 25.58,
+      "confidence": 0.99721
+    },
+    {
+      "text": "it",
+      "start": 25.58,
+      "end": 25.7,
+      "confidence": 0.99975
+    },
+    {
+      "text": "to",
+      "start": 25.7,
+      "end": 25.82,
+      "confidence": 0.99966
+    },
+    {
+      "text": "escape",
+      "start": 25.82,
+      "end": 26.18,
+      "confidence": 0.99777
+    },
+    {
+      "text": "Earth's[_TT_1334]",
+      "start": 26.18,
+      "end": 26.59,
+      "confidence": 0.75284
+    },
+    {
+      "text": "atmosphere",
+      "start": 26.69,
+      "end": 27.35,
+      "confidence": 0.99928
+    },
+    {
+      "text": "and",
+      "start": 27.35,
+      "end": 27.55,
+      "confidence": 0.9987
+    },
+    {
+      "text": "reveal",
+      "start": 27.55,
+      "end": 27.95,
+      "confidence": 0.99884
+    },
+    {
+      "text": "its",
+      "start": 27.95,
+      "end": 28.15,
+      "confidence": 0.98713
+    },
+    {
+      "text": "cratered",
+      "start": 28.15,
+      "end": 28.48,
+      "confidence": 0.98477
+    },
+    {
+      "text": "and",
+      "start": 28.78,
+      "end": 28.88,
+      "confidence": 0.98554
+    },
+    {
+      "text": "pitted",
+      "start": 28.88,
+      "end": 29.27,
+      "confidence": 0.9847
+    },
+    {
+      "text": "surface,",
+      "start": 29.27,
+      "end": 29.74,
+      "confidence": 0.99968
+    },
+    {
+      "text": "a",
+      "start": 29.87,
+      "end": 29.91,
+      "confidence": 0.99503
+    },
+    {
+      "text": "testament",
+      "start": 30.01,
+      "end": 30.52,
+      "confidence": 0.99703
+    },
+    {
+      "text": "to",
+      "start": 30.52,
+      "end": 30.59,
+      "confidence": 0.99988
+    },
+    {
+      "text": "billions",
+      "start": 30.93,
+      "end": 31.19,
+      "confidence": 0.99817
+    },
+    {
+      "text": "of",
+      "start": 31.19,
+      "end": 31.31,
+      "confidence": 0.99935
+    },
+    {
+      "text": "years[_TT_252]",
+      "start": 31.32,
+      "end": 31.72,
+      "confidence": 0.79386
+    },
+    {
+      "text": "of",
+      "start": 31.73,
+      "end": 31.9,
+      "confidence": 0.99992
+    },
+    {
+      "text": "asteroid",
+      "start": 31.9,
+      "end": 32.6,
+      "confidence": 0.99582
+    },
+    {
+      "text": "impacts.[_TT_342]",
+      "start": 32.65,
+      "end": 33.23,
+      "confidence": 0.5795
+    },
+    {
+      "text": "The",
+      "start": 33.53,
+      "end": 33.73,
+      "confidence": 0.99909
+    },
+    {
+      "text": "moon",
+      "start": 33.73,
+      "end": 34.01,
+      "confidence": 0.96999
+    },
+    {
+      "text": "is",
+      "start": 34.01,
+      "end": 34.15,
+      "confidence": 0.99936
+    },
+    {
+      "text": "also",
+      "start": 34.15,
+      "end": 34.4,
+      "confidence": 0.99948
+    },
+    {
+      "text": "tidally",
+      "start": 34.45,
+      "end": 34.92,
+      "confidence": 0.95304
+    },
+    {
+      "text": "locked",
+      "start": 34.92,
+      "end": 35.32,
+      "confidence": 0.97389
+    },
+    {
+      "text": "with",
+      "start": 35.62,
+      "end": 35.63,
+      "confidence": 0.99915
+    },
+    {
+      "text": "Earth,",
+      "start": 35.63,
+      "end": 35.99,
+      "confidence": 0.98611
+    },
+    {
+      "text": "meaning",
+      "start": 36.13,
+      "end": 36.63,
+      "confidence": 0.99701
+    },
+    {
+      "text": "the",
+      "start": 36.63,
+      "end": 36.75,
+      "confidence": 0.99813
+    },
+    {
+      "text": "same",
+      "start": 36.85,
+      "end": 37.12,
+      "confidence": 0.99931
+    },
+    {
+      "text": "side",
+      "start": 37.12,
+      "end": 37.39,
+      "confidence": 0.85979
+    },
+    {
+      "text": "always",
+      "start": 37.39,
+      "end": 37.83,
+      "confidence": 0.99557
+    },
+    {
+      "text": "faces",
+      "start": 37.83,
+      "end": 38.18,
+      "confidence": 0.99901
+    },
+    {
+      "text": "our",
+      "start": 38.19,
+      "end": 38.2,
+      "confidence": 0.99963
+    },
+    {
+      "text": "planet.[_TT_624]",
+      "start": 38.45,
+      "end": 38.83,
+      "confidence": 0.73264
+    },
+    {
+      "text": "This",
+      "start": 39.17,
+      "end": 39.42,
+      "confidence": 0.99909
+    },
+    {
+      "text": "alignment",
+      "start": 39.42,
+      "end": 40.01,
+      "confidence": 0.9986
+    },
+    {
+      "text": "has",
+      "start": 40.01,
+      "end": 40.2,
+      "confidence": 0.99978
+    },
+    {
+      "text": "influenced",
+      "start": 40.2,
+      "end": 40.85,
+      "confidence": 0.9962
+    },
+    {
+      "text": "Earth's",
+      "start": 40.85,
+      "end": 41.32,
+      "confidence": 0.99742
+    },
+    {
+      "text": "tides",
+      "start": 41.32,
+      "end": 41.64,
+      "confidence": 0.99431
+    },
+    {
+      "text": "and",
+      "start": 41.64,
+      "end": 41.83,
+      "confidence": 0.99683
+    },
+    {
+      "text": "even",
+      "start": 41.83,
+      "end": 42.04,
+      "confidence": 0.99983
+    },
+    {
+      "text": "our",
+      "start": 42.09,
+      "end": 42.28,
+      "confidence": 0.99966
+    },
+    {
+      "text": "own",
+      "start": 42.28,
+      "end": 42.39,
+      "confidence": 0.99984
+    },
+    {
+      "text": "biological",
+      "start": 42.49,
+      "end": 43.06,
+      "confidence": 0.99795
+    },
+    {
+      "text": "rhythms.[_TT_860]",
+      "start": 43.41,
+      "end": 43.59,
+      "confidence": 0.56156
+    },
+    {
+      "text": "Despite",
+      "start": 43.89,
+      "end": 44.36,
+      "confidence": 0.99397
+    },
+    {
+      "text": "its",
+      "start": 44.36,
+      "end": 44.56,
+      "confidence": 0.98774
+    },
+    {
+      "text": "thin",
+      "start": 44.56,
+      "end": 44.83,
+      "confidence": 0.99858
+    },
+    {
+      "text": "exosphere,",
+      "start": 44.83,
+      "end": 45.44,
+      "confidence": 0.9678
+    },
+    {
+      "text": "the",
+      "start": 45.57,
+      "end": 45.69,
+      "confidence": 0.99725
+    },
+    {
+      "text": "moon's",
+      "start": 45.98,
+      "end": 46.17,
+      "confidence": 0.98454
+    },
+    {
+      "text": "surface",
+      "start": 46.17,
+      "end": 46.65,
+      "confidence": 0.99983
+    },
+    {
+      "text": "is",
+      "start": 46.65,
+      "end": 46.76,
+      "confidence": 0.99847
+    },
+    {
+      "text": "inhospitable",
+      "start": 46.81,
+      "end": 47.59,
+      "confidence": 0.99584
+    },
+    {
+      "text": "for",
+      "start": 47.59,
+      "end": 47.79,
+      "confidence": 0.99921
+    },
+    {
+      "text": "life",
+      "start": 47.79,
+      "end": 47.8,
+      "confidence": 0.99947
+    },
+    {
+      "text": "as",
+      "start": 48.13,
+      "end": 48.19,
+      "confidence": 0.99841
+    },
+    {
+      "text": "we",
+      "start": 48.19,
+      "end": 48.32,
+      "confidence": 0.99972
+    },
+    {
+      "text": "know",
+      "start": 48.32,
+      "end": 48.55,
+      "confidence": 0.99696
+    },
+    {
+      "text": "it,",
+      "start": 48.81,
+      "end": 49.0,
+      "confidence": 0.9753
+    },
+    {
+      "text": "but[_TT_1130]",
+      "start": 49.25,
+      "end": 49.28,
+      "confidence": 0.69091
+    },
+    {
+      "text": "it",
+      "start": 49.29,
+      "end": 49.43,
+      "confidence": 0.99939
+    },
+    {
+      "text": "could",
+      "start": 49.43,
+      "end": 49.82,
+      "confidence": 0.99968
+    },
+    {
+      "text": "be",
+      "start": 49.82,
+      "end": 49.97,
+      "confidence": 0.99981
+    },
+    {
+      "text": "a",
+      "start": 49.97,
+      "end": 50.04,
+      "confidence": 0.99862
+    },
+    {
+      "text": "site",
+      "start": 50.04,
+      "end": 50.32,
+      "confidence": 0.89068
+    },
+    {
+      "text": "for",
+      "start": 50.39,
+      "end": 50.58,
+      "confidence": 0.99985
+    },
+    {
+      "text": "future",
+      "start": 50.58,
+      "end": 51.04,
+      "confidence": 0.99824
+    },
+    {
+      "text": "human",
+      "start": 51.04,
+      "end": 51.43,
+      "confidence": 0.99499
+    },
+    {
+      "text": "colonization.[_TT_1298]",
+      "start": 51.43,
+      "end": 52.36,
+      "confidence": 0.84164
+    },
+    {
+      "text": "The",
+      "start": 52.65,
+      "end": 52.84,
+      "confidence": 0.98603
+    },
+    {
+      "text": "moon's",
+      "start": 52.84,
+      "end": 53.24,
+      "confidence": 0.98092
+    },
+    {
+      "text": "mysteries",
+      "start": 53.24,
+      "end": 53.86,
+      "confidence": 0.99664
+    },
+    {
+      "text": "continue",
+      "start": 53.86,
+      "end": 54.41,
+      "confidence": 0.99916
+    },
+    {
+      "text": "to",
+      "start": 54.41,
+      "end": 54.46,
+      "confidence": 0.99996
+    },
+    {
+      "text": "captivate",
+      "start": 54.74,
+      "end": 55.15,
+      "confidence": 0.99822
+    },
+    {
+      "text": "scientists",
+      "start": 55.15,
+      "end": 55.84,
+      "confidence": 0.99891
+    },
+    {
+      "text": "and",
+      "start": 55.84,
+      "end": 56.04,
+      "confidence": 0.99922
+    },
+    {
+      "text": "inspire",
+      "start": 56.04,
+      "end": 56.51,
+      "confidence": 0.99927
+    },
+    {
+      "text": "dreams",
+      "start": 56.51,
+      "end": 56.93,
+      "confidence": 0.99791
+    },
+    {
+      "text": "of",
+      "start": 56.93,
+      "end": 57.06,
+      "confidence": 0.99993
+    },
+    {
+      "text": "exploration.[_TT_266]",
+      "start": 57.06,
+      "end": 57.92,
+      "confidence": 0.60531
+    }
+  ],
+  "sentences": [
+    {
+      "id": 1,
+      "text": "Imagine a world without the moon.[_TT_110] Our only natural satellite, the moon, is more than just a glowing orb in the night sky.[_TT_402] It's a key player in our solar system, with unique features that make it a fascinating[_TT_644] subject of study.[_TT_724] Did you know that the moon is about one-third the width of Earth, making it the largest[_TT_932] moon in the solar system relative to its planet?[_TT_1096] This size difference means the moon's gravity is much weaker, allowing it to escape Earth's[_TT_1334] atmosphere and reveal its cratered and pitted surface, a testament to billions of years[_TT_252] of asteroid impacts.[_TT_342] The moon is also tidally locked with Earth, meaning the same side always faces our planet.[_TT_624] This alignment has influenced Earth's tides and even our own biological rhythms.[_TT_860] Despite its thin exosphere, the moon's surface is inhospitable for life as we know it, but[_TT_1130] it could be a site for future human colonization.[_TT_1298] The moon's mysteries continue to captivate scientists and inspire dreams of exploration.[_TT_266]",
+      "start": 0.01,
+      "end": 57.92,
+      "rms_dbfs": -15.63,
+      "timing_evidence": "whisper.cpp lexical token offsets"
+    }
+  ],
+  "natural_pauses": [
+    {
+      "start": 1.81,
+      "end": 2.21,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 4.0,
+      "end": 4.3,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 9.84,
+      "end": 10.15,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 11.95,
+      "end": 12.29,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 14.18,
+      "end": 14.49,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 21.64,
+      "end": 21.93,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 23.74,
+      "end": 24.02,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 28.48,
+      "end": 28.78,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 30.59,
+      "end": 30.93,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 33.23,
+      "end": 33.53,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 35.32,
+      "end": 35.62,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 38.83,
+      "end": 39.17,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 43.06,
+      "end": 43.41,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 43.59,
+      "end": 43.89,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 45.69,
+      "end": 45.98,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 47.8,
+      "end": 48.13,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 52.36,
+      "end": 52.65,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 54.46,
+      "end": 54.74,
+      "source": "inter-word Whisper gap"
+    }
+  ],
+  "silence_intervals": [
+    {
+      "start": 1.85,
+      "end": 2.1
+    },
+    {
+      "start": 3.95,
+      "end": 4.25
+    },
+    {
+      "start": 4.7,
+      "end": 4.9
+    },
+    {
+      "start": 7.65,
+      "end": 7.85
+    },
+    {
+      "start": 10.1,
+      "end": 10.3
+    },
+    {
+      "start": 14.15,
+      "end": 14.35
+    },
+    {
+      "start": 17.15,
+      "end": 17.45
+    },
+    {
+      "start": 21.5,
+      "end": 21.75
+    },
+    {
+      "start": 25.05,
+      "end": 25.25
+    },
+    {
+      "start": 29.75,
+      "end": 29.95
+    },
+    {
+      "start": 33.2,
+      "end": 33.4
+    },
+    {
+      "start": 35.65,
+      "end": 35.95
+    },
+    {
+      "start": 38.65,
+      "end": 38.95
+    },
+    {
+      "start": 43.6,
+      "end": 43.8
+    },
+    {
+      "start": 45.6,
+      "end": 45.8
+    },
+    {
+      "start": 48.85,
+      "end": 49.15
+    },
+    {
+      "start": 52.3,
+      "end": 52.55
+    },
+    {
+      "start": 57.95,
+      "end": 58.1599375
+    }
+  ],
+  "silence_threshold_dbfs": -41.0,
+  "speech_pacing": 2.847,
+  "pacing_units": "words per second of aligned phrases",
+  "overall_words_per_minute": 170.22,
+  "intensity_units": "RMS dBFS",
+  "confidence": 0.95992,
+  "source_sha256": "afbc7c0bff4483035610cb54dbe789430dd01681c3906ffa18146b2cc8d0379e"
+}

@@ -1,0 +1,12 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T170354Z_6c247fe0",
+  "agent_id": "main-director",
+  "created_at": "2026-12-01T17:03:58.951725+00:00",
+  "input_artifact_references": [],
+  "output_status": "failed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "error": "Invalid audio interval in silence_intervals"
+}

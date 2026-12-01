@@ -1,0 +1,18 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_auto_20261201T171557Z_777b25cb",
+  "agent_id": "main-director",
+  "created_at": "2026-12-01T17:15:57.334206+00:00",
+  "input_artifact_references": [],
+  "output_status": "started",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "mode": "auto",
+  "source": {
+    "topic": "The Moon and why its surface is so different from Earth",
+    "urls": [
+      "https://science.nasa.gov/moon/facts/"
+    ]
+  }
+}

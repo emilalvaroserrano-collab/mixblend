@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_auto_20261201T170809Z_16c5d0c8",
+  "agent_id": "tts-generator",
+  "created_at": "2026-12-01T17:08:24.973169+00:00",
+  "input_artifact_references": [
+    "narration.txt",
+    "script_review.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "provider": "macos-say",
+  "settings": {
+    "voice": "Samantha",
+    "model": "macOS system speech",
+    "requested_wpm": 145
+  },
+  "language": "en",
+  "actual_duration_seconds": 58.159917,
+  "audio_format": "wav",
+  "target_duration_met": true,
+  "generation_seconds": 1.8404650410011527
+}

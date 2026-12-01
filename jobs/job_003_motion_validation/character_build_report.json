@@ -1,0 +1,70 @@
+{
+ "schema_version": "1.0",
+ "job_id": "job_003_motion_validation",
+ "agent_id": "blender-engineer",
+ "output_status": "passed",
+ "character_id": "char_prototype_01",
+ "source_fbx": "assets/animations/idle/Breathing Idle.fbx",
+ "blend_path": "/Users/masterdee/mixamo-studio/assets/characters/char_prototype_01.blend",
+ "bone_count": 65,
+ "bone_prefix": "mixamorig6:",
+ "skinned_parts": 20,
+ "armature_scale_to_metres": [
+  0.009999999776482582,
+  0.009999999776482582,
+  0.009999999776482582
+ ],
+ "mesh_origin": "procedural_skin_added_to_animation_only_FBX_rig",
+ "original_fbx_modified": false,
+ "multi_action_compatibility": [
+  {
+   "file": "Careful Walk.fbx",
+   "action": "ACT_Careful Walk",
+   "source_prefix": "mixamorig:",
+   "target_prefix": "mixamorig6:",
+   "remapped_fcurves": 570,
+   "frame_range": [
+    1.0,
+    60.0
+   ],
+   "bone_count": 65,
+   "rig_prefix": "mixamorig6:",
+   "status": "applied_to_single_rig"
+  },
+  {
+   "file": "Sneaking Forward Quickly.fbx",
+   "action": "ACT_Sneaking Forward Quickly",
+   "source_prefix": "mixamorig:",
+   "target_prefix": "mixamorig6:",
+   "remapped_fcurves": 570,
+   "frame_range": [
+    1.0,
+    41.0
+   ],
+   "bone_count": 65,
+   "rig_prefix": "mixamorig6:",
+   "status": "applied_to_single_rig"
+  },
+  {
+   "file": "Crouched Walk.fbx",
+   "action": "ACT_Crouched Walk",
+   "source_prefix": "mixamorig:",
+   "target_prefix": "mixamorig6:",
+   "remapped_fcurves": 570,
+   "frame_range": [
+    1.0,
+    26.0
+   ],
+   "bone_count": 65,
+   "rig_prefix": "mixamorig6:",
+   "status": "applied_to_single_rig"
+  }
+ ],
+ "actions_in_file": [
+  "ACT_Careful Walk",
+  "ACT_Crouched Walk",
+  "ACT_Sneaking Forward Quickly",
+  "ACT_source_breathing_idle"
+ ],
+ "unresolved_issues": []
+}

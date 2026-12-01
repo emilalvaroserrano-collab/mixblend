@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T170455Z_10f72507",
+  "agent_id": "animation-intelligence",
+  "created_at": "2026-12-01T17:06:01.701014+00:00",
+  "input_artifact_references": [
+    "character_performance.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [
+    "FTS5 retrieval, bone map, poses, duration and root metrics."
+  ],
+  "unresolved_issues": [],
+  "segments": [
+    {
+      "timeline_start": 0.0,
+      "timeline_end": 8.5,
+      "mode": "burdened",
+      "emotion": "Pain, fear, and burden",
+      "beat_ids": [
+        "beat_01",
+        "beat_02",
+        "beat_03"
+      ],
+      "clip_id": "clip_01",
+      "character_id": "char_prototype_01",
+      "asset_id": "anim_idle_8e0da611a2b8",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Carrying A Box.fbx",
+      "semantic_intent": "burdened",
+      "selection_reason": "carrying a box — crouched posture, in_place root travel, low energy, ~5.03s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 6.291666666666667,
+      "source_frame_range": [
+        1,
+        152
+      ],
+      "source_fps": 24,
+      "blend_in": 0,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 6.99,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_8e0da611a2b8",
+          "score": 6.99
+        },
+        {
+          "asset_id": "anim_idle_18c49c1ad7fc",
+          "score": 6.956
+        },
+        {
+          "asset_id": "anim_idle_a03f47dbd0d6",
+          "score": 6.838
+        },
+        {
+          "asset_id": "anim_idle_66bca159eba4",
+          "score": 6.642
+        }
+      ]
+    },
+    {
+      "timeline_start": 8.5,
+      "timeline_end": 11.040000000000001,
+      "mode": "curious",
+      "emotion": "Surprise, curiosity, and hope",
+      "beat_ids": [
+        "beat_04"
+      ],
+      "clip_id": "clip_02",
+      "character_id": "char_prototype_01",
+      "asset_id": "anim_idle_743b900b2e80",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Looking Around.fbx",
+      "semantic_intent": "curious",
+      "selection_reason": "looking around — crouched posture, in_place root travel, low energy, ~6.27s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 7.833333333333333,
+      "source_frame_range": [
+        1,
+        189
+      ],
+      "source_fps": 24,
+      "blend_in": 0.26,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 6.929,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_743b900b2e80",
+          "score": 6.929
+        },
+        {
+          "asset_id": "anim_idle_a84ab59d4350",
+          "score": 6.672
+        },
+        {
+          "asset_id": "anim_idle_7a3e6ec79e2a",
+          "score": 6.501
+        },
+        {
+          "asset_id": "anim_idle_bdd18994310d",
+          "score": 5.509
+        }
+      ]
+    },
+    {
+      "timeline_start": 11.040000000000001,
+      "timeline_end": 59.04,
+      "mode": "reflective",
+      "emotion": "Confusion, self-doubt, and introspection",
+      "beat_ids": [
+        "beat_05",
+        "beat_06",
+        "beat_07",
+        "beat_08",
+        "beat_09",
+        "beat_10",
+        "beat_11",
+        "beat_12"
+      ],
+      "clip_id": "clip_03",
+      "character_id": "char_prototype_01",
+      "asset_id": "anim_idle_1b14ce37b7b7",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Sad Idle Variation 2.fbx",
+      "semantic_intent": "reflective",
+      "selection_reason": "sad idle variation 2 — low posture, in_place root travel, low energy, ~2.13s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 2.6666666666666665,
+      "source_frame_range": [
+        1,
+        65
+      ],
+      "source_fps": 24,
+      "blend_in": 0.26,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 9.1,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_1b14ce37b7b7",
+          "score": 9.1
+        },
+        {
+          "asset_id": "anim_idle_398977ddc46b",
+          "score": 8.918
+        },
+        {
+          "asset_id": "anim_walk_c7fd0c16086d",
+          "score": 5.368
+        },
+        {
+          "asset_id": "anim_idle_015c5be41579",
+          "score": 4.876
+        }
+      ]
+    }
+  ],
+  "motion_gaps": [],
+  "registry_backend": "/Users/masterdee/mixamo-studio/registry/animation_index.sqlite3",
+  "production_fps": 30
+}

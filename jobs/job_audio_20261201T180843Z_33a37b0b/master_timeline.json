@@ -1,0 +1,624 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T180843Z_33a37b0b",
+  "agent_id": "timeline-compiler",
+  "created_at": "2026-12-01T18:10:25.570013+00:00",
+  "input_artifact_references": [
+    "audio_analysis.json",
+    "motion_plan.json",
+    "environment_plan.json",
+    "cinematography_plan.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "master_clock_source": "decoded_original_narration",
+  "duration_seconds": 37.31,
+  "fps": 30,
+  "audio_path": "narration.wav",
+  "audio_sha256": "cedea2ba011a09a7c37fc0715149df05b6412fd86a41ba1670675103a4228a12",
+  "clips": [
+    {
+      "timeline_start": 0.0,
+      "timeline_end": 3.44,
+      "mode": "neutral",
+      "emotion": "matter-of-fact",
+      "beat_ids": [
+        "beat_01"
+      ],
+      "clip_id": "clip_01",
+      "character_id": "char_mixamo_ch09",
+      "asset_id": "anim_idle_022491b50622",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Neutral Idle.fbx",
+      "semantic_intent": "neutral",
+      "selection_reason": "neutral idle — low posture, in_place root travel, low energy, ~4.4s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 5.5,
+      "source_frame_range": [
+        1,
+        133
+      ],
+      "source_fps": 24,
+      "blend_in": 0,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 13.85,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_022491b50622",
+          "score": 13.85
+        },
+        {
+          "asset_id": "anim_idle_bdd18994310d",
+          "score": 13.15
+        },
+        {
+          "asset_id": "anim_idle_07aff52a9622",
+          "score": 13.107
+        },
+        {
+          "asset_id": "anim_idle_7acca136e42d",
+          "score": 11.75
+        }
+      ]
+    },
+    {
+      "timeline_start": 3.44,
+      "timeline_end": 8.24,
+      "mode": "burdened",
+      "emotion": "determined",
+      "beat_ids": [
+        "beat_02"
+      ],
+      "clip_id": "clip_02",
+      "character_id": "char_mixamo_ch09",
+      "asset_id": "anim_idle_18c49c1ad7fc",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Holding An Object Idle.fbx",
+      "semantic_intent": "burdened",
+      "selection_reason": "holding an object idle — low posture, in_place root travel, low energy, ~4.8s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 6.0,
+      "source_frame_range": [
+        1,
+        145
+      ],
+      "source_fps": 24,
+      "blend_in": 0.26,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 7.032,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_18c49c1ad7fc",
+          "score": 7.032
+        },
+        {
+          "asset_id": "anim_idle_8e0da611a2b8",
+          "score": 6.898
+        },
+        {
+          "asset_id": "anim_idle_a03f47dbd0d6",
+          "score": 6.743
+        },
+        {
+          "asset_id": "anim_idle_66bca159eba4",
+          "score": 6.534
+        }
+      ]
+    },
+    {
+      "timeline_start": 8.24,
+      "timeline_end": 13.72,
+      "mode": "reflective",
+      "emotion": "focused",
+      "beat_ids": [
+        "beat_03"
+      ],
+      "clip_id": "clip_03",
+      "character_id": "char_mixamo_ch09",
+      "asset_id": "anim_idle_1b14ce37b7b7",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Sad Idle Variation 2.fbx",
+      "semantic_intent": "reflective",
+      "selection_reason": "sad idle variation 2 — low posture, in_place root travel, low energy, ~2.13s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 2.6666666666666665,
+      "source_frame_range": [
+        1,
+        65
+      ],
+      "source_fps": 24,
+      "blend_in": 0.26,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 9.537,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_1b14ce37b7b7",
+          "score": 9.537
+        },
+        {
+          "asset_id": "anim_idle_398977ddc46b",
+          "score": 9.373
+        },
+        {
+          "asset_id": "anim_walk_c7fd0c16086d",
+          "score": 6.122
+        },
+        {
+          "asset_id": "anim_idle_18c49c1ad7fc",
+          "score": 5.75
+        }
+      ]
+    },
+    {
+      "timeline_start": 13.72,
+      "timeline_end": 19.64,
+      "mode": "curious",
+      "emotion": "resolute",
+      "beat_ids": [
+        "beat_04"
+      ],
+      "clip_id": "clip_04",
+      "character_id": "char_mixamo_ch09",
+      "asset_id": "anim_idle_743b900b2e80",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Looking Around.fbx",
+      "semantic_intent": "curious",
+      "selection_reason": "looking around — crouched posture, in_place root travel, low energy, ~6.27s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 7.833333333333333,
+      "source_frame_range": [
+        1,
+        189
+      ],
+      "source_fps": 24,
+      "blend_in": 0.26,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 7.044,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_743b900b2e80",
+          "score": 7.044
+        },
+        {
+          "asset_id": "anim_idle_a84ab59d4350",
+          "score": 6.477
+        },
+        {
+          "asset_id": "anim_idle_7a3e6ec79e2a",
+          "score": 6.082
+        },
+        {
+          "asset_id": "anim_idle_015c5be41579",
+          "score": 5.587
+        }
+      ]
+    },
+    {
+      "timeline_start": 19.64,
+      "timeline_end": 24.16,
+      "mode": "burdened",
+      "emotion": "weary",
+      "beat_ids": [
+        "beat_05"
+      ],
+      "clip_id": "clip_05",
+      "character_id": "char_mixamo_ch09",
+      "asset_id": "anim_idle_18c49c1ad7fc",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Holding An Object Idle.fbx",
+      "semantic_intent": "burdened",
+      "selection_reason": "holding an object idle — low posture, in_place root travel, low energy, ~4.8s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 6.0,
+      "source_frame_range": [
+        1,
+        145
+      ],
+      "source_fps": 24,
+      "blend_in": 0.26,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 7.074,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_18c49c1ad7fc",
+          "score": 7.074
+        },
+        {
+          "asset_id": "anim_idle_8e0da611a2b8",
+          "score": 6.929
+        },
+        {
+          "asset_id": "anim_idle_a03f47dbd0d6",
+          "score": 6.745
+        },
+        {
+          "asset_id": "anim_idle_66bca159eba4",
+          "score": 6.611
+        }
+      ]
+    },
+    {
+      "timeline_start": 24.16,
+      "timeline_end": 27.72,
+      "mode": "relieved",
+      "emotion": "relieved",
+      "beat_ids": [
+        "beat_06"
+      ],
+      "clip_id": "clip_06",
+      "character_id": "char_mixamo_ch09",
+      "asset_id": "anim_idle_6e77babf378c",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Happy Idle Variation 2.fbx",
+      "semantic_intent": "relieved",
+      "selection_reason": "happy idle variation 2 — low posture, in_place root travel, low energy, ~2.33s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 2.9166666666666665,
+      "source_frame_range": [
+        1,
+        71
+      ],
+      "source_fps": 24,
+      "blend_in": 0.26,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 9.971,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_6e77babf378c",
+          "score": 9.971
+        },
+        {
+          "asset_id": "anim_idle_fc29ca482063",
+          "score": 9.709
+        },
+        {
+          "asset_id": "anim_idle_8444dc26bb0a",
+          "score": 5.97
+        },
+        {
+          "asset_id": "anim_idle_18c49c1ad7fc",
+          "score": 5.75
+        }
+      ]
+    },
+    {
+      "timeline_start": 27.72,
+      "timeline_end": 32.4,
+      "mode": "reflective",
+      "emotion": "reflective",
+      "beat_ids": [
+        "beat_07"
+      ],
+      "clip_id": "clip_07",
+      "character_id": "char_mixamo_ch09",
+      "asset_id": "anim_idle_1b14ce37b7b7",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Sad Idle Variation 2.fbx",
+      "semantic_intent": "reflective",
+      "selection_reason": "sad idle variation 2 — low posture, in_place root travel, low energy, ~2.13s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 2.6666666666666665,
+      "source_frame_range": [
+        1,
+        65
+      ],
+      "source_fps": 24,
+      "blend_in": 0.26,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 9.61,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_1b14ce37b7b7",
+          "score": 9.61
+        },
+        {
+          "asset_id": "anim_idle_398977ddc46b",
+          "score": 9.448
+        },
+        {
+          "asset_id": "anim_walk_c7fd0c16086d",
+          "score": 6.253
+        },
+        {
+          "asset_id": "anim_idle_18c49c1ad7fc",
+          "score": 5.652
+        }
+      ]
+    },
+    {
+      "timeline_start": 32.4,
+      "timeline_end": 37.31,
+      "mode": "explain",
+      "emotion": "assured",
+      "beat_ids": [
+        "beat_08"
+      ],
+      "clip_id": "clip_08",
+      "character_id": "char_mixamo_ch09",
+      "asset_id": "anim_walk_7fa039803788",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Talking Finding Something Funny.fbx",
+      "semantic_intent": "explain",
+      "selection_reason": "talking finding something funny — standing posture, in_place root travel, low energy, ~4.63s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 5.791666666666667,
+      "source_frame_range": [
+        1,
+        140
+      ],
+      "source_fps": 24,
+      "blend_in": 0.26,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 6.885,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_walk_7fa039803788",
+          "score": 6.885
+        },
+        {
+          "asset_id": "anim_idle_ee2d1ac3e280",
+          "score": 6.745
+        },
+        {
+          "asset_id": "anim_walk_c7fd0c16086d",
+          "score": 6.079
+        },
+        {
+          "asset_id": "anim_walk_ca4502f03d46",
+          "score": 6.051
+        }
+      ]
+    }
+  ],
+  "representations": "symbolic_animation",
+  "performances": [
+    {
+      "beat_id": "beat_01",
+      "mode": "neutral",
+      "gaze": "forward",
+      "framing": "wide",
+      "audience_view": "One performer establishes the shared task with an alert stance.",
+      "cue": "onset",
+      "symbol": "none",
+      "emotion": "matter-of-fact",
+      "posture": "Upright, surveying the work ahead.",
+      "transition": "blended motion",
+      "start_time": 0,
+      "end_time": 3.44,
+      "cue_time": 0.0,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "Upright, surveying the work ahead.",
+      "character_intention": "Take on the work."
+    },
+    {
+      "beat_id": "beat_02",
+      "mode": "burdened",
+      "gaze": "down",
+      "framing": "full",
+      "audience_view": "The first approach reads as effort through the weight of the pose.",
+      "cue": "onset",
+      "symbol": "none",
+      "emotion": "determined",
+      "posture": "Weighted stance with effort through the shoulders.",
+      "transition": "blended motion",
+      "start_time": 3.44,
+      "end_time": 8.24,
+      "cue_time": 3.44,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "Weighted stance with effort through the shoulders.",
+      "character_intention": "Work harder for each payment."
+    },
+    {
+      "beat_id": "beat_03",
+      "mode": "reflective",
+      "gaze": "down",
+      "framing": "medium",
+      "audience_view": "The performer shifts into the second man’s focused planning.",
+      "cue": "onset",
+      "symbol": "none",
+      "emotion": "focused",
+      "posture": "Inclines his head and attends to work near his hands.",
+      "transition": "blended motion",
+      "start_time": 8.24,
+      "end_time": 13.72,
+      "cue_time": 8.24,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "Inclines his head and attends to work near his hands.",
+      "character_intention": "Build something that can deliver water continuously."
+    },
+    {
+      "beat_id": "beat_04",
+      "mode": "curious",
+      "gaze": "side",
+      "framing": "full",
+      "audience_view": "The performer turns briefly toward the implied onlookers.",
+      "cue": "onset",
+      "symbol": "none",
+      "emotion": "resolute",
+      "posture": "Glances toward the offscreen voices, then steadies.",
+      "transition": "blended motion",
+      "start_time": 13.72,
+      "end_time": 19.64,
+      "cue_time": 13.72,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "Glances toward the offscreen voices, then steadies.",
+      "character_intention": "Stay with the plan despite the heckling."
+    },
+    {
+      "beat_id": "beat_05",
+      "mode": "burdened",
+      "gaze": "down",
+      "framing": "medium",
+      "audience_view": "The first man’s fatigue comes through in the lowered posture.",
+      "cue": "onset",
+      "symbol": "none",
+      "emotion": "weary",
+      "posture": "Shoulders sink and the head tips down.",
+      "transition": "blended motion",
+      "start_time": 19.64,
+      "end_time": 24.16,
+      "cue_time": 19.64,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "Shoulders sink and the head tips down.",
+      "character_intention": "Convey the toll of repeated carrying."
+    },
+    {
+      "beat_id": "beat_06",
+      "mode": "relieved",
+      "gaze": "forward",
+      "framing": "wide",
+      "audience_view": "The performer releases the tension as the pipeline starts paying off.",
+      "cue": "onset",
+      "symbol": "none",
+      "emotion": "relieved",
+      "posture": "Stands easier and raises his gaze.",
+      "transition": "blended motion",
+      "start_time": 24.16,
+      "end_time": 27.72,
+      "cue_time": 24.16,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "Stands easier and raises his gaze.",
+      "character_intention": "Take in the relief of work continuing on its own."
+    },
+    {
+      "beat_id": "beat_07",
+      "mode": "reflective",
+      "gaze": "side",
+      "framing": "full",
+      "audience_view": "A pause gives the contrast room to land.",
+      "cue": "onset",
+      "symbol": "none",
+      "emotion": "reflective",
+      "posture": "Pauses with a thoughtful posture.",
+      "transition": "blended motion",
+      "start_time": 27.72,
+      "end_time": 32.4,
+      "cue_time": 27.72,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "Pauses with a thoughtful posture.",
+      "character_intention": "Consider what each approach produced."
+    },
+    {
+      "beat_id": "beat_08",
+      "mode": "explain",
+      "gaze": "forward",
+      "framing": "medium",
+      "audience_view": "The performer faces the audience to deliver the lesson.",
+      "cue": "onset",
+      "symbol": "none",
+      "emotion": "assured",
+      "posture": "Open stance with gaze toward the audience.",
+      "transition": "blended motion",
+      "start_time": 32.4,
+      "end_time": 36.88,
+      "cue_time": 32.4,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "Open stance with gaze toward the audience.",
+      "character_intention": "Share the takeaway directly."
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "framing": "wide",
+      "start_time": 0.0,
+      "end_time": 3.44,
+      "transition": "cut",
+      "beat_id": "beat_01"
+    },
+    {
+      "shot_id": "shot_02",
+      "framing": "full",
+      "start_time": 3.44,
+      "end_time": 8.24,
+      "transition": "cut",
+      "beat_id": "beat_02"
+    },
+    {
+      "shot_id": "shot_03",
+      "framing": "medium",
+      "start_time": 8.24,
+      "end_time": 13.72,
+      "transition": "cut",
+      "beat_id": "beat_03"
+    },
+    {
+      "shot_id": "shot_04",
+      "framing": "full",
+      "start_time": 13.72,
+      "end_time": 19.64,
+      "transition": "cut",
+      "beat_id": "beat_04"
+    },
+    {
+      "shot_id": "shot_05",
+      "framing": "medium",
+      "start_time": 19.64,
+      "end_time": 24.16,
+      "transition": "cut",
+      "beat_id": "beat_05"
+    },
+    {
+      "shot_id": "shot_06",
+      "framing": "wide",
+      "start_time": 24.16,
+      "end_time": 27.72,
+      "transition": "cut",
+      "beat_id": "beat_06"
+    },
+    {
+      "shot_id": "shot_07",
+      "framing": "full",
+      "start_time": 27.72,
+      "end_time": 32.4,
+      "transition": "cut",
+      "beat_id": "beat_07"
+    },
+    {
+      "shot_id": "shot_08",
+      "framing": "medium",
+      "start_time": 32.4,
+      "end_time": 37.31,
+      "transition": "cut",
+      "beat_id": "beat_08"
+    }
+  ],
+  "environment": {
+    "scene_id": "scene_01",
+    "background_type": "minimalist",
+    "start_time": 0,
+    "end_time": 37.31,
+    "image_path": null
+  },
+  "character": {
+    "character_id": "char_mixamo_ch09",
+    "rig_path": "/Users/masterdee/mixamo-studio/assets/characters/char_mixamo_ch09.blend",
+    "skin_type": "textured_weighted_humanoid",
+    "narrative_role": "Performer representing both men in the narration"
+  },
+  "symbol_events": [],
+  "tracks": {
+    "characters": [
+      "char_mixamo_ch09"
+    ],
+    "environments": [
+      "scene_01"
+    ],
+    "camera": [
+      "shot_01",
+      "shot_02",
+      "shot_03",
+      "shot_04",
+      "shot_05",
+      "shot_06",
+      "shot_07",
+      "shot_08"
+    ],
+    "sound": [
+      "narration.wav"
+    ]
+  },
+  "corrections": []
+}

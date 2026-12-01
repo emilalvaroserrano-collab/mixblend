@@ -1,0 +1,346 @@
+{
+  "schema_version": "1.0",
+  "directive": "005",
+  "legacy_fixture": {
+    "blend": "/Users/masterdee/mixamo-studio/output/motion_validation.blend",
+    "rollback": "/Users/masterdee/mixamo-studio/output/backups/motion_validation_24fps_before_directive005.blend",
+    "before": {
+      "fps": 24.0,
+      "frames": 300,
+      "seconds": 12.5
+    },
+    "after": {
+      "fps": 30.0,
+      "fps_base": 1.0,
+      "frames": 300,
+      "seconds": 10.0
+    },
+    "reopened_quality_status": "passed",
+    "quality_report": "/Users/masterdee/mixamo-studio/jobs/job_003_motion_validation/quality_report.json",
+    "negative_control": "A copied production saved at 24 FPS failed both effective_fps and timeline_duration."
+  },
+  "test_a_short_narration": {
+    "job": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_ca229726",
+    "project": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_ca229726/production.blend",
+    "original_recording": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_ca229726/narration.wav",
+    "analysis": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_ca229726/audio_analysis.json",
+    "story": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_ca229726/story_analysis.json",
+    "storyboard": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_ca229726/storyboard.json",
+    "character_performance": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_ca229726/character_performance.json",
+    "motion_selection": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_ca229726/motion_plan.json",
+    "environment": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_ca229726/environment_plan.json",
+    "timeline": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_ca229726/master_timeline.json",
+    "quality_report": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_ca229726/quality_report.json",
+    "preview_frames": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_ca229726/preview_frames.json",
+    "benchmark": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_ca229726/performance_benchmark.json",
+    "effective_fps": 30.0,
+    "coverage": {
+      "start": 1,
+      "end": 377,
+      "frames": 377,
+      "blender_seconds": 12.566666666666666,
+      "measured_narration_seconds": 12.5591875,
+      "frame_rounding_seconds": 0.007479166666666259
+    },
+    "audio_identity": {
+      "sound_strip_count": 1,
+      "sync_mode": "AUDIO_SYNC",
+      "start_frame": 1,
+      "end_frame_exclusive": 378,
+      "strip_seconds": 12.566666666666666,
+      "muted": false,
+      "packed": true,
+      "original_bytes_match": true
+    },
+    "evaluated_motion": {
+      "moving_frames": 332,
+      "total_frames": 377,
+      "movement_threshold_m": 0.00045
+    },
+    "qc_status": "passed",
+    "visual_review": "sampled_stills_reviewed",
+    "compatibility": [
+      {
+        "asset_id": "anim_idle_13f23166a6c0",
+        "mapped_channels": 520,
+        "adjusted_joints": 40
+      },
+      {
+        "asset_id": "anim_idle_743b900b2e80",
+        "mapped_channels": 520,
+        "adjusted_joints": 40
+      },
+      {
+        "asset_id": "anim_idle_022491b50622",
+        "mapped_channels": 520,
+        "adjusted_joints": 40
+      },
+      {
+        "asset_id": "anim_idle_ee2d1ac3e280",
+        "mapped_channels": 520,
+        "adjusted_joints": 40
+      }
+    ]
+  },
+  "test_b_figurative_language": {
+    "status": "passed_sampled_visual_review",
+    "story": {
+      "summary": "The story is about a young man who learns the importance of letting go of burdens from his past and fears of the future to move forward in life. The old man's advice helps the young man realize that he cannot carry both his past and future worries, leading to his freedom and a new perspective on his journey.",
+      "intended_meaning": "The narrative conveys the message that progress in life is not solely about gaining strength but also about releasing unnecessary burdens.",
+      "figurative_language": "The stones represent the young man's past and future worries, which are heavy and burdensome. Dropping them into the river symbolizes the act of letting go of these worries.",
+      "final_payoff": "The young man's final action of dropping the stones into the river signifies his decision to let go of his past and future fears, leading to a sense of freedom and a new perspective on his journey."
+    },
+    "event": {
+      "symbol": "release_stones",
+      "time": 37.34,
+      "source": "Whisper word offset",
+      "transcript_excerpt": "He dropped both stones into the river.",
+      "intent": "Externalize letting go of the burdens represented by the stones.",
+      "recovery_time": 39.64
+    },
+    "visual_review": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_2a75081a/visual_review.json"
+  },
+  "test_c_long_narration": {
+    "job": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_2a75081a",
+    "project": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_2a75081a/production.blend",
+    "original_recording": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_2a75081a/narration.wav",
+    "analysis": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_2a75081a/audio_analysis.json",
+    "story": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_2a75081a/story_analysis.json",
+    "storyboard": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_2a75081a/storyboard.json",
+    "character_performance": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_2a75081a/character_performance.json",
+    "motion_selection": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_2a75081a/motion_plan.json",
+    "environment": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_2a75081a/environment_plan.json",
+    "timeline": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_2a75081a/master_timeline.json",
+    "quality_report": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_2a75081a/quality_report.json",
+    "preview_frames": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_2a75081a/preview_frames.json",
+    "benchmark": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171557Z_2a75081a/performance_benchmark.json",
+    "effective_fps": 30.0,
+    "coverage": {
+      "start": 1,
+      "end": 1772,
+      "frames": 1772,
+      "blender_seconds": 59.06666666666667,
+      "measured_narration_seconds": 59.04,
+      "frame_rounding_seconds": 0.026666666666670835
+    },
+    "audio_identity": {
+      "sound_strip_count": 1,
+      "sync_mode": "AUDIO_SYNC",
+      "start_frame": 1,
+      "end_frame_exclusive": 1772,
+      "strip_seconds": 59.03333333333333,
+      "muted": false,
+      "packed": true,
+      "original_bytes_match": true
+    },
+    "evaluated_motion": {
+      "moving_frames": 1684,
+      "total_frames": 1772,
+      "movement_threshold_m": 0.00045
+    },
+    "qc_status": "passed",
+    "visual_review": "sampled_stills_reviewed",
+    "compatibility": [
+      {
+        "asset_id": "anim_idle_8e0da611a2b8",
+        "mapped_channels": 520,
+        "adjusted_joints": 40
+      },
+      {
+        "asset_id": "anim_idle_022491b50622",
+        "mapped_channels": 520,
+        "adjusted_joints": 40
+      },
+      {
+        "asset_id": "anim_idle_ee2d1ac3e280",
+        "mapped_channels": 520,
+        "adjusted_joints": 40
+      },
+      {
+        "asset_id": "anim_idle_6e77babf378c",
+        "mapped_channels": 520,
+        "adjusted_joints": 40
+      }
+    ]
+  },
+  "mp3_via_opencode_slash_command": {
+    "job": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171430Z_b4dd433d",
+    "project": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171430Z_b4dd433d/production.blend",
+    "original_recording": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171430Z_b4dd433d/narration.mp3",
+    "analysis": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171430Z_b4dd433d/audio_analysis.json",
+    "story": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171430Z_b4dd433d/story_analysis.json",
+    "storyboard": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171430Z_b4dd433d/storyboard.json",
+    "character_performance": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171430Z_b4dd433d/character_performance.json",
+    "motion_selection": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171430Z_b4dd433d/motion_plan.json",
+    "environment": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171430Z_b4dd433d/environment_plan.json",
+    "timeline": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171430Z_b4dd433d/master_timeline.json",
+    "quality_report": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171430Z_b4dd433d/quality_report.json",
+    "preview_frames": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171430Z_b4dd433d/preview_frames.json",
+    "benchmark": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T171430Z_b4dd433d/performance_benchmark.json",
+    "effective_fps": 30.0,
+    "coverage": {
+      "start": 1,
+      "end": 377,
+      "frames": 377,
+      "blender_seconds": 12.566666666666666,
+      "measured_narration_seconds": 12.5591875,
+      "frame_rounding_seconds": 0.007479166666666259
+    },
+    "audio_identity": {
+      "sound_strip_count": 1,
+      "sync_mode": "AUDIO_SYNC",
+      "start_frame": 1,
+      "end_frame_exclusive": 378,
+      "strip_seconds": 12.566666666666666,
+      "muted": false,
+      "packed": true,
+      "original_bytes_match": true
+    },
+    "evaluated_motion": {
+      "moving_frames": 373,
+      "total_frames": 377,
+      "movement_threshold_m": 0.00045
+    },
+    "qc_status": "passed",
+    "visual_review": "pending_visual_review",
+    "compatibility": [
+      {
+        "asset_id": "anim_idle_022491b50622",
+        "mapped_channels": 520,
+        "adjusted_joints": null
+      },
+      {
+        "asset_id": "anim_idle_743b900b2e80",
+        "mapped_channels": 520,
+        "adjusted_joints": null
+      },
+      {
+        "asset_id": "anim_idle_413868e6dceb",
+        "mapped_channels": 520,
+        "adjusted_joints": null
+      }
+    ]
+  },
+  "m4a_via_cli": {
+    "job": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T170834Z_2aa00372",
+    "project": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T170834Z_2aa00372/production.blend",
+    "original_recording": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T170834Z_2aa00372/narration.m4a",
+    "analysis": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T170834Z_2aa00372/audio_analysis.json",
+    "story": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T170834Z_2aa00372/story_analysis.json",
+    "storyboard": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T170834Z_2aa00372/storyboard.json",
+    "character_performance": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T170834Z_2aa00372/character_performance.json",
+    "motion_selection": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T170834Z_2aa00372/motion_plan.json",
+    "environment": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T170834Z_2aa00372/environment_plan.json",
+    "timeline": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T170834Z_2aa00372/master_timeline.json",
+    "quality_report": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T170834Z_2aa00372/quality_report.json",
+    "preview_frames": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T170834Z_2aa00372/preview_frames.json",
+    "benchmark": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T170834Z_2aa00372/performance_benchmark.json",
+    "effective_fps": 30.0,
+    "coverage": {
+      "start": 1,
+      "end": 377,
+      "frames": 377,
+      "blender_seconds": 12.566666666666666,
+      "measured_narration_seconds": 12.5591875,
+      "frame_rounding_seconds": 0.007479166666666259
+    },
+    "audio_identity": {
+      "sound_strip_count": 1,
+      "sync_mode": "AUDIO_SYNC",
+      "start_frame": 1,
+      "end_frame_exclusive": 378,
+      "strip_seconds": 12.566666666666666,
+      "muted": false,
+      "packed": true,
+      "original_bytes_match": true
+    },
+    "evaluated_motion": {
+      "moving_frames": 369,
+      "total_frames": 377,
+      "movement_threshold_m": 0.00045
+    },
+    "qc_status": "passed",
+    "visual_review": "pending_visual_review",
+    "compatibility": [
+      {
+        "asset_id": "anim_idle_022491b50622",
+        "mapped_channels": 520,
+        "adjusted_joints": null
+      },
+      {
+        "asset_id": "anim_idle_743b900b2e80",
+        "mapped_channels": 520,
+        "adjusted_joints": null
+      },
+      {
+        "asset_id": "anim_idle_022491b50622",
+        "mapped_channels": 520,
+        "adjusted_joints": null
+      },
+      {
+        "asset_id": "anim_idle_413868e6dceb",
+        "mapped_channels": 520,
+        "adjusted_joints": null
+      }
+    ]
+  },
+  "upstream_english_narration": {
+    "job": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T170809Z_16c5d0c8",
+    "project": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T170809Z_16c5d0c8/production.blend",
+    "original_recording": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T170809Z_16c5d0c8/narration.wav",
+    "analysis": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T170809Z_16c5d0c8/audio_analysis.json",
+    "story": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T170809Z_16c5d0c8/story_analysis.json",
+    "storyboard": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T170809Z_16c5d0c8/storyboard.json",
+    "character_performance": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T170809Z_16c5d0c8/character_performance.json",
+    "motion_selection": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T170809Z_16c5d0c8/motion_plan.json",
+    "environment": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T170809Z_16c5d0c8/environment_plan.json",
+    "timeline": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T170809Z_16c5d0c8/master_timeline.json",
+    "quality_report": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T170809Z_16c5d0c8/quality_report.json",
+    "preview_frames": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T170809Z_16c5d0c8/preview_frames.json",
+    "benchmark": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T170809Z_16c5d0c8/performance_benchmark.json",
+    "effective_fps": 30.0,
+    "coverage": {
+      "start": 1,
+      "end": 1745,
+      "frames": 1745,
+      "blender_seconds": 58.166666666666664,
+      "measured_narration_seconds": 58.1599375,
+      "frame_rounding_seconds": 0.006729166666666231
+    },
+    "audio_identity": {
+      "sound_strip_count": 1,
+      "sync_mode": "AUDIO_SYNC",
+      "start_frame": 1,
+      "end_frame_exclusive": 1746,
+      "strip_seconds": 58.166666666666664,
+      "muted": false,
+      "packed": true,
+      "original_bytes_match": true
+    },
+    "evaluated_motion": {
+      "moving_frames": 1741,
+      "total_frames": 1745,
+      "movement_threshold_m": 0.00045
+    },
+    "qc_status": "passed",
+    "visual_review": "sampled_stills_reviewed",
+    "compatibility": [
+      {
+        "asset_id": "anim_walk_7fa039803788",
+        "mapped_channels": 520,
+        "adjusted_joints": 47
+      }
+    ],
+    "topic": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T170809Z_16c5d0c8/topic_research.json",
+    "review": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T170809Z_16c5d0c8/script_review.json",
+    "tts": "/Users/masterdee/mixamo-studio/jobs/job_auto_20261201T170809Z_16c5d0c8/tts_metadata.json"
+  },
+  "duration_fit_probe_seconds": 57.483667,
+  "openai_image_provider_configured": false,
+  "known_limits": [
+    "One independently animated on-screen lead and a bounded set of procedural environments and props.",
+    "A separate visual review examined sampled stills. Continuity and contact metrics cover the evaluated timeline.",
+    "ImageGen and ElevenLabs need credentials for live verification.",
+    "The researched script route can block publication-quality output when the independent script reviewer requires revisions."
+  ]
+}

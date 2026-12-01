@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T170455Z_10f72507",
+  "agent_id": "blender-engineer",
+  "created_at": "2026-12-01T17:06:03.892025+00:00",
+  "input_artifact_references": [
+    "master_timeline.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [
+    "Imported local FBX files and checked bones against the existing rig."
+  ],
+  "unresolved_issues": [],
+  "blend_path": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T170455Z_10f72507/production.blend",
+  "applied_clips": [
+    {
+      "asset_id": "anim_idle_8e0da611a2b8",
+      "clip_id": "clip_01",
+      "action": "Motion Carrying A Box",
+      "scene_frames": [
+        1,
+        264
+      ],
+      "channels_mapped": 520,
+      "required_joints_verified": 20,
+      "max_rest_axis_delta_degrees": 0.0,
+      "import_fps": 24.0,
+      "action_frames": [
+        1.0,
+        152.0
+      ],
+      "root_travel_xy_m": [
+        1.668930060816365e-08,
+        1.1920870957027319e-09
+      ]
+    },
+    {
+      "asset_id": "anim_idle_743b900b2e80",
+      "clip_id": "clip_02",
+      "action": "Motion Looking Around",
+      "scene_frames": [
+        256,
+        340
+      ],
+      "channels_mapped": 520,
+      "required_joints_verified": 20,
+      "max_rest_axis_delta_degrees": 0.0,
+      "import_fps": 24.0,
+      "action_frames": [
+        1.0,
+        189.0
+      ],
+      "root_travel_xy_m": [
+        3.0517577442878974e-07,
+        -6.318090584045422e-08
+      ]
+    },
+    {
+      "asset_id": "anim_idle_1b14ce37b7b7",
+      "clip_id": "clip_03",
+      "action": "Motion Sad Idle Variation 2",
+      "scene_frames": [
+        332,
+        1773
+      ],
+      "channels_mapped": 520,
+      "required_joints_verified": 20,
+      "max_rest_axis_delta_degrees": 0.0,
+      "import_fps": 24.0,
+      "action_frames": [
+        1.0,
+        65.0
+      ],
+      "root_travel_xy_m": [
+        -1.8352269535171217e-06,
+        1.3411046495548362e-07
+      ]
+    }
+  ],
+  "warnings": [],
+  "scene_frames": [
+    1,
+    1772
+  ],
+  "fps": 30,
+  "fps_base": 1.0,
+  "narration_packed": true
+}

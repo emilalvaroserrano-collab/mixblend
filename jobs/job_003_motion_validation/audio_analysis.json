@@ -1,0 +1,28 @@
+{
+ "schema_version": "1.0",
+ "job_id": "job_003_motion_validation",
+ "created_at": "2026-12-02T00:00:00Z",
+ "input_artifact_references": [],
+ "output_status": "passed",
+ "assumptions": [
+  "provider_quota_exhausted_local_deterministic_authorship"
+ ],
+ "evidence": [
+  "jobs/job_003_motion_validation/narration.txt"
+ ],
+ "unresolved_issues": [],
+ "agent_id": "audio-intelligence",
+ "clock_source": "planned_10s_timeline_not_measured_audio",
+ "total_duration_seconds": 10.0,
+ "language": "en",
+ "transcript": "He carefully walked forward. Suddenly, he sensed something behind him. He looked around, lowered his body, and quickly sneaked away.",
+ "segments": [
+  {
+   "segment_id": "seg_001",
+   "start_seconds": 0.0,
+   "end_seconds": 2.5,
+   "text_excerpt": "He carefully walked forward.",
+   "timing_state": "planned_not_measured"
+  }
+ ]
+}

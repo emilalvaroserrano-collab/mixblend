@@ -1,0 +1,80 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_003_motion_validation",
+  "agent_id": "environment-intelligence",
+  "created_at": "2026-12-01T00:25:00Z",
+  "input_artifact_references": [
+    "jobs/job_003_motion_validation/story_analysis.json",
+    "jobs/job_003_motion_validation/storyboard.json",
+    "jobs/job_003_motion_validation/character_performance.json",
+    "jobs/job_003_motion_validation/motion_plan.json",
+    "jobs/job_003_motion_validation/job_context.json"
+  ],
+  "output_status": "created",
+  "assumptions": [
+    "MODE_B_SYNTHETIC_TEXT_FIXTURE: clock_source = planned_10s_timeline_not_measured_audio; there is no narration audio and no audio_analysis.json. Scene IDs and timings are inherited from storyboard.json, not re-derived.",
+    "The simplest effective stage is chosen for all five scenes: one neutral procedural gradient backdrop plus a matte ground plane lit by a soft key spotlight. This keeps gait, micro-freeze, rearward check, crouch height change, and exit trajectory legible without clutter.",
+    "One single stage definition is reused across scene_001..scene_005 (shared reuse_key), because storyboard continuity requires the same ground plane and plain backdrop in every scene. No per-scene environment variation is introduced.",
+    "No image provider config or API credentials are present in this job; background_source is 'procedural' only. No AI-generated images, no external placeholders, and no image files are created or referenced.",
+    "No props are placed in any scene, consistent with required_props = [] in all five storyboard scenes and the story_analysis reading that 'lowered his body' is concealment, not object pickup. The implied threat is never shown as an environment element.",
+    "Asset descriptions are procedural recipes/constructs in Blender only; no file paths, filenames, or existing assets are invented or claimed. representation_type stays '3D' to match the storyboard's 3D stage performance.",
+    "The procedural stage is a flat backdrop plus ground plane; substantive 3D set geometry, parallax, and depth-aware compositing are deliberately not built because the narrative does not require interaction with scenery."
+  ],
+  "evidence": [
+    "storyboard.json: all five scenes (scene_001..scene_005) specify representation_type '3D', 'simple ground plane and plain backdrop', and required_props = [], with continuity notes demanding the same ground/backdrop throughout.",
+    "job_context.json: environment = 'simple_ground_and_backdrop', character_count = 1; no image provider config and no generated-background references are present in the job.",
+    "story_analysis.json global_interpretation.setting: 'Simple ground and backdrop; an open, uncluttered space where lowered posture and quick movement read clearly as stealth.' The 'something behind him' is an implied, possibly unseen presence, not a shown attacker.",
+    "story_analysis.json visual_strategy_note: five animatable states exist to support motion validation of locomotion and reactive transitions; a plain stage is sufficient and a complex environment is unnecessary.",
+    "motion_plan.json: no prop is introduced by any selected motion; weapon-named arm poses are neutralized (gap_004), and root translation is cancelled in scene_003/scene_004 to hold a fixed ground position on the stage.",
+    "Directory check of jobs/job_003_motion_validation: no backgrounds file, image provider config, or environment asset exists to reference."
+  ],
+  "unresolved_issues": [
+    "Exact gradient tones, ground color, and spotlight intensity/angle are not fixed by upstream artifacts; left to Cinematography / Blender Engineer with the constraint that the look stays neutral, low-contrast, and non-distracting so the performance reads first.",
+    "If a later creative direction requires a richer or location-specific background, no image provider is configured in this job; an authorized provider would have to be configured first. No such generation is performed here.",
+    "The stage is intentionally flat (no parallax or set geometry). If Cinematography requires substantive camera moves that need real 3D geometry for parallax/collision, that must be revisited; the current plan does not build it.",
+    "scene_005 exit travels two locomotion passes; the procedural ground plane must be sized large enough to keep the defined 10.0s endpoint on stage. Final extent is left to Spatial Intelligence / Blender Engineer.",
+    "No measured audio; all scene timings remain 'planned' and must not be presented as transcription-derived in downstream artifacts."
+  ],
+  "scenes": [
+    {
+      "scene_id": "scene_001",
+      "representation_type": "3D",
+      "background_source": "procedural",
+      "asset_path_or_prompt": "PROCEDURAL RECIPE (no file): neutral vertical gradient backdrop via a world/Background shader or gradient plane (cool-to-warm low-contrast grey tones), plus a matte untextured ground plane receiving a single soft key spotlight from above-front with gentle falloff; ambient fill low, no props, no scenery, no visible threat element.",
+      "notes": "Opening baseline: careful forward walk. Establish the shared stage here; plain, uncluttered backdrop makes the deliberate gait and silhouette the sole focus. Standing height and forward-facing orientation begin here. Identical stage definition as all other scenes (see reuse_key). No generated image, no file path, no prop.",
+      "reuse_key": "proc_stage_neutral_gradient_ground_softspot_v1"
+    },
+    {
+      "scene_id": "scene_002",
+      "representation_type": "3D",
+      "background_source": "procedural",
+      "asset_path_or_prompt": "PROCEDURAL RECIPE (no file): neutral vertical gradient backdrop via a world/Background shader or gradient plane (cool-to-warm low-contrast grey tones), plus a matte untextured ground plane receiving a single soft key spotlight from above-front with gentle falloff; ambient fill low, no props, no scenery, no visible threat element.",
+      "notes": "Sudden awareness / startle micro-freeze. Same ground plane, backdrop, and lighting as scene_001; ground position held, standing height unchanged. The perceived threat stays implied and off-screen — the stage must contain no visible cause, pursuer, or object. The tonal rupture is carried by performance timing, not by an environment change.",
+      "reuse_key": "proc_stage_neutral_gradient_ground_softspot_v1"
+    },
+    {
+      "scene_id": "scene_003",
+      "representation_type": "3D",
+      "background_source": "procedural",
+      "asset_path_or_prompt": "PROCEDURAL RECIPE (no file): neutral vertical gradient backdrop via a world/Background shader or gradient plane (cool-to-warm low-contrast grey tones), plus a matte untextured ground plane receiving a single soft key spotlight from above-front with gentle falloff; ambient fill low, no props, no scenery, no visible threat element.",
+      "notes": "Look-around / rearward check. Plain backdrop lets the head/torso check read without clutter; ground position essentially fixed and root translation cancelled in the motion plan, so the stage need not provide locomotion features. The scan reveals no visible source — nothing is placed behind the character.",
+      "reuse_key": "proc_stage_neutral_gradient_ground_softspot_v1"
+    },
+    {
+      "scene_id": "scene_004",
+      "representation_type": "3D",
+      "background_source": "procedural",
+      "asset_path_or_prompt": "PROCEDURAL RECIPE (no file): neutral vertical gradient backdrop via a world/Background shader or gradient plane (cool-to-warm low-contrast grey tones), plus a matte untextured ground plane receiving a single soft key spotlight from above-front with gentle falloff; ambient fill low, no props, no scenery, no visible threat element.",
+      "notes": "Lower body / concealment crouch. Same stage as prior scenes with no jump or restyle; the continuous standing-to-crouch height drop reads against the plain backdrop and soft spotlight shadow. No object is introduced or retrieved — the stage stays empty of props.",
+      "reuse_key": "proc_stage_neutral_gradient_ground_softspot_v1"
+    },
+    {
+      "scene_id": "scene_005",
+      "representation_type": "3D",
+      "background_source": "procedural",
+      "asset_path_or_prompt": "PROCEDURAL RECIPE (no file): neutral vertical gradient backdrop via a world/Background shader or gradient plane (cool-to-warm low-contrast grey tones), plus a matte untextured ground plane receiving a single soft key spotlight from above-front with gentle falloff; ambient fill low, no props, no scenery, no visible threat element.",
+      "notes": "Quick sneak away / exit. Same ground plane and backdrop; open clear space supports a legible two-pass departure trajectory and a clean stable endpoint at 10.0s. Ensure the procedural plane is sized so the endpoint remains on stage. No new characters, props, or visible threat are introduced at the cut.",
+      "reuse_key": "proc_stage_neutral_gradient_ground_softspot_v1"
+    }
+  ]
+}

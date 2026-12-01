@@ -1,0 +1,202 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T180843Z_33a37b0b",
+  "agent_id": "blender-engineer",
+  "created_at": "2026-12-01T18:10:28.246845+00:00",
+  "input_artifact_references": [
+    "master_timeline.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [
+    "Imported local FBX files and checked bones against the existing rig."
+  ],
+  "unresolved_issues": [],
+  "blend_path": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T180843Z_33a37b0b/production.blend",
+  "applied_clips": [
+    {
+      "asset_id": "anim_idle_022491b50622",
+      "clip_id": "clip_01",
+      "action": "Motion Neutral Idle",
+      "scene_frames": [
+        1,
+        112
+      ],
+      "channels_mapped": 520,
+      "required_joints_verified": 20,
+      "max_rest_axis_delta_degrees": 13.41,
+      "rotation_basis_adjusted_joints": 40,
+      "import_fps": 24.0,
+      "action_frames": [
+        1.0,
+        133.0
+      ],
+      "root_travel_xy_m": [
+        -3.5762786065873797e-09,
+        1.5497207073167374e-08
+      ]
+    },
+    {
+      "asset_id": "anim_idle_18c49c1ad7fc",
+      "clip_id": "clip_02",
+      "action": "Motion Holding An Object Idle",
+      "scene_frames": [
+        104,
+        256
+      ],
+      "channels_mapped": 520,
+      "required_joints_verified": 20,
+      "max_rest_axis_delta_degrees": 13.41,
+      "rotation_basis_adjusted_joints": 40,
+      "import_fps": 24.0,
+      "action_frames": [
+        1.0,
+        145.0
+      ],
+      "root_travel_xy_m": [
+        3.758072807613644e-06,
+        -9.059905892172537e-08
+      ]
+    },
+    {
+      "asset_id": "anim_idle_1b14ce37b7b7",
+      "clip_id": "clip_03",
+      "action": "Motion Sad Idle Variation 2",
+      "scene_frames": [
+        248,
+        421
+      ],
+      "channels_mapped": 520,
+      "required_joints_verified": 20,
+      "max_rest_axis_delta_degrees": 13.41,
+      "rotation_basis_adjusted_joints": 40,
+      "import_fps": 24.0,
+      "action_frames": [
+        1.0,
+        65.0
+      ],
+      "root_travel_xy_m": [
+        -1.8352269535171217e-06,
+        1.3411046495548362e-07
+      ]
+    },
+    {
+      "asset_id": "anim_idle_743b900b2e80",
+      "clip_id": "clip_04",
+      "action": "Motion Looking Around",
+      "scene_frames": [
+        413,
+        598
+      ],
+      "channels_mapped": 520,
+      "required_joints_verified": 20,
+      "max_rest_axis_delta_degrees": 13.41,
+      "rotation_basis_adjusted_joints": 40,
+      "import_fps": 24.0,
+      "action_frames": [
+        1.0,
+        189.0
+      ],
+      "root_travel_xy_m": [
+        3.0517577442878974e-07,
+        -6.318090584045422e-08
+      ]
+    },
+    {
+      "asset_id": "anim_idle_18c49c1ad7fc",
+      "clip_id": "clip_05",
+      "action": "Motion Holding An Object Idle",
+      "scene_frames": [
+        590,
+        734
+      ],
+      "channels_mapped": 520,
+      "required_joints_verified": 20,
+      "max_rest_axis_delta_degrees": 13.41,
+      "rotation_basis_adjusted_joints": 40,
+      "import_fps": 24.0,
+      "action_frames": [
+        1.0,
+        145.0
+      ],
+      "root_travel_xy_m": [
+        3.758072807613644e-06,
+        -9.059905892172537e-08
+      ]
+    },
+    {
+      "asset_id": "anim_idle_6e77babf378c",
+      "clip_id": "clip_06",
+      "action": "Motion Happy Idle Variation 2",
+      "scene_frames": [
+        726,
+        841
+      ],
+      "channels_mapped": 520,
+      "required_joints_verified": 20,
+      "max_rest_axis_delta_degrees": 13.41,
+      "rotation_basis_adjusted_joints": 40,
+      "import_fps": 24.0,
+      "action_frames": [
+        1.0,
+        71.0
+      ],
+      "root_travel_xy_m": [
+        -2.223253261490754e-07,
+        -6.234646434677416e-07
+      ]
+    },
+    {
+      "asset_id": "anim_idle_1b14ce37b7b7",
+      "clip_id": "clip_07",
+      "action": "Motion Sad Idle Variation 2",
+      "scene_frames": [
+        833,
+        981
+      ],
+      "channels_mapped": 520,
+      "required_joints_verified": 20,
+      "max_rest_axis_delta_degrees": 13.41,
+      "rotation_basis_adjusted_joints": 40,
+      "import_fps": 24.0,
+      "action_frames": [
+        1.0,
+        65.0
+      ],
+      "root_travel_xy_m": [
+        -1.8352269535171217e-06,
+        1.3411046495548362e-07
+      ]
+    },
+    {
+      "asset_id": "anim_walk_7fa039803788",
+      "clip_id": "clip_08",
+      "action": "Motion Talking Finding Something Funny",
+      "scene_frames": [
+        973,
+        1121
+      ],
+      "channels_mapped": 520,
+      "required_joints_verified": 20,
+      "max_rest_axis_delta_degrees": 175.14,
+      "rotation_basis_adjusted_joints": 47,
+      "import_fps": 24.0,
+      "action_frames": [
+        1.0,
+        140.0
+      ],
+      "root_travel_xy_m": [
+        -1.3113034924572275e-07,
+        -2.652406116965267e-08
+      ]
+    }
+  ],
+  "warnings": [],
+  "scene_frames": [
+    1,
+    1120
+  ],
+  "fps": 30,
+  "fps_base": 1.0,
+  "narration_packed": true
+}

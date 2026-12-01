@@ -1,0 +1,14 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T170834Z_2aa00372",
+  "agent_id": "quality-control",
+  "created_at": "2026-12-01T17:09:51.615317+00:00",
+  "input_artifact_references": [],
+  "output_status": "failed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [
+    "Blender stage build_previews failed; see /Users/masterdee/mixamo-studio/jobs/job_audio_20261201T170834Z_2aa00372/build_previews.log."
+  ],
+  "previews": []
+}

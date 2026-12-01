@@ -1,0 +1,202 @@
+{
+ "schema_version": "1.0",
+ "generated_at": "2026-12-01T16:21:39.433233+00:00",
+ "verification": {
+  "opencode_version": "opencode v2.4.3",
+  "agents_discovered": 29,
+  "agent_ids": [
+   "animation-intelligence",
+   "asset-registry",
+   "audio-intelligence",
+   "blender-engineer",
+   "build",
+   "character-intelligence",
+   "cinematography",
+   "compaction",
+   "creative-director",
+   "environment-intelligence",
+   "explore",
+   "general",
+   "mac-desktop-operator",
+   "main-director",
+   "maximus-v1",
+   "plan",
+   "publishing-agent",
+   "quality-control",
+   "render-export",
+   "script-reviewer",
+   "scriptwriter",
+   "sound-intelligence",
+   "spatial-intelligence",
+   "story-intelligence",
+   "summary",
+   "timeline-compiler",
+   "title",
+   "topic-researcher",
+   "tts-generator"
+  ],
+  "config_syntax": "YAML frontmatter in .opencode/agents/*.md with mode: primary|subagent",
+  "main_director_mode": "primary",
+  "permissions": "allow-all observed via opencode debug agents (action=* resource=* effect=allow)",
+  "model": "opencode/hy4-flash-free (reused working model; routing in config/studio.json)",
+  "delegation_method": "opencode run --agent <id> --model <model> --auto --format json; independent sessions"
+ },
+ "cli_sessions": [
+  {
+   "session_id": "ses_dcdb981d0ffeEW9CgIpwy2VPSU",
+   "title": "Mixamo studio agent activation",
+   "created_ms": 1796139810361,
+   "updated_ms": 1796142097955
+  },
+  {
+   "session_id": "ses_dcdaa68c4ffeixwXQG7MxFqZ1u",
+   "title": null,
+   "created_ms": 1796140799804,
+   "updated_ms": 1796140800410
+  },
+  {
+   "session_id": "ses_dcdaa774affeoI211K8fYvoBYO",
+   "title": null,
+   "created_ms": 1796140796085,
+   "updated_ms": 1796140796088
+  },
+  {
+   "session_id": "ses_dcdaa778affeM6GpKAzuXIZ0o4",
+   "title": null,
+   "created_ms": 1796140796021,
+   "updated_ms": 1796140796024
+  },
+  {
+   "session_id": "ses_dcdaa78f9ffedQaB9lCg2uH6QR",
+   "title": null,
+   "created_ms": 1796140795655,
+   "updated_ms": 1796140795955
+  },
+  {
+   "session_id": "ses_dcdaa7fb1ffeyTnNCzMGbnqL2t",
+   "title": null,
+   "created_ms": 1796140793935,
+   "updated_ms": 1796140795585
+  },
+  {
+   "session_id": "ses_dcdaa8260ffeJdSF0WHMyx8wjl",
+   "title": null,
+   "created_ms": 1796140793248,
+   "updated_ms": 1796140793863
+  },
+  {
+   "session_id": "ses_dcdaac3faffe3zQ4qm2xdWNcGH",
+   "title": null,
+   "created_ms": 1796140776454,
+   "updated_ms": 1796140776867
+  },
+  {
+   "session_id": "ses_dcdab2227fferk5OgbpMqyp2wS",
+   "title": null,
+   "created_ms": 1796140752345,
+   "updated_ms": 1796140753392
+  },
+  {
+   "session_id": "ses_dcdabe618ffewPS75EzhxaWUSB",
+   "title": null,
+   "created_ms": 1796140702184,
+   "updated_ms": 1796140703076
+  },
+  {
+   "session_id": "ses_dcdaf8a83ffe81xYle4DVRwZXT",
+   "title": "spatial_plan.json for job_003_motion_validation",
+   "created_ms": 1796140463485,
+   "updated_ms": 1796140540515
+  },
+  {
+   "session_id": "ses_dcdb0b121ffekDrrKgvJ9CmDlc",
+   "title": "Environment plan for job_003_motion_validation",
+   "created_ms": 1796140388063,
+   "updated_ms": 1796140434013
+  },
+  {
+   "session_id": "ses_dcdb2b486ffeY4iHlA0CplNWt5",
+   "title": "Motion plan for job_003_motion_validation",
+   "created_ms": 1796140256122,
+   "updated_ms": 1796140372725
+  },
+  {
+   "session_id": "ses_dcdb393ffffeWSp4pgpUNaGcPg",
+   "title": "job_003 motion validation files",
+   "created_ms": 1796140198912,
+   "updated_ms": 1796140251127
+  },
+  {
+   "session_id": "ses_dcdb57a11ffdnwTToaLmKY8Z7v",
+   "title": "job_003_motion_validation registry checks",
+   "created_ms": 1796140074480,
+   "updated_ms": 1796140147351
+  },
+  {
+   "session_id": "ses_dcdb57a11ffejfI4jkpYzGHTzv",
+   "title": "Storyboard.json for job_003_motion_validation",
+   "created_ms": 1796140074479,
+   "updated_ms": 1796140118176
+  },
+  {
+   "session_id": "ses_dcdb68690ffefjvgRf4qIyQ2U4",
+   "title": "job_003_motion_validation story analysis",
+   "created_ms": 1796140005744,
+   "updated_ms": 1796140053301
+  },
+  {
+   "session_id": "ses_dcdb89856ffeoyYGJs97yZz33W",
+   "title": "Delegation test JSON report",
+   "created_ms": 1796139870122,
+   "updated_ms": 1796139881656
+  }
+ ],
+ "agent_artifacts": {
+  "audio-intelligence": [
+   "audio_analysis.json"
+  ],
+  "quality-control": [
+   "blend_pose_samples.json",
+   "quality_report.json"
+  ],
+  "blender-engineer": [
+   "blender_execution_report.json",
+   "character_build_report.json"
+  ],
+  "character-intelligence": [
+   "character_performance.json",
+   "character_registry.json"
+  ],
+  "cinematography": [
+   "cinematography_plan.json"
+  ],
+  "environment-intelligence": [
+   "environment_plan.json"
+  ],
+  "main-director": [
+   "job_context.json",
+   "retrieval_candidates.json"
+  ],
+  "timeline-compiler": [
+   "master_timeline.json"
+  ],
+  "animation-intelligence": [
+   "motion_plan.json"
+  ],
+  "sound-intelligence": [
+   "sound_plan.json"
+  ],
+  "spatial-intelligence": [
+   "spatial_plan.json"
+  ],
+  "story-intelligence": [
+   "story_analysis.json"
+  ],
+  "creative-director": [
+   "storyboard.json"
+  ]
+ },
+ "independent_contexts_verified": true,
+ "secrets_exposed": false,
+ "unresolved_issues": []
+}

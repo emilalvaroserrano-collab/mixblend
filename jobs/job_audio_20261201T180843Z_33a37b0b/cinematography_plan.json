@@ -1,0 +1,79 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T180843Z_33a37b0b",
+  "agent_id": "cinematography",
+  "created_at": "2026-12-01T18:10:25.449590+00:00",
+  "input_artifact_references": [
+    "storyboard.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "framing": "wide",
+      "start_time": 0.0,
+      "end_time": 3.44,
+      "transition": "cut",
+      "beat_id": "beat_01"
+    },
+    {
+      "shot_id": "shot_02",
+      "framing": "full",
+      "start_time": 3.44,
+      "end_time": 8.24,
+      "transition": "cut",
+      "beat_id": "beat_02"
+    },
+    {
+      "shot_id": "shot_03",
+      "framing": "medium",
+      "start_time": 8.24,
+      "end_time": 13.72,
+      "transition": "cut",
+      "beat_id": "beat_03"
+    },
+    {
+      "shot_id": "shot_04",
+      "framing": "full",
+      "start_time": 13.72,
+      "end_time": 19.64,
+      "transition": "cut",
+      "beat_id": "beat_04"
+    },
+    {
+      "shot_id": "shot_05",
+      "framing": "medium",
+      "start_time": 19.64,
+      "end_time": 24.16,
+      "transition": "cut",
+      "beat_id": "beat_05"
+    },
+    {
+      "shot_id": "shot_06",
+      "framing": "wide",
+      "start_time": 24.16,
+      "end_time": 27.72,
+      "transition": "cut",
+      "beat_id": "beat_06"
+    },
+    {
+      "shot_id": "shot_07",
+      "framing": "full",
+      "start_time": 27.72,
+      "end_time": 32.4,
+      "transition": "cut",
+      "beat_id": "beat_07"
+    },
+    {
+      "shot_id": "shot_08",
+      "framing": "medium",
+      "start_time": 32.4,
+      "end_time": 37.31,
+      "transition": "cut",
+      "beat_id": "beat_08"
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "schema_version": "1.0",
+  "project_root": "/Users/masterdee/mixamo-studio",
+  "models": {
+    "director": "opencode/hy4-flash-free",
+    "reasoning": "opencode/hy4-flash-free",
+    "metadata": "opencode/hy4-flash-free",
+    "vision": "opencode/hy4-flash-free",
+    "routing_policy": "reuse_working_model_until_explicit_upgrade",
+    "upgrade_note": "Change values here only; agents receive model via CLI --model or harness config."
+  },
+  "render": {
+    "fps": 30,
+    "test_duration_seconds": 10.0,
+    "aspect_ratio": "9:16",
+    "preview_width": 720,
+    "preview_height": 1280
+  },
+  "indexing": {
+    "blender_executable": "/opt/homebrew/bin/blender",
+    "fbx_meters_per_unit": 0.01,
+    "timeline_fps_assumption": 30,
+    "samples_per_animation": 24,
+    "chunk_size": 60,
+    "sqlite_path": "registry/animation_index.sqlite3",
+    "json_export": "registry/animation_registry.json"
+  },
+  "paths": {
+    "animations": "assets/animations",
+    "jobs": "jobs",
+    "output": "output",
+    "logs": "logs"
+  },
+  "providers": {
+    "transcription": {"provider": "env:TRANSCRIPTION_PROVIDER", "configured": false},
+    "tts": {"provider": "env:TTS_PROVIDER", "configured": false},
+    "image": {"provider": "env:IMAGE_PROVIDER", "configured": false},
+    "sound": {"provider": "env:SOUND_PROVIDER", "configured": false},
+    "policy": "adapters_only_no_fabrication_local_first"
+  }
+}

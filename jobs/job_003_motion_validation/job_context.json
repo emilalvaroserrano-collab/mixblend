@@ -1,0 +1,21 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_003_motion_validation",
+  "agent_id": "main-director",
+  "created_at": "2026-12-01T00:00:00Z",
+  "mode": "MODE_B_SYNTHETIC_TEXT_FIXTURE",
+  "clock_source": "planned_10s_timeline_not_measured_audio",
+  "narration_text": "He carefully walked forward. Suddenly, he sensed something behind him. He looked around, lowered his body, and quickly sneaked away.",
+  "planned_duration_seconds": 10.0,
+  "fps": 30,
+  "character_count": 1,
+  "environment": "simple_ground_and_backdrop",
+  "input_artifact_references": [],
+  "output_status": "created",
+  "assumptions": [
+    "No narration audio exists; the 10-second duration is a design constraint, not a transcription.",
+    "Timing segments are planned by agents and labeled as planned, never as measured speech timestamps."
+  ],
+  "evidence": ["narration.txt"],
+  "unresolved_issues": []
+}

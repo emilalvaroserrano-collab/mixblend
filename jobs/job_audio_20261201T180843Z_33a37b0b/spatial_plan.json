@@ -1,0 +1,34 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T180843Z_33a37b0b",
+  "agent_id": "spatial-intelligence",
+  "created_at": "2026-12-01T18:10:25.449410+00:00",
+  "input_artifact_references": [
+    "character_performance.json",
+    "environment_plan.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "characters": [
+    {
+      "character_id": "char_mixamo_ch09",
+      "rig_path": "/Users/masterdee/mixamo-studio/assets/characters/char_mixamo_ch09.blend",
+      "skin_type": "textured_weighted_humanoid",
+      "narrative_role": "Performer representing both men in the narration"
+    }
+  ],
+  "anchors": [
+    {
+      "id": "actor_origin",
+      "position_m": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "planned_symbols": [],
+  "offscreen_interaction": "Lead reaction and gaze; one character rig in the current package."
+}

@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "/Users/masterdee/mixamo-studio/engine/build_previews.py", line 10, in <module>
+    from engine.production_plan import artifact, read_json
+  File "/Users/masterdee/mixamo-studio/engine/production_plan.py", line 11, in <module>
+    from providers.environment import BACKGROUND_TYPES
+  File "/Users/masterdee/mixamo-studio/providers/environment/__init__.py", line 73, in <module>
+    from blender_common import make_material
+ModuleNotFoundError: No module named 'blender_common'
+
+Error: script failed, file: '/Users/masterdee/mixamo-studio/engine/build_previews.py', exiting.
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

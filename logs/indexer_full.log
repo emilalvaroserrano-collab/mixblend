@@ -1,0 +1,12 @@
+[index] discovered 538 FBX files
+[index] 535 changed/new files need probing
+[index] blender chunk 0-60: 60 records in 3.5s (rc=0)
+[index] blender chunk 60-120: 120 records in 3.4s (rc=0)
+[index] blender chunk 120-180: 180 records in 3.6s (rc=0)
+[index] blender chunk 180-240: 240 records in 3.5s (rc=0)
+[index] blender chunk 240-300: 300 records in 3.8s (rc=0)
+[index] blender chunk 300-360: 360 records in 3.9s (rc=0)
+[index] blender chunk 360-420: 420 records in 3.5s (rc=0)
+[index] blender chunk 420-480: 480 records in 3.6s (rc=0)
+[index] blender chunk 480-535: 535 records in 3.0s (rc=0)
+[index] done: 538 assets -> /Users/masterdee/mixamo-studio/registry/animation_registry.json

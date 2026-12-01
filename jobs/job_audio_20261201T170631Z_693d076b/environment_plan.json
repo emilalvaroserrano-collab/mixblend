@@ -1,0 +1,22 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T170631Z_693d076b",
+  "agent_id": "environment-intelligence",
+  "created_at": "2026-12-01T17:07:24.253941+00:00",
+  "input_artifact_references": [
+    "storyboard.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "scenes": [
+    {
+      "scene_id": "scene_01",
+      "background_type": "minimalist",
+      "start_time": 0,
+      "end_time": 59.04,
+      "image_path": null
+    }
+  ]
+}

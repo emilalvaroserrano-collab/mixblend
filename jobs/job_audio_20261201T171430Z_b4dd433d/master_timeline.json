@@ -1,0 +1,270 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T171430Z_b4dd433d",
+  "agent_id": "timeline-compiler",
+  "created_at": "2026-12-01T17:15:21.706523+00:00",
+  "input_artifact_references": [
+    "audio_analysis.json",
+    "motion_plan.json",
+    "environment_plan.json",
+    "cinematography_plan.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "master_clock_source": "decoded_original_narration",
+  "duration_seconds": 12.5591875,
+  "fps": 30,
+  "audio_path": "narration.mp3",
+  "audio_sha256": "c67ab43b6394e01fd8a4ba1bb7953e1d58af8f5b16ecea0803c269364a508e7e",
+  "clips": [
+    {
+      "timeline_start": 0.0,
+      "timeline_end": 2.7199999999999998,
+      "mode": "neutral",
+      "emotion": "Happiness and camaraderie",
+      "beat_ids": [
+        "beat_01"
+      ],
+      "clip_id": "clip_01",
+      "character_id": "char_mixamo_ch09",
+      "asset_id": "anim_idle_022491b50622",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Neutral Idle.fbx",
+      "semantic_intent": "neutral",
+      "selection_reason": "neutral idle — low posture, in_place root travel, low energy, ~4.4s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 5.5,
+      "source_frame_range": [
+        1,
+        133
+      ],
+      "source_fps": 24,
+      "blend_in": 0,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 13.85,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_022491b50622",
+          "score": 13.85
+        },
+        {
+          "asset_id": "anim_idle_07aff52a9622",
+          "score": 13.15
+        },
+        {
+          "asset_id": "anim_idle_bdd18994310d",
+          "score": 13.15
+        },
+        {
+          "asset_id": "anim_idle_7acca136e42d",
+          "score": 11.75
+        }
+      ]
+    },
+    {
+      "timeline_start": 2.7199999999999998,
+      "timeline_end": 5.96,
+      "mode": "curious",
+      "emotion": "Curiosity and wonder",
+      "beat_ids": [
+        "beat_02"
+      ],
+      "clip_id": "clip_02",
+      "character_id": "char_mixamo_ch09",
+      "asset_id": "anim_idle_743b900b2e80",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Looking Around.fbx",
+      "semantic_intent": "curious",
+      "selection_reason": "looking around — crouched posture, in_place root travel, low energy, ~6.27s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 7.833333333333333,
+      "source_frame_range": [
+        1,
+        189
+      ],
+      "source_fps": 24,
+      "blend_in": 0.26,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 7.13,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_743b900b2e80",
+          "score": 7.13
+        },
+        {
+          "asset_id": "anim_idle_a84ab59d4350",
+          "score": 6.906
+        },
+        {
+          "asset_id": "anim_idle_7a3e6ec79e2a",
+          "score": 6.634
+        },
+        {
+          "asset_id": "anim_idle_022491b50622",
+          "score": 5.75
+        }
+      ]
+    },
+    {
+      "timeline_start": 5.96,
+      "timeline_end": 12.5591875,
+      "mode": "explain",
+      "emotion": "Care and protection",
+      "beat_ids": [
+        "beat_03",
+        "beat_04"
+      ],
+      "clip_id": "clip_03",
+      "character_id": "char_mixamo_ch09",
+      "asset_id": "anim_idle_413868e6dceb",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Injured Wave For Help Idle.fbx",
+      "semantic_intent": "explain",
+      "selection_reason": "injured wave for help idle — crouched posture, in_place root travel, low energy, ~4.03s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 5.041666666666667,
+      "source_frame_range": [
+        1,
+        122
+      ],
+      "source_fps": 24,
+      "blend_in": 0.26,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 9.225,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_413868e6dceb",
+          "score": 9.225
+        },
+        {
+          "asset_id": "anim_walk_7fa039803788",
+          "score": 6.728
+        },
+        {
+          "asset_id": "anim_idle_ee2d1ac3e280",
+          "score": 6.616
+        },
+        {
+          "asset_id": "anim_walk_c7fd0c16086d",
+          "score": 5.912
+        }
+      ]
+    }
+  ],
+  "representations": "symbolic_animation",
+  "performances": [
+    {
+      "beat_id": "beat_01",
+      "audience_view": "Pip, Max, and Roo are walking in the park, enjoying their time together.",
+      "posture": "Walking and talking, with a friendly and happy demeanor.",
+      "emotion": "Happiness and camaraderie",
+      "transition": "onset",
+      "mode": "neutral",
+      "gaze": "forward",
+      "symbol": "none",
+      "framing": "medium",
+      "cue": "lead",
+      "start_time": 0,
+      "end_time": 2.92,
+      "cue_time": 0.0,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "Walking and talking.",
+      "character_intention": "To spend time together and enjoy the outdoors."
+    },
+    {
+      "beat_id": "beat_02",
+      "audience_view": "A tiny rain cloud follows Max, symbolizing his unique and possibly sensitive nature.",
+      "posture": "Max is walking with the cloud following him, with a curious and slightly confused expression.",
+      "emotion": "Curiosity and wonder",
+      "transition": "onset",
+      "mode": "curious",
+      "gaze": "up",
+      "symbol": "cloud",
+      "framing": "medium",
+      "cue": "lead",
+      "start_time": 2.92,
+      "end_time": 6.16,
+      "cue_time": 2.7199999999999998,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "Max is walking with the cloud following him.",
+      "character_intention": "To observe the cloud's behavior and perhaps understand its significance."
+    },
+    {
+      "beat_id": "beat_03",
+      "audience_view": "Roo opens an umbrella to protect the group, demonstrating his caring and protective role.",
+      "posture": "Roo opens the umbrella, and all three friends squeeze underneath it, with a caring and protective expression.",
+      "emotion": "Care and protection",
+      "transition": "onset",
+      "mode": "explain",
+      "gaze": "forward",
+      "symbol": "umbrella",
+      "framing": "medium",
+      "cue": "lead",
+      "start_time": 6.16,
+      "end_time": 10.24,
+      "cue_time": 5.96,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "Roo opens the umbrella, and all three friends squeeze underneath it.",
+      "character_intention": "To ensure everyone's safety and comfort."
+    },
+    {
+      "beat_id": "beat_04",
+      "audience_view": "Max interprets the rain cloud as a flower, highlighting his imaginative and innocent perspective.",
+      "posture": "Max speaks about the cloud, possibly pointing at it or gesturing, with a whimsical and wonder-filled expression.",
+      "emotion": "Whimsy and wonder",
+      "transition": "onset",
+      "mode": "explain",
+      "gaze": "up",
+      "symbol": "cloud",
+      "framing": "medium",
+      "cue": "lead",
+      "start_time": 10.24,
+      "end_time": 12.36,
+      "cue_time": 10.040000000000001,
+      "character_id": "char_mixamo_ch09",
+      "physical_state": "Max speaks about the cloud, possibly pointing at it or gesturing.",
+      "character_intention": "To find meaning in the cloud's presence and share his perspective with the others."
+    }
+  ],
+  "shots": [
+    {
+      "shot_id": "shot_01",
+      "framing": "medium",
+      "start_time": 0.0,
+      "end_time": 12.5591875,
+      "transition": "cut",
+      "beat_id": "beat_01"
+    }
+  ],
+  "environment": {
+    "scene_id": "scene_01",
+    "background_type": "minimalist",
+    "start_time": 0,
+    "end_time": 12.5591875,
+    "image_path": null
+  },
+  "character": {
+    "character_id": "char_mixamo_ch09",
+    "rig_path": "/Users/masterdee/mixamo-studio/assets/characters/char_mixamo_ch09.blend",
+    "skin_type": "textured_weighted_humanoid",
+    "narrative_role": "Max"
+  },
+  "symbol_events": [],
+  "tracks": {
+    "characters": [
+      "char_mixamo_ch09"
+    ],
+    "environments": [
+      "scene_01"
+    ],
+    "camera": [
+      "shot_01"
+    ],
+    "sound": [
+      "narration.mp3"
+    ]
+  },
+  "corrections": []
+}

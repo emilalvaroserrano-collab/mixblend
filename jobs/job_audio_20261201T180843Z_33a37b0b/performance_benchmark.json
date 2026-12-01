@@ -1,0 +1,42 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T180843Z_33a37b0b",
+  "agent_id": "main-director",
+  "created_at": "2026-12-01T18:10:32.587723+00:00",
+  "input_artifact_references": [],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "wall_seconds_by_stage": {
+    "transcription": 1.242,
+    "reasoning": 0.0,
+    "sequencing": 0.002,
+    "retrieval": 0.12,
+    "blender_assembly": 2.75,
+    "qc": 2.122,
+    "qc_previews": 2.133
+  },
+  "total_timed_seconds": 8.369,
+  "measured_audio_duration_seconds": 37.31,
+  "attempts": 1,
+  "reasoning_sessions": [
+    {
+      "method": "job-specific phrase review",
+      "start_phrases": [
+        1,
+        2,
+        4,
+        6,
+        9,
+        11,
+        12,
+        14
+      ]
+    },
+    {
+      "method": "job-specific performance direction"
+    }
+  ],
+  "audio_realtime_factor": 0.033
+}

@@ -1,0 +1,41 @@
+{
+ "schema_version": "1.0",
+ "job_id": "job_003_motion_validation",
+ "created_at": "2026-12-02T00:00:00Z",
+ "input_artifact_references": [],
+ "output_status": "passed",
+ "assumptions": [
+  "provider_quota_exhausted_local_deterministic_authorship"
+ ],
+ "evidence": [
+  "jobs/job_003_motion_validation/narration.txt"
+ ],
+ "unresolved_issues": [],
+ "agent_id": "cinematography",
+ "shots": [
+  {
+   "shot_id": "shot_001",
+   "scene_id": "scene_001",
+   "timeline_start": 0.0,
+   "timeline_end": 10.0,
+   "shot_type": "static_portrait",
+   "camera_position_m": [
+    0.0,
+    -7.2,
+    1.75
+   ],
+   "camera_target_m": [
+    0.0,
+    0.0,
+    1.05
+   ],
+   "focal_mm": 52,
+   "framing": "medium_close_up_of_upper_body_and_head",
+   "depth_cues": "single character, backdrop gradient, ground plane",
+   "lighting_direction": "key_from_right",
+   "color_temp": "warm_cool_balanced",
+   "transition": "cut",
+   "rationale": "continuous coverage; static camera preferred on flat stage"
+  }
+ ]
+}

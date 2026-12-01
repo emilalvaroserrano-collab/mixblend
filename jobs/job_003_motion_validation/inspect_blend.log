@@ -1,0 +1,6 @@
+00:00.262  blend            | Read blend: "/Users/masterdee/mixamo-studio/output/motion_validation.blend"
+POSE_SAMPLES=/Users/masterdee/mixamo-studio/jobs/job_003_motion_validation/blend_pose_samples.json
+MEASURED={"hips_height_min_m": 0.0, "hips_height_max_m": 0.0, "foot_height_min_m": -0.1627, "foot_height_max_m": 0.231, "root_path_length_m": 0.0, "yaw_min_deg": 0.0, "yaw_max_deg": 0.0, "yaw_monotonic_segments": 1}
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:21)
+
+Blender quit

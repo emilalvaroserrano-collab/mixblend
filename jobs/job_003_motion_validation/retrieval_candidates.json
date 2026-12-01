@@ -1,0 +1,639 @@
+{
+ "schema_version": "1.0",
+ "job_id": "job_003_motion_validation",
+ "agent_id": "main-director",
+ "method": "engine/registry_query.py selective retrieval; compact records only",
+ "queries": [
+  {
+   "need": "careful_forward_walk",
+   "returned": 6,
+   "candidates": [
+    {
+     "asset_id": "anim_walk_8943cdf8efb8",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Careful Walk.fbx",
+     "name": "careful walk",
+     "description": "careful walk \u2014 low posture, backward root travel, medium energy, ~1.97s at 30fps assumption.",
+     "tags": [
+      "sneak",
+      "walk"
+     ],
+     "posture": "low",
+     "direction": "backward",
+     "energy": "medium",
+     "duration_seconds_estimated": 1.967,
+     "frame_range": [
+      1,
+      60
+     ],
+     "root_motion_m": 1.1529,
+     "foot_contact": {
+      "left_contact_ratio": 0.417,
+      "right_contact_ratio": 0.458,
+      "baseline_foot_height_m": 0.1326
+     },
+     "score": 19.99
+    },
+    {
+     "asset_id": "anim_walk_486e759eafa1",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Male Careful Walk.fbx",
+     "name": "male careful walk",
+     "description": "male careful walk \u2014 low posture, backward root travel, high energy, ~1.37s at 30fps assumption.",
+     "tags": [
+      "sneak",
+      "walk"
+     ],
+     "posture": "low",
+     "direction": "backward",
+     "energy": "high",
+     "duration_seconds_estimated": 1.367,
+     "frame_range": [
+      1,
+      42
+     ],
+     "root_motion_m": 1.167,
+     "foot_contact": {
+      "left_contact_ratio": 0.667,
+      "right_contact_ratio": 0.875,
+      "baseline_foot_height_m": 0.1326
+     },
+     "score": 19.87
+    },
+    {
+     "asset_id": "anim_walk_bc5f2ee7e117",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Female Ninja Sneak Walk.fbx",
+     "name": "female ninja sneak walk",
+     "description": "female ninja sneak walk \u2014 crouched posture, backward root travel, high energy, ~0.83s at 30fps assumption.",
+     "tags": [
+      "sneak",
+      "walk"
+     ],
+     "posture": "crouched",
+     "direction": "backward",
+     "energy": "high",
+     "duration_seconds_estimated": 0.833,
+     "frame_range": [
+      1,
+      26
+     ],
+     "root_motion_m": 1.641,
+     "foot_contact": {
+      "left_contact_ratio": 0.458,
+      "right_contact_ratio": 0.542,
+      "baseline_foot_height_m": 0.1326
+     },
+     "score": 15.77
+    },
+    {
+     "asset_id": "anim_walk_6fc15f099488",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Creeping Zombie Walk.fbx",
+     "name": "creeping zombie walk",
+     "description": "creeping zombie walk \u2014 low posture, backward root travel, medium energy, ~3.23s at 30fps assumption.",
+     "tags": [
+      "sneak",
+      "walk"
+     ],
+     "posture": "low",
+     "direction": "backward",
+     "energy": "medium",
+     "duration_seconds_estimated": 3.233,
+     "frame_range": [
+      1,
+      98
+     ],
+     "root_motion_m": 1.0767,
+     "foot_contact": {
+      "left_contact_ratio": 1.0,
+      "right_contact_ratio": 0.917,
+      "baseline_foot_height_m": 0.1326
+     },
+     "score": 15.75
+    },
+    {
+     "asset_id": "anim_walk_0714d71b9d3f",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Male Ninja Sneak Walk.fbx",
+     "name": "male ninja sneak walk",
+     "description": "male ninja sneak walk \u2014 crouched posture, backward root travel, high energy, ~0.7s at 30fps assumption.",
+     "tags": [
+      "sneak",
+      "walk"
+     ],
+     "posture": "crouched",
+     "direction": "backward",
+     "energy": "high",
+     "duration_seconds_estimated": 0.7,
+     "frame_range": [
+      1,
+      22
+     ],
+     "root_motion_m": 1.844,
+     "foot_contact": {
+      "left_contact_ratio": 0.545,
+      "right_contact_ratio": 0.591,
+      "baseline_foot_height_m": 0.1326
+     },
+     "score": 15.74
+    },
+    {
+     "asset_id": "anim_walk_cbf6ef6de780",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Cautious Walk Backward Start To Stop With An Aimed Rifle.fbx",
+     "name": "cautious walk backward start to stop with an aimed rifle",
+     "description": "cautious walk backward start to stop with an aimed rifle \u2014 standing posture, forward root travel, medium energy, ~6.5s at 30fps assumption.",
+     "tags": [
+      "attack",
+      "backward",
+      "sneak",
+      "walk"
+     ],
+     "posture": "standing",
+     "direction": "forward",
+     "energy": "medium",
+     "duration_seconds_estimated": 6.5,
+     "frame_range": [
+      1,
+      196
+     ],
+     "root_motion_m": 2.2501,
+     "foot_contact": {
+      "left_contact_ratio": 0.792,
+      "right_contact_ratio": 0.75,
+      "baseline_foot_height_m": 0.1326
+     },
+     "score": 15.1
+    }
+   ]
+  },
+  {
+   "need": "sudden_awareness_look_behind",
+   "returned": 6,
+   "candidates": [
+    {
+     "asset_id": "anim_walk_905d565ceedd",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/45 Degree Right Turn While Aiming A Rifle Game Blend.fbx",
+     "name": "45 degree right turn while aiming a rifle game blend",
+     "description": "45 degree right turn while aiming a rifle game blend \u2014 standing posture, in_place root travel, medium energy, ~0.8s at 30fps assumption.",
+     "tags": [
+      "attack",
+      "turn"
+     ],
+     "posture": "standing",
+     "direction": "in_place",
+     "energy": "medium",
+     "duration_seconds_estimated": 0.8,
+     "frame_range": [
+      1,
+      25
+     ],
+     "root_motion_m": 0.0,
+     "foot_contact": {
+      "left_contact_ratio": 0.75,
+      "right_contact_ratio": 1.0,
+      "baseline_foot_height_m": 0.1326
+     },
+     "score": 7.76
+    },
+    {
+     "asset_id": "anim_walk_e39128711b39",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Turn Left While Aiming.fbx",
+     "name": "turn left while aiming",
+     "description": "turn left while aiming \u2014 standing posture, in_place root travel, medium energy, ~0.8s at 30fps assumption.",
+     "tags": [
+      "attack",
+      "turn"
+     ],
+     "posture": "standing",
+     "direction": "in_place",
+     "energy": "medium",
+     "duration_seconds_estimated": 0.8,
+     "frame_range": [
+      1,
+      25
+     ],
+     "root_motion_m": 0.0,
+     "foot_contact": {
+      "left_contact_ratio": 0.875,
+      "right_contact_ratio": 1.0,
+      "baseline_foot_height_m": 0.1326
+     },
+     "score": 7.76
+    },
+    {
+     "asset_id": "anim_walk_f245c887aafc",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Female Walk Start Turning 180 To The Right.fbx",
+     "name": "female walk start turning 180 to the right",
+     "description": "female walk start turning 180 to the right \u2014 standing posture, forward root travel, medium energy, ~2.07s at 30fps assumption.",
+     "tags": [
+      "turn",
+      "walk"
+     ],
+     "posture": "standing",
+     "direction": "forward",
+     "energy": "medium",
+     "duration_seconds_estimated": 2.067,
+     "frame_range": [
+      1,
+      63
+     ],
+     "root_motion_m": 0.4396,
+     "foot_contact": {
+      "left_contact_ratio": 0.958,
+      "right_contact_ratio": 0.958,
+      "baseline_foot_height_m": 0.1673
+     },
+     "score": 5.99
+    },
+    {
+     "asset_id": "anim_walk_c28f5dda3f96",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Male Walk Forward Turning Right 90.fbx",
+     "name": "male walk forward turning right 90",
+     "description": "male walk forward turning right 90 \u2014 standing posture, backward root travel, high energy, ~1.97s at 30fps assumption.",
+     "tags": [
+      "turn",
+      "walk"
+     ],
+     "posture": "standing",
+     "direction": "backward",
+     "energy": "high",
+     "duration_seconds_estimated": 1.967,
+     "frame_range": [
+      1,
+      60
+     ],
+     "root_motion_m": 1.854,
+     "foot_contact": {
+      "left_contact_ratio": 0.708,
+      "right_contact_ratio": 0.708,
+      "baseline_foot_height_m": 0.1413
+     },
+     "score": 5.99
+    },
+    {
+     "asset_id": "anim_walk_c730c0add5d1",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Male Walk Forward Turning Right 90 In An Arc.fbx",
+     "name": "male walk forward turning right 90 in an arc",
+     "description": "male walk forward turning right 90 in an arc \u2014 standing posture, backward root travel, high energy, ~1.93s at 30fps assumption.",
+     "tags": [
+      "turn",
+      "walk"
+     ],
+     "posture": "standing",
+     "direction": "backward",
+     "energy": "high",
+     "duration_seconds_estimated": 1.933,
+     "frame_range": [
+      1,
+      59
+     ],
+     "root_motion_m": 1.8759,
+     "foot_contact": {
+      "left_contact_ratio": 0.667,
+      "right_contact_ratio": 0.583,
+      "baseline_foot_height_m": 0.1361
+     },
+     "score": 5.99
+    },
+    {
+     "asset_id": "anim_walk_e1af996771cf",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Turning Left While Walking Left.fbx",
+     "name": "turning left while walking left",
+     "description": "turning left while walking left \u2014 standing posture, backward root travel, high energy, ~2.03s at 30fps assumption.",
+     "tags": [
+      "turn",
+      "walk"
+     ],
+     "posture": "standing",
+     "direction": "backward",
+     "energy": "high",
+     "duration_seconds_estimated": 2.033,
+     "frame_range": [
+      1,
+      62
+     ],
+     "root_motion_m": 1.679,
+     "foot_contact": {
+      "left_contact_ratio": 0.667,
+      "right_contact_ratio": 0.542,
+      "baseline_foot_height_m": 0.1345
+     },
+     "score": 5.99
+    }
+   ]
+  },
+  {
+   "need": "lower_body_crouch",
+   "returned": 6,
+   "candidates": [
+    {
+     "asset_id": "anim_walk_c09a23f02e21",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Rifle Crouch Walking To Kneel Idle.fbx",
+     "name": "rifle crouch walking to kneel idle",
+     "description": "rifle crouch walking to kneel idle \u2014 crouched posture, backward root travel, medium energy, ~2.2s at 30fps assumption.",
+     "tags": [
+      "crouch",
+      "idle",
+      "walk"
+     ],
+     "posture": "crouched",
+     "direction": "backward",
+     "energy": "medium",
+     "duration_seconds_estimated": 2.2,
+     "frame_range": [
+      1,
+      67
+     ],
+     "root_motion_m": 1.1719,
+     "foot_contact": {
+      "left_contact_ratio": 0.0,
+      "right_contact_ratio": 0.25,
+      "baseline_foot_height_m": 0.0912
+     },
+     "score": 9.96
+    },
+    {
+     "asset_id": "anim_walk_ad8d6d498871",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Crouched Against Wall To Crouch Walk.fbx",
+     "name": "crouched against wall to crouch walk",
+     "description": "crouched against wall to crouch walk \u2014 crouched posture, backward root travel, medium energy, ~2.4s at 30fps assumption.",
+     "tags": [
+      "crouch",
+      "walk"
+     ],
+     "posture": "crouched",
+     "direction": "backward",
+     "energy": "medium",
+     "duration_seconds_estimated": 2.4,
+     "frame_range": [
+      1,
+      73
+     ],
+     "root_motion_m": 1.2783,
+     "foot_contact": {
+      "left_contact_ratio": 0.25,
+      "right_contact_ratio": 0.25,
+      "baseline_foot_height_m": 0.1357
+     },
+     "score": 9.92
+    },
+    {
+     "asset_id": "anim_walk_bf34ba6bb301",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Start Left Crouch Strafe Walk.fbx",
+     "name": "start left crouch strafe walk",
+     "description": "start left crouch strafe walk \u2014 crouched posture, strafe_right root travel, high energy, ~1.07s at 30fps assumption.",
+     "tags": [
+      "crouch",
+      "walk"
+     ],
+     "posture": "crouched",
+     "direction": "strafe_right",
+     "energy": "high",
+     "duration_seconds_estimated": 1.067,
+     "frame_range": [
+      1,
+      33
+     ],
+     "root_motion_m": 0.6307,
+     "foot_contact": {
+      "left_contact_ratio": 0.917,
+      "right_contact_ratio": 0.292,
+      "baseline_foot_height_m": 0.1326
+     },
+     "score": 9.81
+    },
+    {
+     "asset_id": "anim_walk_c94d72f01f4b",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Repeatedly Firing A Rifle While Crouch Walking.fbx",
+     "name": "repeatedly firing a rifle while crouch walking",
+     "description": "repeatedly firing a rifle while crouch walking \u2014 crouched posture, backward root travel, high energy, ~0.93s at 30fps assumption.",
+     "tags": [
+      "crouch",
+      "walk"
+     ],
+     "posture": "crouched",
+     "direction": "backward",
+     "energy": "high",
+     "duration_seconds_estimated": 0.933,
+     "frame_range": [
+      1,
+      29
+     ],
+     "root_motion_m": 1.1237,
+     "foot_contact": {
+      "left_contact_ratio": 0.5,
+      "right_contact_ratio": 0.625,
+      "baseline_foot_height_m": 0.1326
+     },
+     "score": 9.79
+    },
+    {
+     "asset_id": "anim_walk_2ea9431ab910",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Crouched Walk With Rifle.fbx",
+     "name": "crouched walk with rifle",
+     "description": "crouched walk with rifle \u2014 crouched posture, backward root travel, high energy, ~1.33s at 30fps assumption.",
+     "tags": [
+      "crouch",
+      "walk"
+     ],
+     "posture": "crouched",
+     "direction": "backward",
+     "energy": "high",
+     "duration_seconds_estimated": 1.333,
+     "frame_range": [
+      1,
+      41
+     ],
+     "root_motion_m": 1.2605,
+     "foot_contact": {
+      "left_contact_ratio": 0.625,
+      "right_contact_ratio": 0.708,
+      "baseline_foot_height_m": 0.1418
+     },
+     "score": 5.87
+    },
+    {
+     "asset_id": "anim_walk_2d4bc0b1762f",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Crouched Idle To Strafe Walk Right.fbx",
+     "name": "crouched idle to strafe walk right",
+     "description": "crouched idle to strafe walk right \u2014 crouched posture, strafe_left root travel, high energy, ~1.2s at 30fps assumption.",
+     "tags": [
+      "crouch",
+      "idle",
+      "walk"
+     ],
+     "posture": "crouched",
+     "direction": "strafe_left",
+     "energy": "high",
+     "duration_seconds_estimated": 1.2,
+     "frame_range": [
+      1,
+      37
+     ],
+     "root_motion_m": 0.612,
+     "foot_contact": {
+      "left_contact_ratio": 0.833,
+      "right_contact_ratio": 0.333,
+      "baseline_foot_height_m": 0.1326
+     },
+     "score": 5.84
+    }
+   ]
+  },
+  {
+   "need": "quick_sneak_away",
+   "returned": 6,
+   "candidates": [
+    {
+     "asset_id": "anim_walk_b7bcc48b00dd",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Sneaking Forward Quickly.fbx",
+     "name": "sneaking forward quickly",
+     "description": "sneaking forward quickly \u2014 low posture, backward root travel, high energy, ~1.33s at 30fps assumption.",
+     "tags": [
+      "sneak"
+     ],
+     "posture": "low",
+     "direction": "backward",
+     "energy": "high",
+     "duration_seconds_estimated": 1.333,
+     "frame_range": [
+      1,
+      41
+     ],
+     "root_motion_m": 2.895,
+     "foot_contact": {
+      "left_contact_ratio": 0.542,
+      "right_contact_ratio": 0.625,
+      "baseline_foot_height_m": 0.1326
+     },
+     "score": 9.87
+    },
+    {
+     "asset_id": "anim_walk_e9c332fdda64",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Left Standing Sneak Behind Cover.fbx",
+     "name": "left standing sneak behind cover",
+     "description": "left standing sneak behind cover \u2014 low posture, strafe_right root travel, high energy, ~0.9s at 30fps assumption.",
+     "tags": [
+      "defend",
+      "idle",
+      "sneak",
+      "standup"
+     ],
+     "posture": "low",
+     "direction": "strafe_right",
+     "energy": "high",
+     "duration_seconds_estimated": 0.9,
+     "frame_range": [
+      1,
+      28
+     ],
+     "root_motion_m": 1.0484,
+     "foot_contact": {
+      "left_contact_ratio": 0.667,
+      "right_contact_ratio": 0.583,
+      "baseline_foot_height_m": 0.1326
+     },
+     "score": 9.78
+    },
+    {
+     "asset_id": "anim_walk_7b7c7d9bec41",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Right Standing Sneak Behind Cover.fbx",
+     "name": "right standing sneak behind cover",
+     "description": "right standing sneak behind cover \u2014 low posture, strafe_left root travel, high energy, ~0.9s at 30fps assumption.",
+     "tags": [
+      "defend",
+      "idle",
+      "sneak",
+      "standup"
+     ],
+     "posture": "low",
+     "direction": "strafe_left",
+     "energy": "high",
+     "duration_seconds_estimated": 0.9,
+     "frame_range": [
+      1,
+      28
+     ],
+     "root_motion_m": 1.0484,
+     "foot_contact": {
+      "left_contact_ratio": 0.583,
+      "right_contact_ratio": 0.708,
+      "baseline_foot_height_m": 0.1326
+     },
+     "score": 9.78
+    },
+    {
+     "asset_id": "anim_walk_bc5f2ee7e117",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Female Ninja Sneak Walk.fbx",
+     "name": "female ninja sneak walk",
+     "description": "female ninja sneak walk \u2014 crouched posture, backward root travel, high energy, ~0.83s at 30fps assumption.",
+     "tags": [
+      "sneak",
+      "walk"
+     ],
+     "posture": "crouched",
+     "direction": "backward",
+     "energy": "high",
+     "duration_seconds_estimated": 0.833,
+     "frame_range": [
+      1,
+      26
+     ],
+     "root_motion_m": 1.641,
+     "foot_contact": {
+      "left_contact_ratio": 0.458,
+      "right_contact_ratio": 0.542,
+      "baseline_foot_height_m": 0.1326
+     },
+     "score": 9.77
+    },
+    {
+     "asset_id": "anim_walk_0714d71b9d3f",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Male Ninja Sneak Walk.fbx",
+     "name": "male ninja sneak walk",
+     "description": "male ninja sneak walk \u2014 crouched posture, backward root travel, high energy, ~0.7s at 30fps assumption.",
+     "tags": [
+      "sneak",
+      "walk"
+     ],
+     "posture": "crouched",
+     "direction": "backward",
+     "energy": "high",
+     "duration_seconds_estimated": 0.7,
+     "frame_range": [
+      1,
+      22
+     ],
+     "root_motion_m": 1.844,
+     "foot_contact": {
+      "left_contact_ratio": 0.545,
+      "right_contact_ratio": 0.591,
+      "baseline_foot_height_m": 0.1326
+     },
+     "score": 9.74
+    },
+    {
+     "asset_id": "anim_walk_8943cdf8efb8",
+     "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/walk/Careful Walk.fbx",
+     "name": "careful walk",
+     "description": "careful walk \u2014 low posture, backward root travel, medium energy, ~1.97s at 30fps assumption.",
+     "tags": [
+      "sneak",
+      "walk"
+     ],
+     "posture": "low",
+     "direction": "backward",
+     "energy": "medium",
+     "duration_seconds_estimated": 1.967,
+     "frame_range": [
+      1,
+      60
+     ],
+     "root_motion_m": 1.1529,
+     "foot_contact": {
+      "left_contact_ratio": 0.417,
+      "right_contact_ratio": 0.458,
+      "baseline_foot_height_m": 0.1326
+     },
+     "score": 5.99
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,141 @@
+{
+ "schema_version": "1.0",
+ "job_id": "job_003_motion_validation",
+ "agent_id": "animation-intelligence",
+ "created_at": "2026-12-03T00:00:00Z",
+ "output_status": "passed",
+ "duration_seconds": 10.0,
+ "fps": 30,
+ "clips": [],
+ "segments": [
+  {
+   "beat_id": "beat_01",
+   "timeline_start": 0.0,
+   "timeline_end": 2.0,
+   "action": "ACT_Careful Walk.001",
+   "verified_path": null,
+   "asset_id": null,
+   "root_yaw_deg": 0,
+   "root_translation_m": [
+    0.0,
+    0,
+    0
+   ],
+   "blend_in": 0,
+   "blend_out": 4.5,
+   "source_duration": 0.06666666666666667,
+   "playback_speed": 1.0,
+   "head_gaze": "forward",
+   "layered_gestures": [],
+   "foot_lock": true,
+   "animation_intent": "careful_forward_walk"
+  },
+  {
+   "beat_id": "beat_02",
+   "timeline_start": 2.0,
+   "timeline_end": 4.0,
+   "action": "ACT_45 Degree Right Turn While Aiming A Rifle Game B",
+   "verified_path": null,
+   "asset_id": null,
+   "root_yaw_deg": 45,
+   "root_translation_m": [
+    -0.4,
+    0,
+    -0.2
+   ],
+   "blend_in": 2.0,
+   "blend_out": 2.0,
+   "source_duration": 0.06666666666666667,
+   "playback_speed": 1.0,
+   "head_gaze": "rearward",
+   "layered_gestures": [
+    "head_turn"
+   ],
+   "foot_lock": true,
+   "animation_intent": "startle_awareness"
+  },
+  {
+   "beat_id": "beat_03",
+   "timeline_start": 4.0,
+   "timeline_end": 6.0,
+   "action": "ACT_45 Degree Right Turn While Aiming A Rifle Game B",
+   "verified_path": null,
+   "asset_id": null,
+   "root_yaw_deg": 0,
+   "root_translation_m": [
+    0,
+    0,
+    0
+   ],
+   "blend_in": 1.0,
+   "blend_out": 1.0,
+   "source_duration": 0.06666666666666667,
+   "playback_speed": 1.0,
+   "head_gaze": "left_then_right",
+   "layered_gestures": [
+    "head_left",
+    "head_right"
+   ],
+   "foot_lock": true,
+   "animation_intent": "look_around"
+  },
+  {
+   "beat_id": "beat_04",
+   "timeline_start": 6.0,
+   "timeline_end": 8.0,
+   "action": "ACT_Sneaking Forward Quickly.001",
+   "verified_path": null,
+   "asset_id": null,
+   "root_yaw_deg": -45,
+   "root_translation_m": [
+    0.0,
+    0,
+    0
+   ],
+   "blend_in": 1.0,
+   "blend_out": 3.0,
+   "source_duration": 0.06666666666666667,
+   "playback_speed": 1.2,
+   "head_gaze": "down_and_forward",
+   "layered_gestures": [],
+   "foot_lock": true,
+   "animation_intent": "sneak_retreat"
+  },
+  {
+   "beat_id": "beat_05",
+   "timeline_start": 8.0,
+   "timeline_end": 10.0,
+   "action": "ACT_Sneaking Forward Quickly.001",
+   "verified_path": null,
+   "asset_id": null,
+   "root_yaw_deg": 0,
+   "root_translation_m": [
+    0,
+    0,
+    0
+   ],
+   "blend_in": 0,
+   "blend_out": 0,
+   "source_duration": 0.06666666666666667,
+   "playback_speed": 1.0,
+   "head_gaze": "forward",
+   "layered_gestures": [],
+   "foot_lock": true,
+   "animation_intent": "sneak_hold"
+  }
+ ],
+ "unresolved_issues": [],
+ "assumptions": [
+  "animation selections driven by narrative meaning + measured metadata,",
+  "not by filename matching alone",
+  "root motion corrections map local travel to screen-forward consistency",
+  "foot locking ensures ground plane consistency across beats",
+  "blend_in/out provide smooth NLA transitions between segments",
+  "all timings are planned (not audio-derived); planned label preserved"
+ ],
+ "evidence": [
+  "registry/animation_registry_detail.json measured metadata per asset",
+  "deterministic beat-to-candidate mapping from narrative intent",
+  "separate semantic descriptions from measured technical metadata"
+ ]
+}

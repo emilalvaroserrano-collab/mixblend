@@ -1,0 +1,172 @@
+{
+ "schema_version": "1.0",
+ "job_id": "job_003_motion_validation",
+ "agent_id": "blender-engineer",
+ "created_at": "2026-12-02T00:00:00Z",
+ "input_artifact_references": [
+  "master_timeline.json"
+ ],
+ "output_status": "passed",
+ "assumptions": [
+  "hips root translation neutralized; single object root controller drives path",
+  "foot baseline used as ground height from motion plan measurement",
+  "exactly 300 playback frames at 30 FPS"
+ ],
+ "evidence": [
+  "blender 5.3 scripted scene build",
+  "action fcurves transplanted via namespace remap"
+ ],
+ "unresolved_issues": [],
+ "blend_path": "/Users/masterdee/mixamo-studio/output/motion_validation.blend",
+ "scene_frames": [
+  1,
+  300
+ ],
+ "fps": 30,
+ "ground_height_m": 0.13,
+ "applied_clips": [
+  {
+   "file": "Careful Walk.fbx",
+   "action": "ACT_Careful Walk.001",
+   "source_prefix": "mixamorig:",
+   "target_prefix": "mixamorig6:",
+   "remapped_fcurves": 570,
+   "frame_range": [
+    1.0,
+    60.0
+   ],
+   "hips_translation_channels_neutralized": 2,
+   "playback_speed": 0.02622666666666667,
+   "timeline_start": 0.0,
+   "timeline_end": 2.5,
+   "scene_frames": [
+    1,
+    75
+   ],
+   "blend_in_frames": 4.5,
+   "blend_out_frames": 4.5,
+   "asset_id": "anim_walk_8943cdf8efb8",
+   "root_yaw_deg": 0.0,
+   "root_translation_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "file": "45 Degree Right Turn While Aiming A Rifle Game Blend.fbx",
+   "action": "ACT_45 Degree Right Turn While Aiming A Rifle Game B",
+   "source_prefix": "mixamorig:",
+   "target_prefix": "mixamorig6:",
+   "remapped_fcurves": 570,
+   "frame_range": [
+    1.0,
+    25.0
+   ],
+   "hips_translation_channels_neutralized": 2,
+   "playback_speed": 0.017777777777777778,
+   "timeline_start": 2.5,
+   "timeline_end": 4.0,
+   "scene_frames": [
+    76,
+    120
+   ],
+   "blend_in_frames": 6.0,
+   "blend_out_frames": 4.5,
+   "asset_id": "anim_walk_905d565ceedd",
+   "root_yaw_deg": 0.0,
+   "root_translation_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "file": "Female Walk Start Turning 180 To The Right.fbx",
+   "action": "ACT_Female Walk Start Turning 180 To The Right",
+   "source_prefix": "mixamorig:",
+   "target_prefix": "mixamorig6:",
+   "remapped_fcurves": 570,
+   "frame_range": [
+    1.0,
+    63.0
+   ],
+   "hips_translation_channels_neutralized": 2,
+   "playback_speed": 0.03445,
+   "timeline_start": 4.0,
+   "timeline_end": 6.0,
+   "scene_frames": [
+    121,
+    180
+   ],
+   "blend_in_frames": 6.0,
+   "blend_out_frames": 4.5,
+   "asset_id": "anim_walk_f245c887aafc",
+   "root_yaw_deg": 0.0,
+   "root_translation_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "file": "Rifle Crouch Walking To Kneel Idle.fbx",
+   "action": "ACT_Rifle Crouch Walking To Kneel Idle",
+   "source_prefix": "mixamorig:",
+   "target_prefix": "mixamorig6:",
+   "remapped_fcurves": 570,
+   "frame_range": [
+    1.0,
+    67.0
+   ],
+   "hips_translation_channels_neutralized": 2,
+   "playback_speed": 0.04888888888888889,
+   "timeline_start": 6.0,
+   "timeline_end": 7.5,
+   "scene_frames": [
+    181,
+    225
+   ],
+   "blend_in_frames": 6.0,
+   "blend_out_frames": 4.5,
+   "asset_id": "anim_walk_c09a23f02e21",
+   "root_yaw_deg": 0.0,
+   "root_translation_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "file": "Sneaking Forward Quickly.fbx",
+   "action": "ACT_Sneaking Forward Quickly.001",
+   "source_prefix": "mixamorig:",
+   "target_prefix": "mixamorig6:",
+   "remapped_fcurves": 570,
+   "frame_range": [
+    1.0,
+    41.0
+   ],
+   "hips_translation_channels_neutralized": 2,
+   "playback_speed": 0.017773333333333332,
+   "timeline_start": 7.5,
+   "timeline_end": 10.0,
+   "scene_frames": [
+    226,
+    300
+   ],
+   "blend_in_frames": 6.0,
+   "blend_out_frames": 6.0,
+   "asset_id": "anim_walk_b7bcc48b00dd",
+   "root_yaw_deg": 0.0,
+   "root_translation_m": [
+    0.0,
+    0.0,
+    0.0
+   ]
+  }
+ ],
+ "warnings": [],
+ "character_id": "char_prototype_01",
+ "nla_tracks": 5
+}

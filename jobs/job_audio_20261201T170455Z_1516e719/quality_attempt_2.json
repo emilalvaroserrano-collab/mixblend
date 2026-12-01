@@ -1,0 +1,227 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T170455Z_1516e719",
+  "agent_id": "quality-control",
+  "created_at": "2026-12-01T17:05:37.960659+00:00",
+  "input_artifact_references": [
+    "quality_report.json"
+  ],
+  "output_status": "failed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "report": {
+    "schema_version": "1.0",
+    "job_id": "job_audio_20261201T170455Z_1516e719",
+    "agent_id": "quality-control",
+    "created_at": "2026-12-01T17:05:37.885293+00:00",
+    "input_artifact_references": [
+      "master_timeline.json",
+      "blender_execution_report.json",
+      "blend_pose_samples.json"
+    ],
+    "output_status": "failed",
+    "assumptions": [],
+    "evidence": [
+      "Blender reopened the saved project in an independent process."
+    ],
+    "unresolved_issues": [
+      {
+        "check": "floor_contact",
+        "evidence": {
+          "penetrating_frames": 0,
+          "floating_frames": 0,
+          "sampled_mesh_min_z": -158.65419006347656,
+          "mesh_tolerance_m": 0.09
+        },
+        "suggested_fix": "Recalibrate world Z from evaluated toes and the deforming mesh."
+      }
+    ],
+    "status": "failed",
+    "defects": [
+      {
+        "check": "floor_contact",
+        "evidence": {
+          "penetrating_frames": 0,
+          "floating_frames": 0,
+          "sampled_mesh_min_z": -158.65419006347656,
+          "mesh_tolerance_m": 0.09
+        },
+        "suggested_fix": "Recalibrate world Z from evaluated toes and the deforming mesh."
+      }
+    ],
+    "checks": {
+      "effective_fps": {
+        "status": true,
+        "details": {
+          "target": 30,
+          "fps": 30,
+          "fps_base": 1.0,
+          "effective_fps": 30.0
+        }
+      },
+      "timeline_duration": {
+        "status": true,
+        "details": {
+          "start": 1,
+          "end": 377,
+          "frames": 377,
+          "blender_seconds": 12.566666666666666,
+          "measured_narration_seconds": 12.5591875,
+          "frame_rounding_seconds": 0.007479166666666259
+        }
+      },
+      "audio_coverage": {
+        "status": true,
+        "details": {
+          "sound_strip_count": 1,
+          "sync_mode": "AUDIO_SYNC",
+          "start_frame": 1,
+          "end_frame_exclusive": 378,
+          "strip_seconds": 12.566666666666666,
+          "muted": false,
+          "packed": true,
+          "original_bytes_match": true
+        }
+      },
+      "character_consistency": {
+        "status": true,
+        "details": {
+          "rig": "Character_Rig",
+          "mesh": "Character_Body",
+          "character_id": "char_prototype_01"
+        }
+      },
+      "skeletal_assignment_clip_01": {
+        "status": true,
+        "details": {
+          "track": "clip_01 anim_idle_022491b50622",
+          "action": "Motion Neutral Idle",
+          "start": 1.0,
+          "end": 97.0009994506836,
+          "action_slot": "OBSlot",
+          "mapped_bone_curves": 520,
+          "activated": true,
+          "animated_time": true,
+          "time_curve_count": 1
+        }
+      },
+      "skeletal_assignment_clip_02": {
+        "status": true,
+        "details": {
+          "track": "clip_02 anim_idle_743b900b2e80",
+          "action": "Motion Looking Around",
+          "start": 89.0,
+          "end": 194.00100708007812,
+          "action_slot": "OBSlot",
+          "mapped_bone_curves": 520,
+          "activated": true,
+          "animated_time": true,
+          "time_curve_count": 1
+        }
+      },
+      "skeletal_assignment_clip_03": {
+        "status": true,
+        "details": {
+          "track": "clip_03 anim_idle_022491b50622",
+          "action": "Motion Neutral Idle",
+          "start": 186.0,
+          "end": 316.0010070800781,
+          "action_slot": "OBSlot",
+          "mapped_bone_curves": 520,
+          "activated": true,
+          "animated_time": true,
+          "time_curve_count": 1
+        }
+      },
+      "skeletal_assignment_clip_04": {
+        "status": true,
+        "details": {
+          "track": "clip_04 anim_idle_413868e6dceb",
+          "action": "Motion Injured Wave For Help Idle",
+          "start": 308.0,
+          "end": 378.0010070800781,
+          "action_slot": "OBSlot",
+          "mapped_bone_curves": 520,
+          "activated": true,
+          "animated_time": true,
+          "time_curve_count": 1
+        }
+      },
+      "evaluated_motion": {
+        "status": true,
+        "details": {
+          "moving_frames": 369,
+          "total_frames": 377,
+          "movement_threshold_m": 0.00045
+        }
+      },
+      "root_continuity": {
+        "status": true,
+        "details": {
+          "max_step_m": 0.021451332003336078,
+          "limit_m_per_frame": 0.12
+        }
+      },
+      "transition_continuity": {
+        "status": true,
+        "details": {
+          "max_joint_step_m": 0.09235006180573697,
+          "worst_frame": 326,
+          "limit_m_per_frame": 0.23
+        }
+      },
+      "floor_contact": {
+        "status": false,
+        "details": {
+          "penetrating_frames": 0,
+          "floating_frames": 0,
+          "sampled_mesh_min_z": -158.65419006347656,
+          "mesh_tolerance_m": 0.09
+        }
+      },
+      "foot_sliding": {
+        "status": true,
+        "details": {
+          "suspect_frames": 0,
+          "max_support_toe_speed_mps": 0.2556483908969245,
+          "worst_frame": 97,
+          "support_speed_threshold_mps": 0.36,
+          "max_fraction": 0.13
+        }
+      },
+      "camera_visibility": {
+        "status": true,
+        "details": {
+          "invisible_frames": 0,
+          "camera_count": 1
+        }
+      },
+      "environment_assembled": {
+        "status": true,
+        "details": {
+          "background_type": "minimalist",
+          "symbols": [
+            "Narrative Symbol cloud",
+            "Narrative Symbol cloud.001",
+            "Narrative Symbol cloud.002",
+            "Narrative Symbol umbrella",
+            "Narrative Symbol cloud.003",
+            "Narrative Symbol cloud.004",
+            "Narrative Symbol cloud.005"
+          ]
+        }
+      }
+    },
+    "subjective_review": {
+      "status": "pending_visual_review",
+      "criteria": [
+        "Narrative-to-motion accuracy",
+        "visual staging",
+        "emotional naturalness",
+        "perceptible foot slip",
+        "intended metaphor representation"
+      ]
+    }
+  }
+}

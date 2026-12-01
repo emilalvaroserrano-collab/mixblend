@@ -1,0 +1,196 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T170834Z_047aacfe",
+  "agent_id": "animation-intelligence",
+  "created_at": "2026-12-01T17:09:55.673848+00:00",
+  "input_artifact_references": [
+    "character_performance.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [
+    "FTS5 retrieval, bone map, poses, duration and root metrics."
+  ],
+  "unresolved_issues": [],
+  "segments": [
+    {
+      "timeline_start": 0.0,
+      "timeline_end": 11.040000000000001,
+      "mode": "burdened",
+      "emotion": "anxiety_and_fear",
+      "beat_ids": [
+        "beat_01"
+      ],
+      "clip_id": "clip_01",
+      "character_id": "char_prototype_01",
+      "asset_id": "anim_idle_8e0da611a2b8",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Carrying A Box.fbx",
+      "semantic_intent": "burdened",
+      "selection_reason": "carrying a box — crouched posture, in_place root travel, low energy, ~5.03s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 6.291666666666667,
+      "source_frame_range": [
+        1,
+        152
+      ],
+      "source_fps": 24,
+      "blend_in": 0,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 6.82,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_8e0da611a2b8",
+          "score": 6.82
+        },
+        {
+          "asset_id": "anim_idle_18c49c1ad7fc",
+          "score": 6.793
+        },
+        {
+          "asset_id": "anim_idle_a03f47dbd0d6",
+          "score": 6.703
+        },
+        {
+          "asset_id": "anim_idle_66bca159eba4",
+          "score": 6.552
+        }
+      ]
+    },
+    {
+      "timeline_start": 11.040000000000001,
+      "timeline_end": 37.0,
+      "mode": "neutral",
+      "emotion": "silence_and_contemplation",
+      "beat_ids": [
+        "beat_02"
+      ],
+      "clip_id": "clip_02",
+      "character_id": "char_prototype_01",
+      "asset_id": "anim_idle_022491b50622",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Neutral Idle.fbx",
+      "semantic_intent": "neutral",
+      "selection_reason": "neutral idle — low posture, in_place root travel, low energy, ~4.4s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 5.5,
+      "source_frame_range": [
+        1,
+        133
+      ],
+      "source_fps": 24,
+      "blend_in": 0.26,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 12.71,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_022491b50622",
+          "score": 12.71
+        },
+        {
+          "asset_id": "anim_idle_bdd18994310d",
+          "score": 12.217
+        },
+        {
+          "asset_id": "anim_idle_07aff52a9622",
+          "score": 11.989
+        },
+        {
+          "asset_id": "anim_idle_7acca136e42d",
+          "score": 10.908
+        }
+      ]
+    },
+    {
+      "timeline_start": 37.0,
+      "timeline_end": 42.199999999999996,
+      "mode": "release",
+      "emotion": "freedom_and_relief",
+      "beat_ids": [
+        "beat_03"
+      ],
+      "clip_id": "clip_03",
+      "character_id": "char_prototype_01",
+      "asset_id": "anim_idle_413868e6dceb",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Injured Wave For Help Idle.fbx",
+      "semantic_intent": "release",
+      "selection_reason": "injured wave for help idle — crouched posture, in_place root travel, low energy, ~4.03s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 5.041666666666667,
+      "source_frame_range": [
+        1,
+        122
+      ],
+      "source_fps": 24,
+      "blend_in": 0.26,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 7.962,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_413868e6dceb",
+          "score": 7.962
+        },
+        {
+          "asset_id": "anim_idle_ee2d1ac3e280",
+          "score": 6.725
+        },
+        {
+          "asset_id": "anim_walk_7fa039803788",
+          "score": 6.125
+        },
+        {
+          "asset_id": "anim_walk_c7fd0c16086d",
+          "score": 6.039
+        }
+      ]
+    },
+    {
+      "timeline_start": 42.199999999999996,
+      "timeline_end": 59.04,
+      "mode": "neutral",
+      "emotion": "freedom_and_determination",
+      "beat_ids": [
+        "beat_04"
+      ],
+      "clip_id": "clip_04",
+      "character_id": "char_prototype_01",
+      "asset_id": "anim_idle_022491b50622",
+      "verified_path": "/Users/masterdee/mixamo-studio/assets/animations/idle/Neutral Idle.fbx",
+      "semantic_intent": "neutral",
+      "selection_reason": "neutral idle — low posture, in_place root travel, low energy, ~4.4s at 30fps assumption.",
+      "root_motion_mode": "stationary",
+      "source_duration": 5.5,
+      "source_frame_range": [
+        1,
+        133
+      ],
+      "source_fps": 24,
+      "blend_in": 0.26,
+      "blend_out": 0.0,
+      "playback_speed": 1.0,
+      "rank_score": 12.919,
+      "rated_candidates": [
+        {
+          "asset_id": "anim_idle_022491b50622",
+          "score": 12.919
+        },
+        {
+          "asset_id": "anim_idle_bdd18994310d",
+          "score": 12.259
+        },
+        {
+          "asset_id": "anim_idle_07aff52a9622",
+          "score": 12.026
+        },
+        {
+          "asset_id": "anim_idle_7acca136e42d",
+          "score": 11.101
+        }
+      ]
+    }
+  ],
+  "motion_gaps": [],
+  "registry_backend": "/Users/masterdee/mixamo-studio/registry/animation_index.sqlite3",
+  "production_fps": 30
+}

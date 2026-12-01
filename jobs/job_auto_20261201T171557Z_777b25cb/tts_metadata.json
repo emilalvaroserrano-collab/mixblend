@@ -1,0 +1,27 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_auto_20261201T171557Z_777b25cb",
+  "agent_id": "tts-generator",
+  "created_at": "2026-12-01T17:16:47.798411+00:00",
+  "input_artifact_references": [
+    "narration.txt",
+    "script_review.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [
+    "Provider audio falls outside the 55–60 second target."
+  ],
+  "provider": "macos-say",
+  "settings": {
+    "voice": "Samantha",
+    "model": "macOS system speech",
+    "requested_wpm": 111
+  },
+  "language": "en",
+  "actual_duration_seconds": 50.367417,
+  "audio_format": "wav",
+  "target_duration_met": false,
+  "generation_seconds": 5.432548583998141
+}

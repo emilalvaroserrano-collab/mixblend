@@ -1,0 +1,2357 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T170455Z_10f72507",
+  "agent_id": "audio-intelligence",
+  "created_at": "2026-12-01T17:04:57.678352+00:00",
+  "input_artifact_references": [
+    "job_context.json"
+  ],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [
+    "Original narration decoded to PCM for analysis only."
+  ],
+  "unresolved_issues": [],
+  "status": "ok",
+  "error": null,
+  "audio_path": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T170455Z_10f72507/narration.wav",
+  "clock_source": "decoded_original_narration",
+  "total_duration_seconds": 59.04,
+  "duration": 59.04,
+  "ffprobe_duration_seconds": 59.04,
+  "analysis_sample_rate": 16000,
+  "language": "en",
+  "provider": "whisper.cpp",
+  "model": "ggml-small.bin",
+  "metal_observed": true,
+  "vad_enabled": false,
+  "confidence_method": "mean decoder probability of lexical tokens",
+  "transcript": "A young man carried two heavy stones everywhere. One represented his painful past. The other represented his fear of the future. Every day, his journey became harder. One afternoon, he met an old man sitting beside a river. The old man asked, why are you carrying those stones? The young man replied, they remind me of everything I've lost and everything I might lose. The old man smiled. Then how will you carry the blessings that haven't arrived yet? The young man stood silently. You see, his hands were so occupied with his burdens, that he had nothing left to receive something new. He dropped both stones into the river. For the first time in years, he felt free. The road ahead hadn't changed, the mountains were still high. The journey was still long, but something was different. He was no longer carrying things that didn't belong in his future. Sometimes moving forward isn't about becoming stronger. It's about knowing what to let go.",
+  "segments": [
+    {
+      "start": 0,
+      "end": 3.44,
+      "text": "A young man carried two heavy stones everywhere.",
+      "words": [
+        {
+          "text": "A",
+          "start": 0,
+          "end": 0.07,
+          "confidence": 0.73514
+        },
+        {
+          "text": "young",
+          "start": 0.14,
+          "end": 0.48,
+          "confidence": 0.99126
+        },
+        {
+          "text": "man",
+          "start": 0.48,
+          "end": 0.72,
+          "confidence": 0.99889
+        },
+        {
+          "text": "carried",
+          "start": 0.72,
+          "end": 1.25,
+          "confidence": 0.9885
+        },
+        {
+          "text": "two",
+          "start": 1.27,
+          "end": 1.44,
+          "confidence": 0.98886
+        },
+        {
+          "text": "heavy",
+          "start": 1.51,
+          "end": 1.85,
+          "confidence": 0.99814
+        },
+        {
+          "text": "stones",
+          "start": 1.91,
+          "end": 2.22,
+          "confidence": 0.99788
+        },
+        {
+          "text": "everywhere.[_TT_172]",
+          "start": 2.42,
+          "end": 3.0,
+          "confidence": 0.66075
+        }
+      ],
+      "confidence": 0.91993,
+      "rms_dbfs": -23.42
+    },
+    {
+      "start": 3.44,
+      "end": 5.48,
+      "text": "One represented his painful past.",
+      "words": [
+        {
+          "text": "One",
+          "start": 3.44,
+          "end": 3.63,
+          "confidence": 0.99701
+        },
+        {
+          "text": "represented",
+          "start": 3.63,
+          "end": 4.35,
+          "confidence": 0.99265
+        },
+        {
+          "text": "his",
+          "start": 4.35,
+          "end": 4.47,
+          "confidence": 0.99821
+        },
+        {
+          "text": "painful",
+          "start": 4.58,
+          "end": 5.0,
+          "confidence": 0.99014
+        },
+        {
+          "text": "past.[_TT_274]",
+          "start": 5.0,
+          "end": 5.26,
+          "confidence": 0.75997
+        }
+      ],
+      "confidence": 0.9476,
+      "rms_dbfs": -23.2
+    },
+    {
+      "start": 5.48,
+      "end": 8.7,
+      "text": "The other represented his fear of the future.",
+      "words": [
+        {
+          "text": "The",
+          "start": 5.48,
+          "end": 5.72,
+          "confidence": 0.9983
+        },
+        {
+          "text": "other",
+          "start": 5.72,
+          "end": 6.11,
+          "confidence": 0.99902
+        },
+        {
+          "text": "represented",
+          "start": 6.12,
+          "end": 7.0,
+          "confidence": 0.97539
+        },
+        {
+          "text": "his",
+          "start": 7.0,
+          "end": 7.24,
+          "confidence": 0.99711
+        },
+        {
+          "text": "fear",
+          "start": 7.24,
+          "end": 7.56,
+          "confidence": 0.9986
+        },
+        {
+          "text": "of",
+          "start": 7.56,
+          "end": 7.7,
+          "confidence": 0.99911
+        },
+        {
+          "text": "the",
+          "start": 7.9,
+          "end": 7.96,
+          "confidence": 0.99734
+        },
+        {
+          "text": "future.[_TT_435]",
+          "start": 7.96,
+          "end": 8.44,
+          "confidence": 0.66892
+        }
+      ],
+      "confidence": 0.95422,
+      "rms_dbfs": -23.62
+    },
+    {
+      "start": 8.7,
+      "end": 11.24,
+      "text": "Every day, his journey became harder.",
+      "words": [
+        {
+          "text": "Every",
+          "start": 8.7,
+          "end": 9.06,
+          "confidence": 0.92663
+        },
+        {
+          "text": "day,",
+          "start": 9.06,
+          "end": 9.26,
+          "confidence": 0.99955
+        },
+        {
+          "text": "his",
+          "start": 9.41,
+          "end": 9.62,
+          "confidence": 0.99857
+        },
+        {
+          "text": "journey",
+          "start": 9.62,
+          "end": 10.12,
+          "confidence": 0.99956
+        },
+        {
+          "text": "became",
+          "start": 10.12,
+          "end": 10.55,
+          "confidence": 0.99747
+        },
+        {
+          "text": "harder.[_TT_562]",
+          "start": 10.55,
+          "end": 10.92,
+          "confidence": 0.75102
+        }
+      ],
+      "confidence": 0.94547,
+      "rms_dbfs": -25.01
+    },
+    {
+      "start": 11.24,
+      "end": 14.76,
+      "text": "One afternoon, he met an old man sitting beside a river.",
+      "words": [
+        {
+          "text": "One",
+          "start": 11.24,
+          "end": 11.42,
+          "confidence": 0.99762
+        },
+        {
+          "text": "afternoon,",
+          "start": 11.42,
+          "end": 11.87,
+          "confidence": 0.99809
+        },
+        {
+          "text": "he",
+          "start": 12.08,
+          "end": 12.23,
+          "confidence": 0.98416
+        },
+        {
+          "text": "met",
+          "start": 12.23,
+          "end": 12.45,
+          "confidence": 0.99836
+        },
+        {
+          "text": "an",
+          "start": 12.45,
+          "end": 12.6,
+          "confidence": 0.99307
+        },
+        {
+          "text": "old",
+          "start": 12.6,
+          "end": 12.82,
+          "confidence": 0.99798
+        },
+        {
+          "text": "man",
+          "start": 12.82,
+          "end": 13.04,
+          "confidence": 0.99952
+        },
+        {
+          "text": "sitting",
+          "start": 13.04,
+          "end": 13.46,
+          "confidence": 0.96952
+        },
+        {
+          "text": "beside",
+          "start": 13.66,
+          "end": 14.02,
+          "confidence": 0.99516
+        },
+        {
+          "text": "a",
+          "start": 14.02,
+          "end": 14.08,
+          "confidence": 0.99409
+        },
+        {
+          "text": "river.[_TT_738]",
+          "start": 14.08,
+          "end": 14.29,
+          "confidence": 0.75332
+        }
+      ],
+      "confidence": 0.97099,
+      "rms_dbfs": -22.76
+    },
+    {
+      "start": 14.76,
+      "end": 18.2,
+      "text": "The old man asked, why are you carrying those stones?",
+      "words": [
+        {
+          "text": "The",
+          "start": 14.76,
+          "end": 14.96,
+          "confidence": 0.99743
+        },
+        {
+          "text": "old",
+          "start": 14.96,
+          "end": 15.16,
+          "confidence": 0.9989
+        },
+        {
+          "text": "man",
+          "start": 15.16,
+          "end": 15.35,
+          "confidence": 0.99915
+        },
+        {
+          "text": "asked,",
+          "start": 15.36,
+          "end": 15.69,
+          "confidence": 0.99703
+        },
+        {
+          "text": "why",
+          "start": 15.9,
+          "end": 16.06,
+          "confidence": 0.52056
+        },
+        {
+          "text": "are",
+          "start": 16.06,
+          "end": 16.28,
+          "confidence": 0.99693
+        },
+        {
+          "text": "you",
+          "start": 16.28,
+          "end": 16.48,
+          "confidence": 0.9986
+        },
+        {
+          "text": "carrying",
+          "start": 16.5,
+          "end": 16.98,
+          "confidence": 0.99862
+        },
+        {
+          "text": "those",
+          "start": 17.18,
+          "end": 17.47,
+          "confidence": 0.99639
+        },
+        {
+          "text": "stones?[_TT_910]",
+          "start": 17.48,
+          "end": 17.76,
+          "confidence": 0.82581
+        }
+      ],
+      "confidence": 0.93294,
+      "rms_dbfs": -21.79
+    },
+    {
+      "start": 18.2,
+      "end": 22.04,
+      "text": "The young man replied, they remind me of everything I've lost and",
+      "words": [
+        {
+          "text": "The",
+          "start": 18.2,
+          "end": 18.42,
+          "confidence": 0.99702
+        },
+        {
+          "text": "young",
+          "start": 18.42,
+          "end": 18.79,
+          "confidence": 0.99948
+        },
+        {
+          "text": "man",
+          "start": 18.8,
+          "end": 19.02,
+          "confidence": 0.99444
+        },
+        {
+          "text": "replied,",
+          "start": 19.02,
+          "end": 19.55,
+          "confidence": 0.99886
+        },
+        {
+          "text": "they",
+          "start": 19.72,
+          "end": 19.92,
+          "confidence": 0.86974
+        },
+        {
+          "text": "remind",
+          "start": 19.94,
+          "end": 20.27,
+          "confidence": 0.99445
+        },
+        {
+          "text": "me",
+          "start": 20.27,
+          "end": 20.4,
+          "confidence": 0.9918
+        },
+        {
+          "text": "of",
+          "start": 20.4,
+          "end": 20.43,
+          "confidence": 0.97194
+        },
+        {
+          "text": "everything",
+          "start": 20.62,
+          "end": 21.04,
+          "confidence": 0.99363
+        },
+        {
+          "text": "I've",
+          "start": 21.04,
+          "end": 21.16,
+          "confidence": 0.94888
+        },
+        {
+          "text": "lost",
+          "start": 21.63,
+          "end": 21.84,
+          "confidence": 0.97321
+        },
+        {
+          "text": "and[_TT_1102]",
+          "start": 21.84,
+          "end": 21.97,
+          "confidence": 0.36347
+        }
+      ],
+      "confidence": 0.92474,
+      "rms_dbfs": -22.48
+    },
+    {
+      "start": 22.04,
+      "end": 24.04,
+      "text": "everything I might lose.",
+      "words": [
+        {
+          "text": "everything",
+          "start": 22.04,
+          "end": 22.9,
+          "confidence": 0.99938
+        },
+        {
+          "text": "I",
+          "start": 22.9,
+          "end": 22.98,
+          "confidence": 0.99651
+        },
+        {
+          "text": "might",
+          "start": 22.98,
+          "end": 23.41,
+          "confidence": 0.99822
+        },
+        {
+          "text": "lose.[_TT_1202]",
+          "start": 23.41,
+          "end": 23.75,
+          "confidence": 0.7616
+        }
+      ],
+      "confidence": 0.93893,
+      "rms_dbfs": -21.69
+    },
+    {
+      "start": 24.04,
+      "end": 25.6,
+      "text": "The old man smiled.",
+      "words": [
+        {
+          "text": "The",
+          "start": 24.04,
+          "end": 24.3,
+          "confidence": 0.99738
+        },
+        {
+          "text": "old",
+          "start": 24.3,
+          "end": 24.56,
+          "confidence": 0.99843
+        },
+        {
+          "text": "man",
+          "start": 24.56,
+          "end": 24.81,
+          "confidence": 0.99826
+        },
+        {
+          "text": "smiled.[_TT_1280]",
+          "start": 24.82,
+          "end": 25.33,
+          "confidence": 0.82665
+        }
+      ],
+      "confidence": 0.95518,
+      "rms_dbfs": -25.29
+    },
+    {
+      "start": 25.6,
+      "end": 29.12,
+      "text": "Then how will you carry the blessings that haven't arrived yet?",
+      "words": [
+        {
+          "text": "Then",
+          "start": 25.6,
+          "end": 25.85,
+          "confidence": 0.97869
+        },
+        {
+          "text": "how",
+          "start": 25.85,
+          "end": 26.04,
+          "confidence": 0.87392
+        },
+        {
+          "text": "will",
+          "start": 26.04,
+          "end": 26.24,
+          "confidence": 0.99291
+        },
+        {
+          "text": "you",
+          "start": 26.31,
+          "end": 26.47,
+          "confidence": 0.99753
+        },
+        {
+          "text": "carry",
+          "start": 26.48,
+          "end": 26.8,
+          "confidence": 0.99896
+        },
+        {
+          "text": "the",
+          "start": 26.8,
+          "end": 26.99,
+          "confidence": 0.9964
+        },
+        {
+          "text": "blessings",
+          "start": 26.99,
+          "end": 27.56,
+          "confidence": 0.99564
+        },
+        {
+          "text": "that",
+          "start": 27.56,
+          "end": 27.81,
+          "confidence": 0.99391
+        },
+        {
+          "text": "haven't",
+          "start": 27.81,
+          "end": 28.24,
+          "confidence": 0.99392
+        },
+        {
+          "text": "arrived",
+          "start": 28.24,
+          "end": 28.6,
+          "confidence": 0.99488
+        },
+        {
+          "text": "yet?[_TT_1456]",
+          "start": 28.6,
+          "end": 28.88,
+          "confidence": 0.75322
+        }
+      ],
+      "confidence": 0.96091,
+      "rms_dbfs": -22.96
+    },
+    {
+      "start": 29.12,
+      "end": 31.28,
+      "text": "The young man stood silently.",
+      "words": [
+        {
+          "text": "The",
+          "start": 29.12,
+          "end": 29.36,
+          "confidence": 0.98479
+        },
+        {
+          "text": "young",
+          "start": 29.36,
+          "end": 29.75,
+          "confidence": 0.99923
+        },
+        {
+          "text": "man",
+          "start": 29.76,
+          "end": 29.99,
+          "confidence": 0.99841
+        },
+        {
+          "text": "stood",
+          "start": 30.0,
+          "end": 30.4,
+          "confidence": 0.99942
+        },
+        {
+          "text": "silently.[_TT_108]",
+          "start": 30.4,
+          "end": 30.97,
+          "confidence": 0.59383
+        }
+      ],
+      "confidence": 0.91514,
+      "rms_dbfs": -24.77
+    },
+    {
+      "start": 31.28,
+      "end": 34.28,
+      "text": "You see, his hands were so occupied with his burdens,",
+      "words": [
+        {
+          "text": "You",
+          "start": 31.28,
+          "end": 31.44,
+          "confidence": 0.99242
+        },
+        {
+          "text": "see,",
+          "start": 31.44,
+          "end": 31.6,
+          "confidence": 0.99857
+        },
+        {
+          "text": "his",
+          "start": 31.71,
+          "end": 31.86,
+          "confidence": 0.99477
+        },
+        {
+          "text": "hands",
+          "start": 31.87,
+          "end": 32.15,
+          "confidence": 0.99904
+        },
+        {
+          "text": "were",
+          "start": 32.15,
+          "end": 32.31,
+          "confidence": 0.99591
+        },
+        {
+          "text": "so",
+          "start": 32.42,
+          "end": 32.52,
+          "confidence": 0.99653
+        },
+        {
+          "text": "occupied",
+          "start": 32.52,
+          "end": 33.05,
+          "confidence": 0.90148
+        },
+        {
+          "text": "with",
+          "start": 33.05,
+          "end": 33.32,
+          "confidence": 0.99472
+        },
+        {
+          "text": "his",
+          "start": 33.32,
+          "end": 33.5,
+          "confidence": 0.96188
+        },
+        {
+          "text": "burdens,[_TT_258]",
+          "start": 33.7,
+          "end": 34.24,
+          "confidence": 0.60975
+        }
+      ],
+      "confidence": 0.94451,
+      "rms_dbfs": -21.66
+    },
+    {
+      "start": 34.28,
+      "end": 37.2,
+      "text": "that he had nothing left to receive something new.",
+      "words": [
+        {
+          "text": "that",
+          "start": 34.28,
+          "end": 34.54,
+          "confidence": 0.99718
+        },
+        {
+          "text": "he",
+          "start": 34.54,
+          "end": 34.67,
+          "confidence": 0.99916
+        },
+        {
+          "text": "had",
+          "start": 34.67,
+          "end": 34.85,
+          "confidence": 0.99714
+        },
+        {
+          "text": "nothing",
+          "start": 34.85,
+          "end": 35.31,
+          "confidence": 0.99953
+        },
+        {
+          "text": "left",
+          "start": 35.42,
+          "end": 35.58,
+          "confidence": 0.99953
+        },
+        {
+          "text": "to",
+          "start": 35.58,
+          "end": 35.71,
+          "confidence": 0.99948
+        },
+        {
+          "text": "receive",
+          "start": 35.71,
+          "end": 36.13,
+          "confidence": 0.99723
+        },
+        {
+          "text": "something",
+          "start": 36.19,
+          "end": 36.76,
+          "confidence": 0.99792
+        },
+        {
+          "text": "new.[_TT_404]",
+          "start": 36.76,
+          "end": 36.94,
+          "confidence": 0.66133
+        }
+      ],
+      "confidence": 0.96094,
+      "rms_dbfs": -21.93
+    },
+    {
+      "start": 37.2,
+      "end": 39.64,
+      "text": "He dropped both stones into the river.",
+      "words": [
+        {
+          "text": "He",
+          "start": 37.2,
+          "end": 37.26,
+          "confidence": 0.99902
+        },
+        {
+          "text": "dropped",
+          "start": 37.34,
+          "end": 37.83,
+          "confidence": 0.9981
+        },
+        {
+          "text": "both",
+          "start": 37.84,
+          "end": 38.12,
+          "confidence": 0.99846
+        },
+        {
+          "text": "stones",
+          "start": 38.12,
+          "end": 38.55,
+          "confidence": 0.99612
+        },
+        {
+          "text": "into",
+          "start": 38.55,
+          "end": 38.82,
+          "confidence": 0.99132
+        },
+        {
+          "text": "the",
+          "start": 38.82,
+          "end": 39.04,
+          "confidence": 0.99918
+        },
+        {
+          "text": "river.[_TT_526]",
+          "start": 39.04,
+          "end": 39.39,
+          "confidence": 0.73948
+        }
+      ],
+      "confidence": 0.96024,
+      "rms_dbfs": -21.55
+    },
+    {
+      "start": 39.64,
+      "end": 42.4,
+      "text": "For the first time in years, he felt free.",
+      "words": [
+        {
+          "text": "For",
+          "start": 39.64,
+          "end": 39.86,
+          "confidence": 0.99753
+        },
+        {
+          "text": "the",
+          "start": 39.86,
+          "end": 40.08,
+          "confidence": 0.99905
+        },
+        {
+          "text": "first",
+          "start": 40.08,
+          "end": 40.43,
+          "confidence": 0.99956
+        },
+        {
+          "text": "time",
+          "start": 40.44,
+          "end": 40.67,
+          "confidence": 0.99863
+        },
+        {
+          "text": "in",
+          "start": 40.78,
+          "end": 40.88,
+          "confidence": 0.99896
+        },
+        {
+          "text": "years,",
+          "start": 40.88,
+          "end": 41.24,
+          "confidence": 0.99886
+        },
+        {
+          "text": "he",
+          "start": 41.39,
+          "end": 41.49,
+          "confidence": 0.99502
+        },
+        {
+          "text": "felt",
+          "start": 41.55,
+          "end": 41.8,
+          "confidence": 0.99789
+        },
+        {
+          "text": "free.[_TT_664]",
+          "start": 41.82,
+          "end": 42.11,
+          "confidence": 0.66033
+        }
+      ],
+      "confidence": 0.96065,
+      "rms_dbfs": -23.38
+    },
+    {
+      "start": 42.4,
+      "end": 45.84,
+      "text": "The road ahead hadn't changed, the mountains were still high.",
+      "words": [
+        {
+          "text": "The",
+          "start": 42.4,
+          "end": 42.59,
+          "confidence": 0.99879
+        },
+        {
+          "text": "road",
+          "start": 42.59,
+          "end": 42.85,
+          "confidence": 0.99817
+        },
+        {
+          "text": "ahead",
+          "start": 42.85,
+          "end": 43.17,
+          "confidence": 0.99898
+        },
+        {
+          "text": "hadn't",
+          "start": 43.17,
+          "end": 43.56,
+          "confidence": 0.99713
+        },
+        {
+          "text": "changed,",
+          "start": 43.56,
+          "end": 44.0,
+          "confidence": 0.99835
+        },
+        {
+          "text": "the",
+          "start": 44.16,
+          "end": 44.34,
+          "confidence": 0.88465
+        },
+        {
+          "text": "mountains",
+          "start": 44.34,
+          "end": 44.87,
+          "confidence": 0.99697
+        },
+        {
+          "text": "were",
+          "start": 44.87,
+          "end": 45.1,
+          "confidence": 0.99578
+        },
+        {
+          "text": "still",
+          "start": 45.1,
+          "end": 45.36,
+          "confidence": 0.99817
+        },
+        {
+          "text": "high.[_TT_836]",
+          "start": 45.41,
+          "end": 45.55,
+          "confidence": 0.73663
+        }
+      ],
+      "confidence": 0.96036,
+      "rms_dbfs": -20.23
+    },
+    {
+      "start": 45.84,
+      "end": 49.4,
+      "text": "The journey was still long, but something was different.",
+      "words": [
+        {
+          "text": "The",
+          "start": 45.84,
+          "end": 46.05,
+          "confidence": 0.99906
+        },
+        {
+          "text": "journey",
+          "start": 46.05,
+          "end": 46.47,
+          "confidence": 0.99906
+        },
+        {
+          "text": "was",
+          "start": 46.55,
+          "end": 46.76,
+          "confidence": 0.99803
+        },
+        {
+          "text": "still",
+          "start": 46.76,
+          "end": 47.12,
+          "confidence": 0.99773
+        },
+        {
+          "text": "long,",
+          "start": 47.12,
+          "end": 47.41,
+          "confidence": 0.99874
+        },
+        {
+          "text": "but",
+          "start": 47.55,
+          "end": 47.8,
+          "confidence": 0.98993
+        },
+        {
+          "text": "something",
+          "start": 47.8,
+          "end": 48.35,
+          "confidence": 0.97816
+        },
+        {
+          "text": "was",
+          "start": 48.43,
+          "end": 48.55,
+          "confidence": 0.99795
+        },
+        {
+          "text": "different.[_TT_1014]",
+          "start": 48.57,
+          "end": 48.84,
+          "confidence": 0.74479
+        }
+      ],
+      "confidence": 0.96705,
+      "rms_dbfs": -22.37
+    },
+    {
+      "start": 49.4,
+      "end": 53.16,
+      "text": "He was no longer carrying things that didn't belong in his future.",
+      "words": [
+        {
+          "text": "He",
+          "start": 49.4,
+          "end": 49.47,
+          "confidence": 0.99841
+        },
+        {
+          "text": "was",
+          "start": 49.54,
+          "end": 49.72,
+          "confidence": 0.99837
+        },
+        {
+          "text": "no",
+          "start": 49.72,
+          "end": 49.85,
+          "confidence": 0.9981
+        },
+        {
+          "text": "longer",
+          "start": 49.85,
+          "end": 50.24,
+          "confidence": 0.99961
+        },
+        {
+          "text": "carrying",
+          "start": 50.24,
+          "end": 50.76,
+          "confidence": 0.99434
+        },
+        {
+          "text": "things",
+          "start": 50.76,
+          "end": 51.15,
+          "confidence": 0.99604
+        },
+        {
+          "text": "that",
+          "start": 51.15,
+          "end": 51.41,
+          "confidence": 0.99562
+        },
+        {
+          "text": "didn't",
+          "start": 51.41,
+          "end": 51.62,
+          "confidence": 0.9982
+        },
+        {
+          "text": "belong",
+          "start": 51.82,
+          "end": 52.19,
+          "confidence": 0.99334
+        },
+        {
+          "text": "in",
+          "start": 52.19,
+          "end": 52.32,
+          "confidence": 0.99638
+        },
+        {
+          "text": "his",
+          "start": 52.32,
+          "end": 52.45,
+          "confidence": 0.98958
+        },
+        {
+          "text": "future.[_TT_1202]",
+          "start": 52.83,
+          "end": 52.9,
+          "confidence": 0.7808
+        }
+      ],
+      "confidence": 0.97823,
+      "rms_dbfs": -20.45
+    },
+    {
+      "start": 53.16,
+      "end": 56.88,
+      "text": "Sometimes moving forward isn't about becoming stronger.",
+      "words": [
+        {
+          "text": "Sometimes",
+          "start": 53.16,
+          "end": 53.79,
+          "confidence": 0.99364
+        },
+        {
+          "text": "moving",
+          "start": 53.81,
+          "end": 54.19,
+          "confidence": 0.53316
+        },
+        {
+          "text": "forward",
+          "start": 54.3,
+          "end": 54.75,
+          "confidence": 0.99953
+        },
+        {
+          "text": "isn't",
+          "start": 54.75,
+          "end": 55.1,
+          "confidence": 0.95396
+        },
+        {
+          "text": "about",
+          "start": 55.1,
+          "end": 55.38,
+          "confidence": 0.99848
+        },
+        {
+          "text": "becoming",
+          "start": 55.58,
+          "end": 56.03,
+          "confidence": 0.99037
+        },
+        {
+          "text": "stronger.[_TT_1388]",
+          "start": 56.05,
+          "end": 56.61,
+          "confidence": 0.71449
+        }
+      ],
+      "confidence": 0.88338,
+      "rms_dbfs": -21.28
+    },
+    {
+      "start": 56.88,
+      "end": 58.88,
+      "text": "It's about knowing what to let go.",
+      "words": [
+        {
+          "text": "It's",
+          "start": 56.88,
+          "end": 57.16,
+          "confidence": 0.89445
+        },
+        {
+          "text": "about",
+          "start": 57.16,
+          "end": 57.51,
+          "confidence": 0.99536
+        },
+        {
+          "text": "knowing",
+          "start": 57.53,
+          "end": 58.04,
+          "confidence": 0.99215
+        },
+        {
+          "text": "what",
+          "start": 58.04,
+          "end": 58.32,
+          "confidence": 0.99188
+        },
+        {
+          "text": "to",
+          "start": 58.32,
+          "end": 58.47,
+          "confidence": 0.99687
+        },
+        {
+          "text": "let",
+          "start": 58.47,
+          "end": 58.69,
+          "confidence": 0.99653
+        },
+        {
+          "text": "go.[_TT_100]",
+          "start": 58.69,
+          "end": 58.88,
+          "confidence": 0.53314
+        }
+      ],
+      "confidence": 0.91434,
+      "rms_dbfs": -23.27
+    }
+  ],
+  "words": [
+    {
+      "text": "A",
+      "start": 0,
+      "end": 0.07,
+      "confidence": 0.73514
+    },
+    {
+      "text": "young",
+      "start": 0.14,
+      "end": 0.48,
+      "confidence": 0.99126
+    },
+    {
+      "text": "man",
+      "start": 0.48,
+      "end": 0.72,
+      "confidence": 0.99889
+    },
+    {
+      "text": "carried",
+      "start": 0.72,
+      "end": 1.25,
+      "confidence": 0.9885
+    },
+    {
+      "text": "two",
+      "start": 1.27,
+      "end": 1.44,
+      "confidence": 0.98886
+    },
+    {
+      "text": "heavy",
+      "start": 1.51,
+      "end": 1.85,
+      "confidence": 0.99814
+    },
+    {
+      "text": "stones",
+      "start": 1.91,
+      "end": 2.22,
+      "confidence": 0.99788
+    },
+    {
+      "text": "everywhere.[_TT_172]",
+      "start": 2.42,
+      "end": 3.0,
+      "confidence": 0.66075
+    },
+    {
+      "text": "One",
+      "start": 3.44,
+      "end": 3.63,
+      "confidence": 0.99701
+    },
+    {
+      "text": "represented",
+      "start": 3.63,
+      "end": 4.35,
+      "confidence": 0.99265
+    },
+    {
+      "text": "his",
+      "start": 4.35,
+      "end": 4.47,
+      "confidence": 0.99821
+    },
+    {
+      "text": "painful",
+      "start": 4.58,
+      "end": 5.0,
+      "confidence": 0.99014
+    },
+    {
+      "text": "past.[_TT_274]",
+      "start": 5.0,
+      "end": 5.26,
+      "confidence": 0.75997
+    },
+    {
+      "text": "The",
+      "start": 5.48,
+      "end": 5.72,
+      "confidence": 0.9983
+    },
+    {
+      "text": "other",
+      "start": 5.72,
+      "end": 6.11,
+      "confidence": 0.99902
+    },
+    {
+      "text": "represented",
+      "start": 6.12,
+      "end": 7.0,
+      "confidence": 0.97539
+    },
+    {
+      "text": "his",
+      "start": 7.0,
+      "end": 7.24,
+      "confidence": 0.99711
+    },
+    {
+      "text": "fear",
+      "start": 7.24,
+      "end": 7.56,
+      "confidence": 0.9986
+    },
+    {
+      "text": "of",
+      "start": 7.56,
+      "end": 7.7,
+      "confidence": 0.99911
+    },
+    {
+      "text": "the",
+      "start": 7.9,
+      "end": 7.96,
+      "confidence": 0.99734
+    },
+    {
+      "text": "future.[_TT_435]",
+      "start": 7.96,
+      "end": 8.44,
+      "confidence": 0.66892
+    },
+    {
+      "text": "Every",
+      "start": 8.7,
+      "end": 9.06,
+      "confidence": 0.92663
+    },
+    {
+      "text": "day,",
+      "start": 9.06,
+      "end": 9.26,
+      "confidence": 0.99955
+    },
+    {
+      "text": "his",
+      "start": 9.41,
+      "end": 9.62,
+      "confidence": 0.99857
+    },
+    {
+      "text": "journey",
+      "start": 9.62,
+      "end": 10.12,
+      "confidence": 0.99956
+    },
+    {
+      "text": "became",
+      "start": 10.12,
+      "end": 10.55,
+      "confidence": 0.99747
+    },
+    {
+      "text": "harder.[_TT_562]",
+      "start": 10.55,
+      "end": 10.92,
+      "confidence": 0.75102
+    },
+    {
+      "text": "One",
+      "start": 11.24,
+      "end": 11.42,
+      "confidence": 0.99762
+    },
+    {
+      "text": "afternoon,",
+      "start": 11.42,
+      "end": 11.87,
+      "confidence": 0.99809
+    },
+    {
+      "text": "he",
+      "start": 12.08,
+      "end": 12.23,
+      "confidence": 0.98416
+    },
+    {
+      "text": "met",
+      "start": 12.23,
+      "end": 12.45,
+      "confidence": 0.99836
+    },
+    {
+      "text": "an",
+      "start": 12.45,
+      "end": 12.6,
+      "confidence": 0.99307
+    },
+    {
+      "text": "old",
+      "start": 12.6,
+      "end": 12.82,
+      "confidence": 0.99798
+    },
+    {
+      "text": "man",
+      "start": 12.82,
+      "end": 13.04,
+      "confidence": 0.99952
+    },
+    {
+      "text": "sitting",
+      "start": 13.04,
+      "end": 13.46,
+      "confidence": 0.96952
+    },
+    {
+      "text": "beside",
+      "start": 13.66,
+      "end": 14.02,
+      "confidence": 0.99516
+    },
+    {
+      "text": "a",
+      "start": 14.02,
+      "end": 14.08,
+      "confidence": 0.99409
+    },
+    {
+      "text": "river.[_TT_738]",
+      "start": 14.08,
+      "end": 14.29,
+      "confidence": 0.75332
+    },
+    {
+      "text": "The",
+      "start": 14.76,
+      "end": 14.96,
+      "confidence": 0.99743
+    },
+    {
+      "text": "old",
+      "start": 14.96,
+      "end": 15.16,
+      "confidence": 0.9989
+    },
+    {
+      "text": "man",
+      "start": 15.16,
+      "end": 15.35,
+      "confidence": 0.99915
+    },
+    {
+      "text": "asked,",
+      "start": 15.36,
+      "end": 15.69,
+      "confidence": 0.99703
+    },
+    {
+      "text": "why",
+      "start": 15.9,
+      "end": 16.06,
+      "confidence": 0.52056
+    },
+    {
+      "text": "are",
+      "start": 16.06,
+      "end": 16.28,
+      "confidence": 0.99693
+    },
+    {
+      "text": "you",
+      "start": 16.28,
+      "end": 16.48,
+      "confidence": 0.9986
+    },
+    {
+      "text": "carrying",
+      "start": 16.5,
+      "end": 16.98,
+      "confidence": 0.99862
+    },
+    {
+      "text": "those",
+      "start": 17.18,
+      "end": 17.47,
+      "confidence": 0.99639
+    },
+    {
+      "text": "stones?[_TT_910]",
+      "start": 17.48,
+      "end": 17.76,
+      "confidence": 0.82581
+    },
+    {
+      "text": "The",
+      "start": 18.2,
+      "end": 18.42,
+      "confidence": 0.99702
+    },
+    {
+      "text": "young",
+      "start": 18.42,
+      "end": 18.79,
+      "confidence": 0.99948
+    },
+    {
+      "text": "man",
+      "start": 18.8,
+      "end": 19.02,
+      "confidence": 0.99444
+    },
+    {
+      "text": "replied,",
+      "start": 19.02,
+      "end": 19.55,
+      "confidence": 0.99886
+    },
+    {
+      "text": "they",
+      "start": 19.72,
+      "end": 19.92,
+      "confidence": 0.86974
+    },
+    {
+      "text": "remind",
+      "start": 19.94,
+      "end": 20.27,
+      "confidence": 0.99445
+    },
+    {
+      "text": "me",
+      "start": 20.27,
+      "end": 20.4,
+      "confidence": 0.9918
+    },
+    {
+      "text": "of",
+      "start": 20.4,
+      "end": 20.43,
+      "confidence": 0.97194
+    },
+    {
+      "text": "everything",
+      "start": 20.62,
+      "end": 21.04,
+      "confidence": 0.99363
+    },
+    {
+      "text": "I've",
+      "start": 21.04,
+      "end": 21.16,
+      "confidence": 0.94888
+    },
+    {
+      "text": "lost",
+      "start": 21.63,
+      "end": 21.84,
+      "confidence": 0.97321
+    },
+    {
+      "text": "and[_TT_1102]",
+      "start": 21.84,
+      "end": 21.97,
+      "confidence": 0.36347
+    },
+    {
+      "text": "everything",
+      "start": 22.04,
+      "end": 22.9,
+      "confidence": 0.99938
+    },
+    {
+      "text": "I",
+      "start": 22.9,
+      "end": 22.98,
+      "confidence": 0.99651
+    },
+    {
+      "text": "might",
+      "start": 22.98,
+      "end": 23.41,
+      "confidence": 0.99822
+    },
+    {
+      "text": "lose.[_TT_1202]",
+      "start": 23.41,
+      "end": 23.75,
+      "confidence": 0.7616
+    },
+    {
+      "text": "The",
+      "start": 24.04,
+      "end": 24.3,
+      "confidence": 0.99738
+    },
+    {
+      "text": "old",
+      "start": 24.3,
+      "end": 24.56,
+      "confidence": 0.99843
+    },
+    {
+      "text": "man",
+      "start": 24.56,
+      "end": 24.81,
+      "confidence": 0.99826
+    },
+    {
+      "text": "smiled.[_TT_1280]",
+      "start": 24.82,
+      "end": 25.33,
+      "confidence": 0.82665
+    },
+    {
+      "text": "Then",
+      "start": 25.6,
+      "end": 25.85,
+      "confidence": 0.97869
+    },
+    {
+      "text": "how",
+      "start": 25.85,
+      "end": 26.04,
+      "confidence": 0.87392
+    },
+    {
+      "text": "will",
+      "start": 26.04,
+      "end": 26.24,
+      "confidence": 0.99291
+    },
+    {
+      "text": "you",
+      "start": 26.31,
+      "end": 26.47,
+      "confidence": 0.99753
+    },
+    {
+      "text": "carry",
+      "start": 26.48,
+      "end": 26.8,
+      "confidence": 0.99896
+    },
+    {
+      "text": "the",
+      "start": 26.8,
+      "end": 26.99,
+      "confidence": 0.9964
+    },
+    {
+      "text": "blessings",
+      "start": 26.99,
+      "end": 27.56,
+      "confidence": 0.99564
+    },
+    {
+      "text": "that",
+      "start": 27.56,
+      "end": 27.81,
+      "confidence": 0.99391
+    },
+    {
+      "text": "haven't",
+      "start": 27.81,
+      "end": 28.24,
+      "confidence": 0.99392
+    },
+    {
+      "text": "arrived",
+      "start": 28.24,
+      "end": 28.6,
+      "confidence": 0.99488
+    },
+    {
+      "text": "yet?[_TT_1456]",
+      "start": 28.6,
+      "end": 28.88,
+      "confidence": 0.75322
+    },
+    {
+      "text": "The",
+      "start": 29.12,
+      "end": 29.36,
+      "confidence": 0.98479
+    },
+    {
+      "text": "young",
+      "start": 29.36,
+      "end": 29.75,
+      "confidence": 0.99923
+    },
+    {
+      "text": "man",
+      "start": 29.76,
+      "end": 29.99,
+      "confidence": 0.99841
+    },
+    {
+      "text": "stood",
+      "start": 30.0,
+      "end": 30.4,
+      "confidence": 0.99942
+    },
+    {
+      "text": "silently.[_TT_108]",
+      "start": 30.4,
+      "end": 30.97,
+      "confidence": 0.59383
+    },
+    {
+      "text": "You",
+      "start": 31.28,
+      "end": 31.44,
+      "confidence": 0.99242
+    },
+    {
+      "text": "see,",
+      "start": 31.44,
+      "end": 31.6,
+      "confidence": 0.99857
+    },
+    {
+      "text": "his",
+      "start": 31.71,
+      "end": 31.86,
+      "confidence": 0.99477
+    },
+    {
+      "text": "hands",
+      "start": 31.87,
+      "end": 32.15,
+      "confidence": 0.99904
+    },
+    {
+      "text": "were",
+      "start": 32.15,
+      "end": 32.31,
+      "confidence": 0.99591
+    },
+    {
+      "text": "so",
+      "start": 32.42,
+      "end": 32.52,
+      "confidence": 0.99653
+    },
+    {
+      "text": "occupied",
+      "start": 32.52,
+      "end": 33.05,
+      "confidence": 0.90148
+    },
+    {
+      "text": "with",
+      "start": 33.05,
+      "end": 33.32,
+      "confidence": 0.99472
+    },
+    {
+      "text": "his",
+      "start": 33.32,
+      "end": 33.5,
+      "confidence": 0.96188
+    },
+    {
+      "text": "burdens,[_TT_258]",
+      "start": 33.7,
+      "end": 34.24,
+      "confidence": 0.60975
+    },
+    {
+      "text": "that",
+      "start": 34.28,
+      "end": 34.54,
+      "confidence": 0.99718
+    },
+    {
+      "text": "he",
+      "start": 34.54,
+      "end": 34.67,
+      "confidence": 0.99916
+    },
+    {
+      "text": "had",
+      "start": 34.67,
+      "end": 34.85,
+      "confidence": 0.99714
+    },
+    {
+      "text": "nothing",
+      "start": 34.85,
+      "end": 35.31,
+      "confidence": 0.99953
+    },
+    {
+      "text": "left",
+      "start": 35.42,
+      "end": 35.58,
+      "confidence": 0.99953
+    },
+    {
+      "text": "to",
+      "start": 35.58,
+      "end": 35.71,
+      "confidence": 0.99948
+    },
+    {
+      "text": "receive",
+      "start": 35.71,
+      "end": 36.13,
+      "confidence": 0.99723
+    },
+    {
+      "text": "something",
+      "start": 36.19,
+      "end": 36.76,
+      "confidence": 0.99792
+    },
+    {
+      "text": "new.[_TT_404]",
+      "start": 36.76,
+      "end": 36.94,
+      "confidence": 0.66133
+    },
+    {
+      "text": "He",
+      "start": 37.2,
+      "end": 37.26,
+      "confidence": 0.99902
+    },
+    {
+      "text": "dropped",
+      "start": 37.34,
+      "end": 37.83,
+      "confidence": 0.9981
+    },
+    {
+      "text": "both",
+      "start": 37.84,
+      "end": 38.12,
+      "confidence": 0.99846
+    },
+    {
+      "text": "stones",
+      "start": 38.12,
+      "end": 38.55,
+      "confidence": 0.99612
+    },
+    {
+      "text": "into",
+      "start": 38.55,
+      "end": 38.82,
+      "confidence": 0.99132
+    },
+    {
+      "text": "the",
+      "start": 38.82,
+      "end": 39.04,
+      "confidence": 0.99918
+    },
+    {
+      "text": "river.[_TT_526]",
+      "start": 39.04,
+      "end": 39.39,
+      "confidence": 0.73948
+    },
+    {
+      "text": "For",
+      "start": 39.64,
+      "end": 39.86,
+      "confidence": 0.99753
+    },
+    {
+      "text": "the",
+      "start": 39.86,
+      "end": 40.08,
+      "confidence": 0.99905
+    },
+    {
+      "text": "first",
+      "start": 40.08,
+      "end": 40.43,
+      "confidence": 0.99956
+    },
+    {
+      "text": "time",
+      "start": 40.44,
+      "end": 40.67,
+      "confidence": 0.99863
+    },
+    {
+      "text": "in",
+      "start": 40.78,
+      "end": 40.88,
+      "confidence": 0.99896
+    },
+    {
+      "text": "years,",
+      "start": 40.88,
+      "end": 41.24,
+      "confidence": 0.99886
+    },
+    {
+      "text": "he",
+      "start": 41.39,
+      "end": 41.49,
+      "confidence": 0.99502
+    },
+    {
+      "text": "felt",
+      "start": 41.55,
+      "end": 41.8,
+      "confidence": 0.99789
+    },
+    {
+      "text": "free.[_TT_664]",
+      "start": 41.82,
+      "end": 42.11,
+      "confidence": 0.66033
+    },
+    {
+      "text": "The",
+      "start": 42.4,
+      "end": 42.59,
+      "confidence": 0.99879
+    },
+    {
+      "text": "road",
+      "start": 42.59,
+      "end": 42.85,
+      "confidence": 0.99817
+    },
+    {
+      "text": "ahead",
+      "start": 42.85,
+      "end": 43.17,
+      "confidence": 0.99898
+    },
+    {
+      "text": "hadn't",
+      "start": 43.17,
+      "end": 43.56,
+      "confidence": 0.99713
+    },
+    {
+      "text": "changed,",
+      "start": 43.56,
+      "end": 44.0,
+      "confidence": 0.99835
+    },
+    {
+      "text": "the",
+      "start": 44.16,
+      "end": 44.34,
+      "confidence": 0.88465
+    },
+    {
+      "text": "mountains",
+      "start": 44.34,
+      "end": 44.87,
+      "confidence": 0.99697
+    },
+    {
+      "text": "were",
+      "start": 44.87,
+      "end": 45.1,
+      "confidence": 0.99578
+    },
+    {
+      "text": "still",
+      "start": 45.1,
+      "end": 45.36,
+      "confidence": 0.99817
+    },
+    {
+      "text": "high.[_TT_836]",
+      "start": 45.41,
+      "end": 45.55,
+      "confidence": 0.73663
+    },
+    {
+      "text": "The",
+      "start": 45.84,
+      "end": 46.05,
+      "confidence": 0.99906
+    },
+    {
+      "text": "journey",
+      "start": 46.05,
+      "end": 46.47,
+      "confidence": 0.99906
+    },
+    {
+      "text": "was",
+      "start": 46.55,
+      "end": 46.76,
+      "confidence": 0.99803
+    },
+    {
+      "text": "still",
+      "start": 46.76,
+      "end": 47.12,
+      "confidence": 0.99773
+    },
+    {
+      "text": "long,",
+      "start": 47.12,
+      "end": 47.41,
+      "confidence": 0.99874
+    },
+    {
+      "text": "but",
+      "start": 47.55,
+      "end": 47.8,
+      "confidence": 0.98993
+    },
+    {
+      "text": "something",
+      "start": 47.8,
+      "end": 48.35,
+      "confidence": 0.97816
+    },
+    {
+      "text": "was",
+      "start": 48.43,
+      "end": 48.55,
+      "confidence": 0.99795
+    },
+    {
+      "text": "different.[_TT_1014]",
+      "start": 48.57,
+      "end": 48.84,
+      "confidence": 0.74479
+    },
+    {
+      "text": "He",
+      "start": 49.4,
+      "end": 49.47,
+      "confidence": 0.99841
+    },
+    {
+      "text": "was",
+      "start": 49.54,
+      "end": 49.72,
+      "confidence": 0.99837
+    },
+    {
+      "text": "no",
+      "start": 49.72,
+      "end": 49.85,
+      "confidence": 0.9981
+    },
+    {
+      "text": "longer",
+      "start": 49.85,
+      "end": 50.24,
+      "confidence": 0.99961
+    },
+    {
+      "text": "carrying",
+      "start": 50.24,
+      "end": 50.76,
+      "confidence": 0.99434
+    },
+    {
+      "text": "things",
+      "start": 50.76,
+      "end": 51.15,
+      "confidence": 0.99604
+    },
+    {
+      "text": "that",
+      "start": 51.15,
+      "end": 51.41,
+      "confidence": 0.99562
+    },
+    {
+      "text": "didn't",
+      "start": 51.41,
+      "end": 51.62,
+      "confidence": 0.9982
+    },
+    {
+      "text": "belong",
+      "start": 51.82,
+      "end": 52.19,
+      "confidence": 0.99334
+    },
+    {
+      "text": "in",
+      "start": 52.19,
+      "end": 52.32,
+      "confidence": 0.99638
+    },
+    {
+      "text": "his",
+      "start": 52.32,
+      "end": 52.45,
+      "confidence": 0.98958
+    },
+    {
+      "text": "future.[_TT_1202]",
+      "start": 52.83,
+      "end": 52.9,
+      "confidence": 0.7808
+    },
+    {
+      "text": "Sometimes",
+      "start": 53.16,
+      "end": 53.79,
+      "confidence": 0.99364
+    },
+    {
+      "text": "moving",
+      "start": 53.81,
+      "end": 54.19,
+      "confidence": 0.53316
+    },
+    {
+      "text": "forward",
+      "start": 54.3,
+      "end": 54.75,
+      "confidence": 0.99953
+    },
+    {
+      "text": "isn't",
+      "start": 54.75,
+      "end": 55.1,
+      "confidence": 0.95396
+    },
+    {
+      "text": "about",
+      "start": 55.1,
+      "end": 55.38,
+      "confidence": 0.99848
+    },
+    {
+      "text": "becoming",
+      "start": 55.58,
+      "end": 56.03,
+      "confidence": 0.99037
+    },
+    {
+      "text": "stronger.[_TT_1388]",
+      "start": 56.05,
+      "end": 56.61,
+      "confidence": 0.71449
+    },
+    {
+      "text": "It's",
+      "start": 56.88,
+      "end": 57.16,
+      "confidence": 0.89445
+    },
+    {
+      "text": "about",
+      "start": 57.16,
+      "end": 57.51,
+      "confidence": 0.99536
+    },
+    {
+      "text": "knowing",
+      "start": 57.53,
+      "end": 58.04,
+      "confidence": 0.99215
+    },
+    {
+      "text": "what",
+      "start": 58.04,
+      "end": 58.32,
+      "confidence": 0.99188
+    },
+    {
+      "text": "to",
+      "start": 58.32,
+      "end": 58.47,
+      "confidence": 0.99687
+    },
+    {
+      "text": "let",
+      "start": 58.47,
+      "end": 58.69,
+      "confidence": 0.99653
+    },
+    {
+      "text": "go.[_TT_100]",
+      "start": 58.69,
+      "end": 58.88,
+      "confidence": 0.53314
+    }
+  ],
+  "sentences": [
+    {
+      "id": 1,
+      "text": "A young man carried two heavy stones everywhere.[_TT_172] One represented his painful past.[_TT_274] The other represented his fear of the future.[_TT_435] Every day, his journey became harder.[_TT_562] One afternoon, he met an old man sitting beside a river.[_TT_738] The old man asked, why are you carrying those stones?[_TT_910] The young man replied, they remind me of everything I've lost and[_TT_1102] everything I might lose.[_TT_1202] The old man smiled.[_TT_1280] Then how will you carry the blessings that haven't arrived yet?[_TT_1456] The young man stood silently.[_TT_108] You see, his hands were so occupied with his burdens,[_TT_258] that he had nothing left to receive something new.[_TT_404] He dropped both stones into the river.[_TT_526] For the first time in years, he felt free.[_TT_664] The road ahead hadn't changed, the mountains were still high.[_TT_836] The journey was still long, but something was different.[_TT_1014] He was no longer carrying things that didn't belong in his future.[_TT_1202] Sometimes moving forward isn't about becoming stronger.[_TT_1388] It's about knowing what to let go.[_TT_100]",
+      "start": 0,
+      "end": 58.88,
+      "rms_dbfs": -22.31,
+      "timing_evidence": "whisper.cpp lexical token offsets"
+    }
+  ],
+  "natural_pauses": [
+    {
+      "start": 3.0,
+      "end": 3.44,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 10.92,
+      "end": 11.24,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 14.29,
+      "end": 14.76,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 17.76,
+      "end": 18.2,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 21.16,
+      "end": 21.63,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 23.75,
+      "end": 24.04,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 30.97,
+      "end": 31.28,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 42.11,
+      "end": 42.4,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 45.55,
+      "end": 45.84,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 48.84,
+      "end": 49.4,
+      "source": "inter-word Whisper gap"
+    },
+    {
+      "start": 52.45,
+      "end": 52.83,
+      "source": "inter-word Whisper gap"
+    }
+  ],
+  "silence_intervals": [
+    {
+      "start": 3.0,
+      "end": 3.4
+    },
+    {
+      "start": 5.15,
+      "end": 5.5
+    },
+    {
+      "start": 8.05,
+      "end": 8.65
+    },
+    {
+      "start": 10.5,
+      "end": 11.2
+    },
+    {
+      "start": 14.0,
+      "end": 14.75
+    },
+    {
+      "start": 15.55,
+      "end": 15.8
+    },
+    {
+      "start": 17.6,
+      "end": 18.2
+    },
+    {
+      "start": 19.1,
+      "end": 19.7
+    },
+    {
+      "start": 21.6,
+      "end": 21.8
+    },
+    {
+      "start": 23.25,
+      "end": 24.0
+    },
+    {
+      "start": 24.95,
+      "end": 25.6
+    },
+    {
+      "start": 28.35,
+      "end": 29.1
+    },
+    {
+      "start": 30.5,
+      "end": 31.2
+    },
+    {
+      "start": 34.0,
+      "end": 34.25
+    },
+    {
+      "start": 36.5,
+      "end": 37.2
+    },
+    {
+      "start": 38.95,
+      "end": 39.6
+    },
+    {
+      "start": 41.65,
+      "end": 42.35
+    },
+    {
+      "start": 43.85,
+      "end": 44.1
+    },
+    {
+      "start": 45.4,
+      "end": 45.8
+    },
+    {
+      "start": 47.15,
+      "end": 47.65
+    },
+    {
+      "start": 48.9,
+      "end": 49.35
+    },
+    {
+      "start": 52.45,
+      "end": 53.1
+    },
+    {
+      "start": 54.65,
+      "end": 54.85
+    },
+    {
+      "start": 56.3,
+      "end": 56.8
+    },
+    {
+      "start": 58.8,
+      "end": 59.04
+    }
+  ],
+  "silence_threshold_dbfs": -40.53,
+  "speech_pacing": 2.785,
+  "pacing_units": "words per second of aligned phrases",
+  "overall_words_per_minute": 166.67,
+  "intensity_units": "RMS dBFS",
+  "confidence": 0.9471
+}

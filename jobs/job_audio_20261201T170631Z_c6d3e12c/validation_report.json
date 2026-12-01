@@ -1,0 +1,29 @@
+{
+  "schema_version": "1.0",
+  "job_id": "job_audio_20261201T170631Z_c6d3e12c",
+  "agent_id": "timeline-compiler",
+  "created_at": "2026-12-01T17:07:08.432061+00:00",
+  "input_artifact_references": [],
+  "output_status": "passed",
+  "assumptions": [],
+  "evidence": [],
+  "unresolved_issues": [],
+  "job_dir": "/Users/masterdee/mixamo-studio/jobs/job_audio_20261201T170631Z_c6d3e12c",
+  "checked_artifacts": [
+    "audio_analysis.json",
+    "story_analysis.json",
+    "storyboard.json",
+    "character_performance.json",
+    "motion_plan.json",
+    "environment_plan.json",
+    "spatial_plan.json",
+    "cinematography_plan.json",
+    "master_timeline.json",
+    "blender_execution_report.json",
+    "quality_report.json"
+  ],
+  "registry_assets": 538,
+  "issue_count": 0,
+  "issues": [],
+  "status": "passed"
+}
